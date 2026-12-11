@@ -1,0 +1,1661 @@
+2026-12-05 19:13:08,303 - Starting execution master.
+2026-12-05 19:13:08,317 - Waiting for available experiment on master.
+2026-12-05 19:13:08,325 - Submitting experiments with ids [1, 4, 7] to queue 1
+2026-12-05 19:13:08,325 - Submitting experiments with ids [2, 5, 8] to queue 1
+2026-12-05 19:13:08,325 - Submitting experiments with ids [3, 6, 9] to queue 1
+2026-12-05 19:13:09,322 - Master sending experiment 1 to worker
+2026-12-05 19:13:09,322 - Worker to execute experiment 1
+2026-12-05 19:13:09,322 - # Starting execution of experiment 1
+2026-12-05 19:13:09,322 - # Executing exp 1: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 1 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --episodes 158 --gamma 0.9407 --epsilon-decay 0.9962
+2026-12-05 19:13:09,334 - Waiting for available worker on master.
+2026-12-05 19:13:10,340 - Waiting for available worker on master.
+2026-12-05 19:13:11,346 - Waiting for available worker on master.
+2026-12-05 19:13:12,354 - Waiting for available worker on master.
+2026-12-05 19:13:13,356 - Waiting for available worker on master.
+2026-12-05 19:13:14,359 - Waiting for available worker on master.
+2026-12-05 19:13:15,360 - Waiting for available worker on master.
+2026-12-05 19:13:16,363 - Waiting for available worker on master.
+2026-12-05 19:13:17,364 - Waiting for available worker on master.
+2026-12-05 19:13:18,379 - Waiting for available worker on master.
+2026-12-05 19:13:19,391 - Waiting for available worker on master.
+2026-12-05 19:13:20,393 - Waiting for available worker on master.
+2026-12-05 19:13:21,397 - Waiting for available worker on master.
+2026-12-05 19:13:22,400 - Waiting for available worker on master.
+2026-12-05 19:13:23,415 - Waiting for available worker on master.
+2026-12-05 19:13:24,416 - Waiting for available worker on master.
+2026-12-05 19:13:25,421 - Waiting for available worker on master.
+2026-12-05 19:13:26,435 - Waiting for available worker on master.
+2026-12-05 19:13:27,441 - Waiting for available worker on master.
+2026-12-05 19:13:28,456 - Waiting for available worker on master.
+2026-12-05 19:13:29,460 - Waiting for available worker on master.
+2026-12-05 19:13:30,463 - Waiting for available worker on master.
+2026-12-05 19:13:31,463 - Waiting for available worker on master.
+2026-12-05 19:13:32,464 - Waiting for available worker on master.
+2026-12-05 19:13:33,467 - Waiting for available worker on master.
+2026-12-05 19:13:34,481 - Waiting for available worker on master.
+2026-12-05 19:13:35,487 - Waiting for available worker on master.
+2026-12-05 19:13:36,491 - Waiting for available worker on master.
+2026-12-05 19:13:37,492 - Waiting for available worker on master.
+2026-12-05 19:13:38,504 - Waiting for available worker on master.
+2026-12-05 19:13:39,504 - Waiting for available worker on master.
+2026-12-05 19:13:40,517 - Waiting for available worker on master.
+2026-12-05 19:13:41,363 - Finished execution of experiment 1
+2026-12-05 19:13:41,363 - Return code of the experiment was 0
+2026-12-05 19:13:41,363 - Worker finished execution of experiment 1 with return code 0
+2026-12-05 19:13:41,363 - Master received finished experiment 1
+2026-12-05 19:13:41,363 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:13:41,363 - Experiment 1 finished with return code 0 and it was not cancelled.
+2026-12-05 19:13:41,536 - Master sending experiment 4 to worker
+2026-12-05 19:13:41,536 - Worker to execute experiment 4
+2026-12-05 19:13:41,536 - # Starting execution of experiment 4
+2026-12-05 19:13:41,536 - # Executing exp 4: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 1 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --episodes 158 --gamma 0.9407 --epsilon-decay 0.9962
+2026-12-05 19:13:41,544 - Waiting for available worker on master.
+2026-12-05 19:13:42,546 - Waiting for available worker on master.
+2026-12-05 19:13:43,556 - Waiting for available worker on master.
+2026-12-05 19:13:44,563 - Waiting for available worker on master.
+2026-12-05 19:13:45,570 - Waiting for available worker on master.
+2026-12-05 19:13:46,571 - Waiting for available worker on master.
+2026-12-05 19:13:47,585 - Waiting for available worker on master.
+2026-12-05 19:13:48,588 - Waiting for available worker on master.
+2026-12-05 19:13:49,601 - Waiting for available worker on master.
+2026-12-05 19:13:50,602 - Waiting for available worker on master.
+2026-12-05 19:13:51,602 - Waiting for available worker on master.
+2026-12-05 19:13:52,603 - Waiting for available worker on master.
+2026-12-05 19:13:53,605 - Waiting for available worker on master.
+2026-12-05 19:13:54,607 - Waiting for available worker on master.
+2026-12-05 19:13:55,620 - Waiting for available worker on master.
+2026-12-05 19:13:56,622 - Waiting for available worker on master.
+2026-12-05 19:13:57,638 - Waiting for available worker on master.
+2026-12-05 19:13:58,646 - Waiting for available worker on master.
+2026-12-05 19:13:59,658 - Waiting for available worker on master.
+2026-12-05 19:14:00,673 - Waiting for available worker on master.
+2026-12-05 19:14:01,678 - Waiting for available worker on master.
+2026-12-05 19:14:02,693 - Waiting for available worker on master.
+2026-12-05 19:14:03,707 - Waiting for available worker on master.
+2026-12-05 19:14:04,722 - Waiting for available worker on master.
+2026-12-05 19:14:05,722 - Waiting for available worker on master.
+2026-12-05 19:14:06,723 - Waiting for available worker on master.
+2026-12-05 19:14:07,724 - Waiting for available worker on master.
+2026-12-05 19:14:08,731 - Waiting for available worker on master.
+2026-12-05 19:14:09,735 - Waiting for available worker on master.
+2026-12-05 19:14:10,740 - Waiting for available worker on master.
+2026-12-05 19:14:11,740 - Waiting for available worker on master.
+2026-12-05 19:14:12,754 - Waiting for available worker on master.
+2026-12-05 19:14:13,757 - Waiting for available worker on master.
+2026-12-05 19:14:13,930 - Finished execution of experiment 4
+2026-12-05 19:14:13,930 - Return code of the experiment was 0
+2026-12-05 19:14:13,930 - Worker finished execution of experiment 4 with return code 0
+2026-12-05 19:14:13,930 - Master received finished experiment 4
+2026-12-05 19:14:13,930 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:14:13,930 - Experiment 4 finished with return code 0 and it was not cancelled.
+2026-12-05 19:14:14,752 - Master sending experiment 7 to worker
+2026-12-05 19:14:14,752 - Worker to execute experiment 7
+2026-12-05 19:14:14,752 - # Starting execution of experiment 7
+2026-12-05 19:14:14,752 - # Executing exp 7: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 1 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --episodes 158 --gamma 0.9407 --epsilon-decay 0.9962
+2026-12-05 19:14:14,760 - Waiting for available worker on master.
+2026-12-05 19:14:15,772 - Waiting for available worker on master.
+2026-12-05 19:14:16,781 - Waiting for available worker on master.
+2026-12-05 19:14:17,791 - Waiting for available worker on master.
+2026-12-05 19:14:18,799 - Waiting for available worker on master.
+2026-12-05 19:14:19,800 - Waiting for available worker on master.
+2026-12-05 19:14:20,814 - Waiting for available worker on master.
+2026-12-05 19:14:21,816 - Waiting for available worker on master.
+2026-12-05 19:14:22,817 - Waiting for available worker on master.
+2026-12-05 19:14:23,829 - Waiting for available worker on master.
+2026-12-05 19:14:24,835 - Waiting for available worker on master.
+2026-12-05 19:14:25,844 - Waiting for available worker on master.
+2026-12-05 19:14:26,857 - Waiting for available worker on master.
+2026-12-05 19:14:27,858 - Waiting for available worker on master.
+2026-12-05 19:14:28,865 - Waiting for available worker on master.
+2026-12-05 19:14:29,868 - Waiting for available worker on master.
+2026-12-05 19:14:30,870 - Waiting for available worker on master.
+2026-12-05 19:14:31,883 - Waiting for available worker on master.
+2026-12-05 19:14:32,888 - Waiting for available worker on master.
+2026-12-05 19:14:33,888 - Waiting for available worker on master.
+2026-12-05 19:14:34,892 - Waiting for available worker on master.
+2026-12-05 19:14:35,907 - Waiting for available worker on master.
+2026-12-05 19:14:36,911 - Waiting for available worker on master.
+2026-12-05 19:14:37,915 - Waiting for available worker on master.
+2026-12-05 19:14:38,930 - Waiting for available worker on master.
+2026-12-05 19:14:39,947 - Waiting for available worker on master.
+2026-12-05 19:14:40,961 - Waiting for available worker on master.
+2026-12-05 19:14:41,962 - Waiting for available worker on master.
+2026-12-05 19:14:42,974 - Waiting for available worker on master.
+2026-12-05 19:14:43,986 - Waiting for available worker on master.
+2026-12-05 19:14:44,988 - Waiting for available worker on master.
+2026-12-05 19:14:45,990 - Waiting for available worker on master.
+2026-12-05 19:14:46,336 - Finished execution of experiment 7
+2026-12-05 19:14:46,338 - Return code of the experiment was 0
+2026-12-05 19:14:46,338 - Worker finished execution of experiment 7 with return code 0
+2026-12-05 19:14:46,338 - Master received finished experiment 7
+2026-12-05 19:14:46,338 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:14:46,338 - Experiment 7 finished with return code 0 and it was not cancelled.
+2026-12-05 19:14:46,984 - Master sending experiment 2 to worker
+2026-12-05 19:14:46,984 - Worker to execute experiment 2
+2026-12-05 19:14:46,984 - # Starting execution of experiment 2
+2026-12-05 19:14:46,984 - # Executing exp 2: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 2 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --episodes 290 --gamma 0.9115 --epsilon-decay 0.9921
+2026-12-05 19:14:46,995 - Waiting for available worker on master.
+2026-12-05 19:14:48,007 - Waiting for available worker on master.
+2026-12-05 19:14:49,008 - Waiting for available worker on master.
+2026-12-05 19:14:50,016 - Waiting for available worker on master.
+2026-12-05 19:14:51,024 - Waiting for available worker on master.
+2026-12-05 19:14:52,028 - Waiting for available worker on master.
+2026-12-05 19:14:53,042 - Waiting for available worker on master.
+2026-12-05 19:14:54,054 - Waiting for available worker on master.
+2026-12-05 19:14:55,060 - Waiting for available worker on master.
+2026-12-05 19:14:56,073 - Waiting for available worker on master.
+2026-12-05 19:14:57,088 - Waiting for available worker on master.
+2026-12-05 19:14:58,102 - Waiting for available worker on master.
+2026-12-05 19:14:59,106 - Waiting for available worker on master.
+2026-12-05 19:15:00,119 - Waiting for available worker on master.
+2026-12-05 19:15:01,133 - Waiting for available worker on master.
+2026-12-05 19:15:02,137 - Waiting for available worker on master.
+2026-12-05 19:15:03,140 - Waiting for available worker on master.
+2026-12-05 19:15:04,152 - Waiting for available worker on master.
+2026-12-05 19:15:05,166 - Waiting for available worker on master.
+2026-12-05 19:15:06,169 - Waiting for available worker on master.
+2026-12-05 19:15:07,181 - Waiting for available worker on master.
+2026-12-05 19:15:08,185 - Waiting for available worker on master.
+2026-12-05 19:15:09,199 - Waiting for available worker on master.
+2026-12-05 19:15:10,199 - Waiting for available worker on master.
+2026-12-05 19:15:11,204 - Waiting for available worker on master.
+2026-12-05 19:15:12,218 - Waiting for available worker on master.
+2026-12-05 19:15:13,220 - Waiting for available worker on master.
+2026-12-05 19:15:14,232 - Waiting for available worker on master.
+2026-12-05 19:15:15,232 - Waiting for available worker on master.
+2026-12-05 19:15:16,238 - Waiting for available worker on master.
+2026-12-05 19:15:17,253 - Waiting for available worker on master.
+2026-12-05 19:15:18,265 - Waiting for available worker on master.
+2026-12-05 19:15:19,266 - Waiting for available worker on master.
+2026-12-05 19:15:20,267 - Waiting for available worker on master.
+2026-12-05 19:15:21,272 - Waiting for available worker on master.
+2026-12-05 19:15:22,284 - Waiting for available worker on master.
+2026-12-05 19:15:23,297 - Waiting for available worker on master.
+2026-12-05 19:15:24,312 - Waiting for available worker on master.
+2026-12-05 19:15:25,324 - Waiting for available worker on master.
+2026-12-05 19:15:26,339 - Waiting for available worker on master.
+2026-12-05 19:15:27,342 - Waiting for available worker on master.
+2026-12-05 19:15:28,356 - Waiting for available worker on master.
+2026-12-05 19:15:29,358 - Waiting for available worker on master.
+2026-12-05 19:15:30,366 - Waiting for available worker on master.
+2026-12-05 19:15:31,378 - Waiting for available worker on master.
+2026-12-05 19:15:32,379 - Waiting for available worker on master.
+2026-12-05 19:15:33,394 - Waiting for available worker on master.
+2026-12-05 19:15:34,394 - Waiting for available worker on master.
+2026-12-05 19:15:35,409 - Waiting for available worker on master.
+2026-12-05 19:15:36,409 - Waiting for available worker on master.
+2026-12-05 19:15:37,424 - Waiting for available worker on master.
+2026-12-05 19:15:38,438 - Waiting for available worker on master.
+2026-12-05 19:15:39,452 - Waiting for available worker on master.
+2026-12-05 19:15:40,466 - Waiting for available worker on master.
+2026-12-05 19:15:41,480 - Waiting for available worker on master.
+2026-12-05 19:15:42,494 - Waiting for available worker on master.
+2026-12-05 19:15:42,923 - Finished execution of experiment 2
+2026-12-05 19:15:42,923 - Return code of the experiment was 0
+2026-12-05 19:15:42,923 - Worker finished execution of experiment 2 with return code 0
+2026-12-05 19:15:42,923 - Master received finished experiment 2
+2026-12-05 19:15:42,923 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:15:42,923 - Experiment 2 finished with return code 0 and it was not cancelled.
+2026-12-05 19:15:43,500 - Master sending experiment 5 to worker
+2026-12-05 19:15:43,500 - Worker to execute experiment 5
+2026-12-05 19:15:43,500 - # Starting execution of experiment 5
+2026-12-05 19:15:43,500 - # Executing exp 5: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 2 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --episodes 290 --gamma 0.9115 --epsilon-decay 0.9921
+2026-12-05 19:15:43,507 - Waiting for available worker on master.
+2026-12-05 19:15:44,519 - Waiting for available worker on master.
+2026-12-05 19:15:45,522 - Waiting for available worker on master.
+2026-12-05 19:15:46,530 - Waiting for available worker on master.
+2026-12-05 19:15:47,544 - Waiting for available worker on master.
+2026-12-05 19:15:48,553 - Waiting for available worker on master.
+2026-12-05 19:15:49,554 - Waiting for available worker on master.
+2026-12-05 19:15:50,556 - Waiting for available worker on master.
+2026-12-05 19:15:51,556 - Waiting for available worker on master.
+2026-12-05 19:15:52,568 - Waiting for available worker on master.
+2026-12-05 19:15:53,582 - Waiting for available worker on master.
+2026-12-05 19:15:54,583 - Waiting for available worker on master.
+2026-12-05 19:15:55,593 - Waiting for available worker on master.
+2026-12-05 19:15:56,605 - Waiting for available worker on master.
+2026-12-05 19:15:57,618 - Waiting for available worker on master.
+2026-12-05 19:15:58,619 - Waiting for available worker on master.
+2026-12-05 19:15:59,632 - Waiting for available worker on master.
+2026-12-05 19:16:00,645 - Waiting for available worker on master.
+2026-12-05 19:16:01,660 - Waiting for available worker on master.
+2026-12-05 19:16:02,660 - Waiting for available worker on master.
+2026-12-05 19:16:03,671 - Waiting for available worker on master.
+2026-12-05 19:16:04,683 - Waiting for available worker on master.
+2026-12-05 19:16:05,698 - Waiting for available worker on master.
+2026-12-05 19:16:06,700 - Waiting for available worker on master.
+2026-12-05 19:16:07,710 - Waiting for available worker on master.
+2026-12-05 19:16:08,725 - Waiting for available worker on master.
+2026-12-05 19:16:09,740 - Waiting for available worker on master.
+2026-12-05 19:16:10,752 - Waiting for available worker on master.
+2026-12-05 19:16:11,765 - Waiting for available worker on master.
+2026-12-05 19:16:12,771 - Waiting for available worker on master.
+2026-12-05 19:16:13,786 - Waiting for available worker on master.
+2026-12-05 19:16:14,802 - Waiting for available worker on master.
+2026-12-05 19:16:15,817 - Waiting for available worker on master.
+2026-12-05 19:16:16,830 - Waiting for available worker on master.
+2026-12-05 19:16:17,842 - Waiting for available worker on master.
+2026-12-05 19:16:18,857 - Waiting for available worker on master.
+2026-12-05 19:16:19,857 - Waiting for available worker on master.
+2026-12-05 19:16:20,871 - Waiting for available worker on master.
+2026-12-05 19:16:21,873 - Waiting for available worker on master.
+2026-12-05 19:16:22,888 - Waiting for available worker on master.
+2026-12-05 19:16:23,902 - Waiting for available worker on master.
+2026-12-05 19:16:24,916 - Waiting for available worker on master.
+2026-12-05 19:16:25,920 - Waiting for available worker on master.
+2026-12-05 19:16:26,921 - Waiting for available worker on master.
+2026-12-05 19:16:27,933 - Waiting for available worker on master.
+2026-12-05 19:16:28,936 - Waiting for available worker on master.
+2026-12-05 19:16:29,938 - Waiting for available worker on master.
+2026-12-05 19:16:30,953 - Waiting for available worker on master.
+2026-12-05 19:16:31,955 - Waiting for available worker on master.
+2026-12-05 19:16:32,957 - Waiting for available worker on master.
+2026-12-05 19:16:33,832 - Finished execution of experiment 5
+2026-12-05 19:16:33,832 - Return code of the experiment was 0
+2026-12-05 19:16:33,832 - Worker finished execution of experiment 5 with return code 0
+2026-12-05 19:16:33,832 - Master received finished experiment 5
+2026-12-05 19:16:33,832 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:16:33,832 - Experiment 5 finished with return code 0 and it was not cancelled.
+2026-12-05 19:16:33,961 - Master sending experiment 8 to worker
+2026-12-05 19:16:33,961 - Worker to execute experiment 8
+2026-12-05 19:16:33,961 - # Starting execution of experiment 8
+2026-12-05 19:16:33,961 - # Executing exp 8: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 2 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --episodes 290 --gamma 0.9115 --epsilon-decay 0.9921
+2026-12-05 19:16:33,968 - Waiting for available worker on master.
+2026-12-05 19:16:34,980 - Waiting for available worker on master.
+2026-12-05 19:16:35,986 - Waiting for available worker on master.
+2026-12-05 19:16:36,994 - Waiting for available worker on master.
+2026-12-05 19:16:38,000 - Waiting for available worker on master.
+2026-12-05 19:16:39,013 - Waiting for available worker on master.
+2026-12-05 19:16:40,027 - Waiting for available worker on master.
+2026-12-05 19:16:41,042 - Waiting for available worker on master.
+2026-12-05 19:16:42,057 - Waiting for available worker on master.
+2026-12-05 19:16:43,073 - Waiting for available worker on master.
+2026-12-05 19:16:44,074 - Waiting for available worker on master.
+2026-12-05 19:16:45,082 - Waiting for available worker on master.
+2026-12-05 19:16:46,087 - Waiting for available worker on master.
+2026-12-05 19:16:47,091 - Waiting for available worker on master.
+2026-12-05 19:16:48,105 - Waiting for available worker on master.
+2026-12-05 19:16:49,120 - Waiting for available worker on master.
+2026-12-05 19:16:50,124 - Waiting for available worker on master.
+2026-12-05 19:16:51,139 - Waiting for available worker on master.
+2026-12-05 19:16:52,143 - Waiting for available worker on master.
+2026-12-05 19:16:53,154 - Waiting for available worker on master.
+2026-12-05 19:16:54,161 - Waiting for available worker on master.
+2026-12-05 19:16:55,165 - Waiting for available worker on master.
+2026-12-05 19:16:56,180 - Waiting for available worker on master.
+2026-12-05 19:16:57,182 - Waiting for available worker on master.
+2026-12-05 19:16:58,195 - Waiting for available worker on master.
+2026-12-05 19:16:59,206 - Waiting for available worker on master.
+2026-12-05 19:17:00,208 - Waiting for available worker on master.
+2026-12-05 19:17:01,209 - Waiting for available worker on master.
+2026-12-05 19:17:02,224 - Waiting for available worker on master.
+2026-12-05 19:17:03,229 - Waiting for available worker on master.
+2026-12-05 19:17:04,231 - Waiting for available worker on master.
+2026-12-05 19:17:05,232 - Waiting for available worker on master.
+2026-12-05 19:17:06,232 - Waiting for available worker on master.
+2026-12-05 19:17:07,246 - Waiting for available worker on master.
+2026-12-05 19:17:08,248 - Waiting for available worker on master.
+2026-12-05 19:17:09,262 - Waiting for available worker on master.
+2026-12-05 19:17:10,277 - Waiting for available worker on master.
+2026-12-05 19:17:11,280 - Waiting for available worker on master.
+2026-12-05 19:17:12,295 - Waiting for available worker on master.
+2026-12-05 19:17:13,306 - Waiting for available worker on master.
+2026-12-05 19:17:14,307 - Waiting for available worker on master.
+2026-12-05 19:17:15,323 - Waiting for available worker on master.
+2026-12-05 19:17:16,324 - Waiting for available worker on master.
+2026-12-05 19:17:17,324 - Waiting for available worker on master.
+2026-12-05 19:17:18,325 - Waiting for available worker on master.
+2026-12-05 19:17:19,339 - Waiting for available worker on master.
+2026-12-05 19:17:20,339 - Waiting for available worker on master.
+2026-12-05 19:17:21,353 - Waiting for available worker on master.
+2026-12-05 19:17:22,367 - Waiting for available worker on master.
+2026-12-05 19:17:23,367 - Waiting for available worker on master.
+2026-12-05 19:17:23,903 - Finished execution of experiment 8
+2026-12-05 19:17:23,903 - Return code of the experiment was 0
+2026-12-05 19:17:23,904 - Worker finished execution of experiment 8 with return code 0
+2026-12-05 19:17:23,904 - Master received finished experiment 8
+2026-12-05 19:17:23,904 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:17:23,904 - Experiment 8 finished with return code 0 and it was not cancelled.
+2026-12-05 19:17:23,914 - Submitting experiments with ids [10, 11, 12] to queue 1
+2026-12-05 19:17:24,385 - Master sending experiment 3 to worker
+2026-12-05 19:17:24,385 - Worker to execute experiment 3
+2026-12-05 19:17:24,385 - # Starting execution of experiment 3
+2026-12-05 19:17:24,385 - # Executing exp 3: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 3 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --episodes 62 --gamma 0.9727 --epsilon-decay 0.992
+2026-12-05 19:17:24,391 - Waiting for available worker on master.
+2026-12-05 19:17:25,391 - Waiting for available worker on master.
+2026-12-05 19:17:26,397 - Waiting for available worker on master.
+2026-12-05 19:17:27,405 - Waiting for available worker on master.
+2026-12-05 19:17:28,408 - Waiting for available worker on master.
+2026-12-05 19:17:29,409 - Waiting for available worker on master.
+2026-12-05 19:17:30,414 - Waiting for available worker on master.
+2026-12-05 19:17:31,415 - Waiting for available worker on master.
+2026-12-05 19:17:32,430 - Waiting for available worker on master.
+2026-12-05 19:17:33,436 - Waiting for available worker on master.
+2026-12-05 19:17:34,449 - Waiting for available worker on master.
+2026-12-05 19:17:35,462 - Waiting for available worker on master.
+2026-12-05 19:17:36,238 - Finished execution of experiment 3
+2026-12-05 19:17:36,238 - Return code of the experiment was 0
+2026-12-05 19:17:36,238 - Worker finished execution of experiment 3 with return code 0
+2026-12-05 19:17:36,238 - Master received finished experiment 3
+2026-12-05 19:17:36,238 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:17:36,238 - Experiment 3 finished with return code 0 and it was not cancelled.
+2026-12-05 19:17:36,464 - Master sending experiment 6 to worker
+2026-12-05 19:17:36,464 - Worker to execute experiment 6
+2026-12-05 19:17:36,464 - # Starting execution of experiment 6
+2026-12-05 19:17:36,464 - # Executing exp 6: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 3 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --episodes 62 --gamma 0.9727 --epsilon-decay 0.992
+2026-12-05 19:17:36,471 - Waiting for available worker on master.
+2026-12-05 19:17:37,486 - Waiting for available worker on master.
+2026-12-05 19:17:38,495 - Waiting for available worker on master.
+2026-12-05 19:17:39,502 - Waiting for available worker on master.
+2026-12-05 19:17:40,515 - Waiting for available worker on master.
+2026-12-05 19:17:41,516 - Waiting for available worker on master.
+2026-12-05 19:17:42,521 - Waiting for available worker on master.
+2026-12-05 19:17:43,531 - Waiting for available worker on master.
+2026-12-05 19:17:44,539 - Waiting for available worker on master.
+2026-12-05 19:17:45,552 - Waiting for available worker on master.
+2026-12-05 19:17:46,566 - Waiting for available worker on master.
+2026-12-05 19:17:47,573 - Waiting for available worker on master.
+2026-12-05 19:17:48,303 - Finished execution of experiment 6
+2026-12-05 19:17:48,303 - Return code of the experiment was 0
+2026-12-05 19:17:48,303 - Worker finished execution of experiment 6 with return code 0
+2026-12-05 19:17:48,303 - Master received finished experiment 6
+2026-12-05 19:17:48,304 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:17:48,304 - Experiment 6 finished with return code 0 and it was not cancelled.
+2026-12-05 19:17:48,575 - Master sending experiment 9 to worker
+2026-12-05 19:17:48,575 - Worker to execute experiment 9
+2026-12-05 19:17:48,575 - # Starting execution of experiment 9
+2026-12-05 19:17:48,575 - # Executing exp 9: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 3 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --episodes 62 --gamma 0.9727 --epsilon-decay 0.992
+2026-12-05 19:17:48,582 - Waiting for available worker on master.
+2026-12-05 19:17:49,596 - Waiting for available worker on master.
+2026-12-05 19:17:50,601 - Waiting for available worker on master.
+2026-12-05 19:17:51,606 - Waiting for available worker on master.
+2026-12-05 19:17:52,617 - Waiting for available worker on master.
+2026-12-05 19:17:53,622 - Waiting for available worker on master.
+2026-12-05 19:17:54,636 - Waiting for available worker on master.
+2026-12-05 19:17:55,649 - Waiting for available worker on master.
+2026-12-05 19:17:56,650 - Waiting for available worker on master.
+2026-12-05 19:17:57,665 - Waiting for available worker on master.
+2026-12-05 19:17:58,679 - Waiting for available worker on master.
+2026-12-05 19:17:59,680 - Waiting for available worker on master.
+2026-12-05 19:18:00,306 - Finished execution of experiment 9
+2026-12-05 19:18:00,306 - Return code of the experiment was 0
+2026-12-05 19:18:00,306 - Worker finished execution of experiment 9 with return code 0
+2026-12-05 19:18:00,306 - Master received finished experiment 9
+2026-12-05 19:18:00,306 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:18:00,306 - Experiment 9 finished with return code 0 and it was not cancelled.
+2026-12-05 19:18:00,679 - Master sending experiment 10 to worker
+2026-12-05 19:18:00,679 - Worker to execute experiment 10
+2026-12-05 19:18:00,679 - # Starting execution of experiment 10
+2026-12-05 19:18:00,679 - # Executing exp 10: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 4 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --episodes 173 --gamma 0.9039 --epsilon-decay 0.9971
+2026-12-05 19:18:00,687 - Waiting for available worker on master.
+2026-12-05 19:18:01,697 - Waiting for available worker on master.
+2026-12-05 19:18:02,707 - Waiting for available worker on master.
+2026-12-05 19:18:03,710 - Waiting for available worker on master.
+2026-12-05 19:18:04,718 - Waiting for available worker on master.
+2026-12-05 19:18:05,733 - Waiting for available worker on master.
+2026-12-05 19:18:06,733 - Waiting for available worker on master.
+2026-12-05 19:18:07,744 - Waiting for available worker on master.
+2026-12-05 19:18:08,759 - Waiting for available worker on master.
+2026-12-05 19:18:09,772 - Waiting for available worker on master.
+2026-12-05 19:18:10,787 - Waiting for available worker on master.
+2026-12-05 19:18:11,789 - Waiting for available worker on master.
+2026-12-05 19:18:12,792 - Waiting for available worker on master.
+2026-12-05 19:18:13,802 - Waiting for available worker on master.
+2026-12-05 19:18:14,815 - Waiting for available worker on master.
+2026-12-05 19:18:15,829 - Waiting for available worker on master.
+2026-12-05 19:18:16,844 - Waiting for available worker on master.
+2026-12-05 19:18:17,858 - Waiting for available worker on master.
+2026-12-05 19:18:18,870 - Waiting for available worker on master.
+2026-12-05 19:18:19,881 - Waiting for available worker on master.
+2026-12-05 19:18:20,883 - Waiting for available worker on master.
+2026-12-05 19:18:21,888 - Waiting for available worker on master.
+2026-12-05 19:18:22,903 - Waiting for available worker on master.
+2026-12-05 19:18:23,916 - Waiting for available worker on master.
+2026-12-05 19:18:24,922 - Waiting for available worker on master.
+2026-12-05 19:18:25,924 - Waiting for available worker on master.
+2026-12-05 19:18:26,939 - Waiting for available worker on master.
+2026-12-05 19:18:27,951 - Waiting for available worker on master.
+2026-12-05 19:18:28,954 - Waiting for available worker on master.
+2026-12-05 19:18:29,967 - Waiting for available worker on master.
+2026-12-05 19:18:30,529 - Finished execution of experiment 10
+2026-12-05 19:18:30,529 - Return code of the experiment was 0
+2026-12-05 19:18:30,529 - Worker finished execution of experiment 10 with return code 0
+2026-12-05 19:18:30,529 - Master received finished experiment 10
+2026-12-05 19:18:30,529 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:18:30,529 - Experiment 10 finished with return code 0 and it was not cancelled.
+2026-12-05 19:18:30,977 - Master sending experiment 11 to worker
+2026-12-05 19:18:30,977 - Worker to execute experiment 11
+2026-12-05 19:18:30,977 - # Starting execution of experiment 11
+2026-12-05 19:18:30,977 - # Executing exp 11: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 4 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --episodes 173 --gamma 0.9039 --epsilon-decay 0.9971
+2026-12-05 19:18:30,986 - Waiting for available worker on master.
+2026-12-05 19:18:31,994 - Waiting for available worker on master.
+2026-12-05 19:18:33,001 - Waiting for available worker on master.
+2026-12-05 19:18:34,009 - Waiting for available worker on master.
+2026-12-05 19:18:35,010 - Waiting for available worker on master.
+2026-12-05 19:18:36,023 - Waiting for available worker on master.
+2026-12-05 19:18:37,038 - Waiting for available worker on master.
+2026-12-05 19:18:38,040 - Waiting for available worker on master.
+2026-12-05 19:18:39,054 - Waiting for available worker on master.
+2026-12-05 19:18:40,059 - Waiting for available worker on master.
+2026-12-05 19:18:41,073 - Waiting for available worker on master.
+2026-12-05 19:18:42,084 - Waiting for available worker on master.
+2026-12-05 19:18:43,099 - Waiting for available worker on master.
+2026-12-05 19:18:44,100 - Waiting for available worker on master.
+2026-12-05 19:18:45,104 - Waiting for available worker on master.
+2026-12-05 19:18:46,119 - Waiting for available worker on master.
+2026-12-05 19:18:47,122 - Waiting for available worker on master.
+2026-12-05 19:18:48,135 - Waiting for available worker on master.
+2026-12-05 19:18:49,142 - Waiting for available worker on master.
+2026-12-05 19:18:50,155 - Waiting for available worker on master.
+2026-12-05 19:18:51,156 - Waiting for available worker on master.
+2026-12-05 19:18:52,167 - Waiting for available worker on master.
+2026-12-05 19:18:53,169 - Waiting for available worker on master.
+2026-12-05 19:18:54,183 - Waiting for available worker on master.
+2026-12-05 19:18:55,184 - Waiting for available worker on master.
+2026-12-05 19:18:56,184 - Waiting for available worker on master.
+2026-12-05 19:18:57,192 - Waiting for available worker on master.
+2026-12-05 19:18:58,206 - Waiting for available worker on master.
+2026-12-05 19:18:59,208 - Waiting for available worker on master.
+2026-12-05 19:19:00,209 - Waiting for available worker on master.
+2026-12-05 19:19:01,112 - Finished execution of experiment 11
+2026-12-05 19:19:01,112 - Return code of the experiment was 0
+2026-12-05 19:19:01,112 - Worker finished execution of experiment 11 with return code 0
+2026-12-05 19:19:01,112 - Master received finished experiment 11
+2026-12-05 19:19:01,112 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:19:01,112 - Experiment 11 finished with return code 0 and it was not cancelled.
+2026-12-05 19:19:01,211 - Master sending experiment 12 to worker
+2026-12-05 19:19:01,211 - Worker to execute experiment 12
+2026-12-05 19:19:01,211 - # Starting execution of experiment 12
+2026-12-05 19:19:01,211 - # Executing exp 12: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 4 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --episodes 173 --gamma 0.9039 --epsilon-decay 0.9971
+2026-12-05 19:19:01,218 - Waiting for available worker on master.
+2026-12-05 19:19:02,226 - Waiting for available worker on master.
+2026-12-05 19:19:03,232 - Waiting for available worker on master.
+2026-12-05 19:19:04,238 - Waiting for available worker on master.
+2026-12-05 19:19:05,239 - Waiting for available worker on master.
+2026-12-05 19:19:06,240 - Waiting for available worker on master.
+2026-12-05 19:19:07,242 - Waiting for available worker on master.
+2026-12-05 19:19:08,255 - Waiting for available worker on master.
+2026-12-05 19:19:09,266 - Waiting for available worker on master.
+2026-12-05 19:19:10,281 - Waiting for available worker on master.
+2026-12-05 19:19:11,295 - Waiting for available worker on master.
+2026-12-05 19:19:12,297 - Waiting for available worker on master.
+2026-12-05 19:19:13,298 - Waiting for available worker on master.
+2026-12-05 19:19:14,301 - Waiting for available worker on master.
+2026-12-05 19:19:15,312 - Waiting for available worker on master.
+2026-12-05 19:19:16,327 - Waiting for available worker on master.
+2026-12-05 19:19:17,340 - Waiting for available worker on master.
+2026-12-05 19:19:18,355 - Waiting for available worker on master.
+2026-12-05 19:19:19,356 - Waiting for available worker on master.
+2026-12-05 19:19:20,371 - Waiting for available worker on master.
+2026-12-05 19:19:21,384 - Waiting for available worker on master.
+2026-12-05 19:19:22,398 - Waiting for available worker on master.
+2026-12-05 19:19:23,414 - Waiting for available worker on master.
+2026-12-05 19:19:24,430 - Waiting for available worker on master.
+2026-12-05 19:19:25,430 - Waiting for available worker on master.
+2026-12-05 19:19:26,442 - Waiting for available worker on master.
+2026-12-05 19:19:27,457 - Waiting for available worker on master.
+2026-12-05 19:19:28,458 - Waiting for available worker on master.
+2026-12-05 19:19:29,461 - Waiting for available worker on master.
+2026-12-05 19:19:30,461 - Waiting for available worker on master.
+2026-12-05 19:19:30,903 - Finished execution of experiment 12
+2026-12-05 19:19:30,903 - Return code of the experiment was 0
+2026-12-05 19:19:30,903 - Worker finished execution of experiment 12 with return code 0
+2026-12-05 19:19:30,903 - Master received finished experiment 12
+2026-12-05 19:19:30,903 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:19:30,903 - Experiment 12 finished with return code 0 and it was not cancelled.
+2026-12-05 19:19:30,918 - Submitting experiments with ids [13] to queue 1
+2026-12-05 19:19:30,918 - Submitting experiments with ids [14] to queue 1
+2026-12-05 19:19:30,918 - Submitting experiments with ids [15] to queue 1
+2026-12-05 19:19:31,452 - Master sending experiment 15 to worker
+2026-12-05 19:19:31,452 - Worker to execute experiment 15
+2026-12-05 19:19:31,452 - # Starting execution of experiment 15
+2026-12-05 19:19:31,452 - # Executing exp 15: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 4 4 6098448 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --episodes 173 --gamma 0.9039 --epsilon-decay 0.9971
+2026-12-05 19:19:31,458 - Waiting for available worker on master.
+2026-12-05 19:19:32,460 - Waiting for available worker on master.
+2026-12-05 19:19:33,464 - Waiting for available worker on master.
+2026-12-05 19:19:34,468 - Waiting for available worker on master.
+2026-12-05 19:19:35,482 - Waiting for available worker on master.
+2026-12-05 19:19:36,484 - Waiting for available worker on master.
+2026-12-05 19:19:37,495 - Waiting for available worker on master.
+2026-12-05 19:19:38,509 - Waiting for available worker on master.
+2026-12-05 19:19:39,512 - Waiting for available worker on master.
+2026-12-05 19:19:40,517 - Waiting for available worker on master.
+2026-12-05 19:19:41,532 - Waiting for available worker on master.
+2026-12-05 19:19:42,547 - Waiting for available worker on master.
+2026-12-05 19:19:43,553 - Waiting for available worker on master.
+2026-12-05 19:19:44,566 - Waiting for available worker on master.
+2026-12-05 19:19:45,581 - Waiting for available worker on master.
+2026-12-05 19:19:46,590 - Waiting for available worker on master.
+2026-12-05 19:19:47,604 - Waiting for available worker on master.
+2026-12-05 19:19:48,617 - Waiting for available worker on master.
+2026-12-05 19:19:49,624 - Waiting for available worker on master.
+2026-12-05 19:19:50,628 - Waiting for available worker on master.
+2026-12-05 19:19:51,642 - Waiting for available worker on master.
+2026-12-05 19:19:52,642 - Waiting for available worker on master.
+2026-12-05 19:19:53,654 - Waiting for available worker on master.
+2026-12-05 19:19:54,656 - Waiting for available worker on master.
+2026-12-05 19:19:55,668 - Waiting for available worker on master.
+2026-12-05 19:19:56,670 - Waiting for available worker on master.
+2026-12-05 19:19:57,675 - Waiting for available worker on master.
+2026-12-05 19:19:58,679 - Waiting for available worker on master.
+2026-12-05 19:19:59,691 - Waiting for available worker on master.
+2026-12-05 19:20:00,694 - Waiting for available worker on master.
+2026-12-05 19:20:01,634 - Finished execution of experiment 15
+2026-12-05 19:20:01,634 - Return code of the experiment was 0
+2026-12-05 19:20:01,634 - Worker finished execution of experiment 15 with return code 0
+2026-12-05 19:20:01,634 - Master received finished experiment 15
+2026-12-05 19:20:01,634 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:20:01,634 - Experiment 15 finished with return code 0 and it was not cancelled.
+2026-12-05 19:20:01,693 - Master sending experiment 14 to worker
+2026-12-05 19:20:01,693 - Worker to execute experiment 14
+2026-12-05 19:20:01,693 - # Starting execution of experiment 14
+2026-12-05 19:20:01,693 - # Executing exp 14: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 3 4 6098448 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --episodes 62 --gamma 0.9727 --epsilon-decay 0.992
+2026-12-05 19:20:01,699 - Waiting for available worker on master.
+2026-12-05 19:20:02,710 - Waiting for available worker on master.
+2026-12-05 19:20:03,721 - Waiting for available worker on master.
+2026-12-05 19:20:04,731 - Waiting for available worker on master.
+2026-12-05 19:20:05,743 - Waiting for available worker on master.
+2026-12-05 19:20:06,758 - Waiting for available worker on master.
+2026-12-05 19:20:07,765 - Waiting for available worker on master.
+2026-12-05 19:20:08,768 - Waiting for available worker on master.
+2026-12-05 19:20:09,779 - Waiting for available worker on master.
+2026-12-05 19:20:10,782 - Waiting for available worker on master.
+2026-12-05 19:20:11,796 - Waiting for available worker on master.
+2026-12-05 19:20:12,811 - Waiting for available worker on master.
+2026-12-05 19:20:13,042 - Finished execution of experiment 14
+2026-12-05 19:20:13,042 - Return code of the experiment was 0
+2026-12-05 19:20:13,042 - Worker finished execution of experiment 14 with return code 0
+2026-12-05 19:20:13,042 - Master received finished experiment 14
+2026-12-05 19:20:13,042 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:20:13,042 - Experiment 14 finished with return code 0 and it was not cancelled.
+2026-12-05 19:20:13,830 - Master sending experiment 13 to worker
+2026-12-05 19:20:13,830 - Worker to execute experiment 13
+2026-12-05 19:20:13,830 - # Starting execution of experiment 13
+2026-12-05 19:20:13,830 - # Executing exp 13: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 2 4 6098448 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --episodes 290 --gamma 0.9115 --epsilon-decay 0.9921
+2026-12-05 19:20:13,838 - Waiting for available worker on master.
+2026-12-05 19:20:14,851 - Waiting for available worker on master.
+2026-12-05 19:20:15,856 - Waiting for available worker on master.
+2026-12-05 19:20:16,870 - Waiting for available worker on master.
+2026-12-05 19:20:17,873 - Waiting for available worker on master.
+2026-12-05 19:20:18,878 - Waiting for available worker on master.
+2026-12-05 19:20:19,880 - Waiting for available worker on master.
+2026-12-05 19:20:20,891 - Waiting for available worker on master.
+2026-12-05 19:20:21,906 - Waiting for available worker on master.
+2026-12-05 19:20:22,916 - Waiting for available worker on master.
+2026-12-05 19:20:23,918 - Waiting for available worker on master.
+2026-12-05 19:20:24,921 - Waiting for available worker on master.
+2026-12-05 19:20:25,936 - Waiting for available worker on master.
+2026-12-05 19:20:26,936 - Waiting for available worker on master.
+2026-12-05 19:20:27,949 - Waiting for available worker on master.
+2026-12-05 19:20:28,963 - Waiting for available worker on master.
+2026-12-05 19:20:29,979 - Waiting for available worker on master.
+2026-12-05 19:20:30,993 - Waiting for available worker on master.
+2026-12-05 19:20:32,007 - Waiting for available worker on master.
+2026-12-05 19:20:33,008 - Waiting for available worker on master.
+2026-12-05 19:20:34,008 - Waiting for available worker on master.
+2026-12-05 19:20:35,010 - Waiting for available worker on master.
+2026-12-05 19:20:36,017 - Waiting for available worker on master.
+2026-12-05 19:20:37,020 - Waiting for available worker on master.
+2026-12-05 19:20:38,022 - Waiting for available worker on master.
+2026-12-05 19:20:39,032 - Waiting for available worker on master.
+2026-12-05 19:20:40,036 - Waiting for available worker on master.
+2026-12-05 19:20:41,049 - Waiting for available worker on master.
+2026-12-05 19:20:42,051 - Waiting for available worker on master.
+2026-12-05 19:20:43,052 - Waiting for available worker on master.
+2026-12-05 19:20:44,065 - Waiting for available worker on master.
+2026-12-05 19:20:45,078 - Waiting for available worker on master.
+2026-12-05 19:20:46,079 - Waiting for available worker on master.
+2026-12-05 19:20:47,079 - Waiting for available worker on master.
+2026-12-05 19:20:48,091 - Waiting for available worker on master.
+2026-12-05 19:20:49,094 - Waiting for available worker on master.
+2026-12-05 19:20:50,097 - Waiting for available worker on master.
+2026-12-05 19:20:51,101 - Waiting for available worker on master.
+2026-12-05 19:20:52,103 - Waiting for available worker on master.
+2026-12-05 19:20:53,106 - Waiting for available worker on master.
+2026-12-05 19:20:54,112 - Waiting for available worker on master.
+2026-12-05 19:20:55,125 - Waiting for available worker on master.
+2026-12-05 19:20:56,132 - Waiting for available worker on master.
+2026-12-05 19:20:57,133 - Waiting for available worker on master.
+2026-12-05 19:20:58,144 - Waiting for available worker on master.
+2026-12-05 19:20:59,149 - Waiting for available worker on master.
+2026-12-05 19:21:00,152 - Waiting for available worker on master.
+2026-12-05 19:21:01,167 - Waiting for available worker on master.
+2026-12-05 19:21:02,159 - Waiting for available worker on master.
+2026-12-05 19:21:02,168 - Finished execution of experiment 13
+2026-12-05 19:21:02,168 - Return code of the experiment was 0
+2026-12-05 19:21:02,168 - Worker finished execution of experiment 13 with return code 0
+2026-12-05 19:21:02,168 - Master received finished experiment 13
+2026-12-05 19:21:02,168 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:21:02,168 - Experiment 13 finished with return code 0 and it was not cancelled.
+2026-12-05 19:21:02,176 - Submitting experiments with ids [16] to queue 1
+2026-12-05 19:21:02,176 - Submitting experiments with ids [17] to queue 1
+2026-12-05 19:21:02,176 - Submitting experiments with ids [18] to queue 1
+2026-12-05 19:21:03,168 - Master sending experiment 18 to worker
+2026-12-05 19:21:03,168 - Worker to execute experiment 18
+2026-12-05 19:21:03,168 - # Starting execution of experiment 18
+2026-12-05 19:21:03,168 - # Executing exp 18: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 4 5 439383 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --episodes 173 --gamma 0.9039 --epsilon-decay 0.9971
+2026-12-05 19:21:03,175 - Waiting for available worker on master.
+2026-12-05 19:21:04,183 - Waiting for available worker on master.
+2026-12-05 19:21:05,184 - Waiting for available worker on master.
+2026-12-05 19:21:06,189 - Waiting for available worker on master.
+2026-12-05 19:21:07,203 - Waiting for available worker on master.
+2026-12-05 19:21:08,205 - Waiting for available worker on master.
+2026-12-05 19:21:09,207 - Waiting for available worker on master.
+2026-12-05 19:21:10,220 - Waiting for available worker on master.
+2026-12-05 19:21:11,234 - Waiting for available worker on master.
+2026-12-05 19:21:12,240 - Waiting for available worker on master.
+2026-12-05 19:21:13,255 - Waiting for available worker on master.
+2026-12-05 19:21:14,258 - Waiting for available worker on master.
+2026-12-05 19:21:15,263 - Waiting for available worker on master.
+2026-12-05 19:21:16,279 - Waiting for available worker on master.
+2026-12-05 19:21:17,294 - Waiting for available worker on master.
+2026-12-05 19:21:18,297 - Waiting for available worker on master.
+2026-12-05 19:21:19,298 - Waiting for available worker on master.
+2026-12-05 19:21:20,300 - Waiting for available worker on master.
+2026-12-05 19:21:21,310 - Waiting for available worker on master.
+2026-12-05 19:21:22,312 - Waiting for available worker on master.
+2026-12-05 19:21:23,325 - Waiting for available worker on master.
+2026-12-05 19:21:24,329 - Waiting for available worker on master.
+2026-12-05 19:21:25,333 - Waiting for available worker on master.
+2026-12-05 19:21:26,345 - Waiting for available worker on master.
+2026-12-05 19:21:27,358 - Waiting for available worker on master.
+2026-12-05 19:21:28,373 - Waiting for available worker on master.
+2026-12-05 19:21:29,387 - Waiting for available worker on master.
+2026-12-05 19:21:30,393 - Waiting for available worker on master.
+2026-12-05 19:21:31,408 - Waiting for available worker on master.
+2026-12-05 19:21:32,423 - Waiting for available worker on master.
+2026-12-05 19:21:32,692 - Finished execution of experiment 18
+2026-12-05 19:21:32,692 - Return code of the experiment was 0
+2026-12-05 19:21:32,692 - Worker finished execution of experiment 18 with return code 0
+2026-12-05 19:21:32,692 - Master received finished experiment 18
+2026-12-05 19:21:32,692 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:21:32,692 - Experiment 18 finished with return code 0 and it was not cancelled.
+2026-12-05 19:21:33,441 - Master sending experiment 17 to worker
+2026-12-05 19:21:33,441 - Worker to execute experiment 17
+2026-12-05 19:21:33,441 - # Starting execution of experiment 17
+2026-12-05 19:21:33,441 - # Executing exp 17: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 3 5 439383 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --episodes 62 --gamma 0.9727 --epsilon-decay 0.992
+2026-12-05 19:21:33,448 - Waiting for available worker on master.
+2026-12-05 19:21:34,456 - Waiting for available worker on master.
+2026-12-05 19:21:35,456 - Waiting for available worker on master.
+2026-12-05 19:21:36,459 - Waiting for available worker on master.
+2026-12-05 19:21:37,463 - Waiting for available worker on master.
+2026-12-05 19:21:38,470 - Waiting for available worker on master.
+2026-12-05 19:21:39,483 - Waiting for available worker on master.
+2026-12-05 19:21:40,486 - Waiting for available worker on master.
+2026-12-05 19:21:41,496 - Waiting for available worker on master.
+2026-12-05 19:21:42,497 - Waiting for available worker on master.
+2026-12-05 19:21:43,508 - Waiting for available worker on master.
+2026-12-05 19:21:44,512 - Waiting for available worker on master.
+2026-12-05 19:21:44,832 - Finished execution of experiment 17
+2026-12-05 19:21:44,832 - Return code of the experiment was 0
+2026-12-05 19:21:44,832 - Worker finished execution of experiment 17 with return code 0
+2026-12-05 19:21:44,832 - Master received finished experiment 17
+2026-12-05 19:21:44,832 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:21:44,832 - Experiment 17 finished with return code 0 and it was not cancelled.
+2026-12-05 19:21:45,524 - Master sending experiment 16 to worker
+2026-12-05 19:21:45,524 - Worker to execute experiment 16
+2026-12-05 19:21:45,524 - # Starting execution of experiment 16
+2026-12-05 19:21:45,524 - # Executing exp 16: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 2 5 439383 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --episodes 290 --gamma 0.9115 --epsilon-decay 0.9921
+2026-12-05 19:21:45,530 - Waiting for available worker on master.
+2026-12-05 19:21:46,532 - Waiting for available worker on master.
+2026-12-05 19:21:47,544 - Waiting for available worker on master.
+2026-12-05 19:21:48,555 - Waiting for available worker on master.
+2026-12-05 19:21:49,555 - Waiting for available worker on master.
+2026-12-05 19:21:50,568 - Waiting for available worker on master.
+2026-12-05 19:21:51,583 - Waiting for available worker on master.
+2026-12-05 19:21:52,585 - Waiting for available worker on master.
+2026-12-05 19:21:53,599 - Waiting for available worker on master.
+2026-12-05 19:21:54,614 - Waiting for available worker on master.
+2026-12-05 19:21:55,617 - Waiting for available worker on master.
+2026-12-05 19:21:56,630 - Waiting for available worker on master.
+2026-12-05 19:21:57,645 - Waiting for available worker on master.
+2026-12-05 19:21:58,647 - Waiting for available worker on master.
+2026-12-05 19:21:59,661 - Waiting for available worker on master.
+2026-12-05 19:22:00,668 - Waiting for available worker on master.
+2026-12-05 19:22:01,679 - Waiting for available worker on master.
+2026-12-05 19:22:02,679 - Waiting for available worker on master.
+2026-12-05 19:22:03,680 - Waiting for available worker on master.
+2026-12-05 19:22:04,682 - Waiting for available worker on master.
+2026-12-05 19:22:05,684 - Waiting for available worker on master.
+2026-12-05 19:22:06,697 - Waiting for available worker on master.
+2026-12-05 19:22:07,706 - Waiting for available worker on master.
+2026-12-05 19:22:08,719 - Waiting for available worker on master.
+2026-12-05 19:22:09,721 - Waiting for available worker on master.
+2026-12-05 19:22:10,734 - Waiting for available worker on master.
+2026-12-05 19:22:11,750 - Waiting for available worker on master.
+2026-12-05 19:22:12,765 - Waiting for available worker on master.
+2026-12-05 19:22:13,779 - Waiting for available worker on master.
+2026-12-05 19:22:14,790 - Waiting for available worker on master.
+2026-12-05 19:22:15,790 - Waiting for available worker on master.
+2026-12-05 19:22:16,793 - Waiting for available worker on master.
+2026-12-05 19:22:17,794 - Waiting for available worker on master.
+2026-12-05 19:22:18,808 - Waiting for available worker on master.
+2026-12-05 19:22:19,810 - Waiting for available worker on master.
+2026-12-05 19:22:20,824 - Waiting for available worker on master.
+2026-12-05 19:22:21,827 - Waiting for available worker on master.
+2026-12-05 19:22:22,839 - Waiting for available worker on master.
+2026-12-05 19:22:23,854 - Waiting for available worker on master.
+2026-12-05 19:22:24,866 - Waiting for available worker on master.
+2026-12-05 19:22:25,875 - Waiting for available worker on master.
+2026-12-05 19:22:26,877 - Waiting for available worker on master.
+2026-12-05 19:22:27,889 - Waiting for available worker on master.
+2026-12-05 19:22:28,894 - Waiting for available worker on master.
+2026-12-05 19:22:29,898 - Waiting for available worker on master.
+2026-12-05 19:22:30,899 - Waiting for available worker on master.
+2026-12-05 19:22:31,907 - Waiting for available worker on master.
+2026-12-05 19:22:32,922 - Waiting for available worker on master.
+2026-12-05 19:22:33,848 - Finished execution of experiment 16
+2026-12-05 19:22:33,848 - Return code of the experiment was 0
+2026-12-05 19:22:33,849 - Worker finished execution of experiment 16 with return code 0
+2026-12-05 19:22:33,849 - Master received finished experiment 16
+2026-12-05 19:22:33,849 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:22:33,849 - Experiment 16 finished with return code 0 and it was not cancelled.
+2026-12-05 19:22:33,856 - Submitting experiments with ids [19] to queue 1
+2026-12-05 19:22:33,856 - Submitting experiments with ids [20] to queue 1
+2026-12-05 19:22:33,856 - Submitting experiments with ids [21] to queue 1
+2026-12-05 19:22:33,937 - Master sending experiment 21 to worker
+2026-12-05 19:22:33,937 - Worker to execute experiment 21
+2026-12-05 19:22:33,937 - # Starting execution of experiment 21
+2026-12-05 19:22:33,937 - # Executing exp 21: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 4 6 2401708 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --episodes 173 --gamma 0.9039 --epsilon-decay 0.9971
+2026-12-05 19:22:33,944 - Waiting for available worker on master.
+2026-12-05 19:22:34,952 - Waiting for available worker on master.
+2026-12-05 19:22:35,959 - Waiting for available worker on master.
+2026-12-05 19:22:36,962 - Waiting for available worker on master.
+2026-12-05 19:22:37,978 - Waiting for available worker on master.
+2026-12-05 19:22:38,991 - Waiting for available worker on master.
+2026-12-05 19:22:39,993 - Waiting for available worker on master.
+2026-12-05 19:22:40,994 - Waiting for available worker on master.
+2026-12-05 19:22:41,997 - Waiting for available worker on master.
+2026-12-05 19:22:42,999 - Waiting for available worker on master.
+2026-12-05 19:22:44,003 - Waiting for available worker on master.
+2026-12-05 19:22:45,018 - Waiting for available worker on master.
+2026-12-05 19:22:46,020 - Waiting for available worker on master.
+2026-12-05 19:22:47,026 - Waiting for available worker on master.
+2026-12-05 19:22:48,026 - Waiting for available worker on master.
+2026-12-05 19:22:49,041 - Waiting for available worker on master.
+2026-12-05 19:22:50,056 - Waiting for available worker on master.
+2026-12-05 19:22:51,062 - Waiting for available worker on master.
+2026-12-05 19:22:52,065 - Waiting for available worker on master.
+2026-12-05 19:22:53,070 - Waiting for available worker on master.
+2026-12-05 19:22:54,071 - Waiting for available worker on master.
+2026-12-05 19:22:55,073 - Waiting for available worker on master.
+2026-12-05 19:22:56,074 - Waiting for available worker on master.
+2026-12-05 19:22:57,088 - Waiting for available worker on master.
+2026-12-05 19:22:58,094 - Waiting for available worker on master.
+2026-12-05 19:22:59,096 - Waiting for available worker on master.
+2026-12-05 19:23:00,111 - Waiting for available worker on master.
+2026-12-05 19:23:01,112 - Waiting for available worker on master.
+2026-12-05 19:23:02,125 - Waiting for available worker on master.
+2026-12-05 19:23:03,140 - Waiting for available worker on master.
+2026-12-05 19:23:03,189 - Finished execution of experiment 21
+2026-12-05 19:23:03,189 - Return code of the experiment was 0
+2026-12-05 19:23:03,189 - Worker finished execution of experiment 21 with return code 0
+2026-12-05 19:23:03,189 - Master received finished experiment 21
+2026-12-05 19:23:03,189 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:23:03,189 - Experiment 21 finished with return code 0 and it was not cancelled.
+2026-12-05 19:23:04,158 - Master sending experiment 20 to worker
+2026-12-05 19:23:04,158 - Worker to execute experiment 20
+2026-12-05 19:23:04,158 - # Starting execution of experiment 20
+2026-12-05 19:23:04,158 - # Executing exp 20: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 3 6 2401708 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --episodes 62 --gamma 0.9727 --epsilon-decay 0.992
+2026-12-05 19:23:04,165 - Waiting for available worker on master.
+2026-12-05 19:23:05,176 - Waiting for available worker on master.
+2026-12-05 19:23:06,181 - Waiting for available worker on master.
+2026-12-05 19:23:07,183 - Waiting for available worker on master.
+2026-12-05 19:23:08,184 - Waiting for available worker on master.
+2026-12-05 19:23:09,193 - Waiting for available worker on master.
+2026-12-05 19:23:10,206 - Waiting for available worker on master.
+2026-12-05 19:23:11,209 - Waiting for available worker on master.
+2026-12-05 19:23:12,221 - Waiting for available worker on master.
+2026-12-05 19:23:13,224 - Waiting for available worker on master.
+2026-12-05 19:23:14,236 - Waiting for available worker on master.
+2026-12-05 19:23:15,237 - Waiting for available worker on master.
+2026-12-05 19:23:15,664 - Finished execution of experiment 20
+2026-12-05 19:23:15,664 - Return code of the experiment was 0
+2026-12-05 19:23:15,664 - Worker finished execution of experiment 20 with return code 0
+2026-12-05 19:23:15,664 - Master received finished experiment 20
+2026-12-05 19:23:15,664 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:23:15,664 - Experiment 20 finished with return code 0 and it was not cancelled.
+2026-12-05 19:23:16,246 - Master sending experiment 19 to worker
+2026-12-05 19:23:16,246 - Worker to execute experiment 19
+2026-12-05 19:23:16,246 - # Starting execution of experiment 19
+2026-12-05 19:23:16,246 - # Executing exp 19: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 2 6 2401708 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --episodes 290 --gamma 0.9115 --epsilon-decay 0.9921
+2026-12-05 19:23:16,252 - Waiting for available worker on master.
+2026-12-05 19:23:17,267 - Waiting for available worker on master.
+2026-12-05 19:23:18,273 - Waiting for available worker on master.
+2026-12-05 19:23:19,287 - Waiting for available worker on master.
+2026-12-05 19:23:20,287 - Waiting for available worker on master.
+2026-12-05 19:23:21,288 - Waiting for available worker on master.
+2026-12-05 19:23:22,291 - Waiting for available worker on master.
+2026-12-05 19:23:23,294 - Waiting for available worker on master.
+2026-12-05 19:23:24,295 - Waiting for available worker on master.
+2026-12-05 19:23:25,310 - Waiting for available worker on master.
+2026-12-05 19:23:26,313 - Waiting for available worker on master.
+2026-12-05 19:23:27,321 - Waiting for available worker on master.
+2026-12-05 19:23:28,323 - Waiting for available worker on master.
+2026-12-05 19:23:29,325 - Waiting for available worker on master.
+2026-12-05 19:23:30,328 - Waiting for available worker on master.
+2026-12-05 19:23:31,344 - Waiting for available worker on master.
+2026-12-05 19:23:32,347 - Waiting for available worker on master.
+2026-12-05 19:23:33,362 - Waiting for available worker on master.
+2026-12-05 19:23:34,377 - Waiting for available worker on master.
+2026-12-05 19:23:35,381 - Waiting for available worker on master.
+2026-12-05 19:23:36,385 - Waiting for available worker on master.
+2026-12-05 19:23:37,390 - Waiting for available worker on master.
+2026-12-05 19:23:38,393 - Waiting for available worker on master.
+2026-12-05 19:23:39,395 - Waiting for available worker on master.
+2026-12-05 19:23:40,398 - Waiting for available worker on master.
+2026-12-05 19:23:41,402 - Waiting for available worker on master.
+2026-12-05 19:23:42,402 - Waiting for available worker on master.
+2026-12-05 19:23:43,405 - Waiting for available worker on master.
+2026-12-05 19:23:44,405 - Waiting for available worker on master.
+2026-12-05 19:23:45,408 - Waiting for available worker on master.
+2026-12-05 19:23:46,416 - Waiting for available worker on master.
+2026-12-05 19:23:47,426 - Waiting for available worker on master.
+2026-12-05 19:23:48,432 - Waiting for available worker on master.
+2026-12-05 19:23:49,435 - Waiting for available worker on master.
+2026-12-05 19:23:50,439 - Waiting for available worker on master.
+2026-12-05 19:23:51,450 - Waiting for available worker on master.
+2026-12-05 19:23:52,456 - Waiting for available worker on master.
+2026-12-05 19:23:53,460 - Waiting for available worker on master.
+2026-12-05 19:23:54,463 - Waiting for available worker on master.
+2026-12-05 19:23:55,466 - Waiting for available worker on master.
+2026-12-05 19:23:56,470 - Waiting for available worker on master.
+2026-12-05 19:23:57,473 - Waiting for available worker on master.
+2026-12-05 19:23:58,485 - Waiting for available worker on master.
+2026-12-05 19:23:59,491 - Waiting for available worker on master.
+2026-12-05 19:24:00,492 - Waiting for available worker on master.
+2026-12-05 19:24:01,494 - Waiting for available worker on master.
+2026-12-05 19:24:02,500 - Waiting for available worker on master.
+2026-12-05 19:24:03,507 - Waiting for available worker on master.
+2026-12-05 19:24:04,321 - Finished execution of experiment 19
+2026-12-05 19:24:04,321 - Return code of the experiment was 0
+2026-12-05 19:24:04,321 - Worker finished execution of experiment 19 with return code 0
+2026-12-05 19:24:04,321 - Master received finished experiment 19
+2026-12-05 19:24:04,321 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:24:04,321 - Experiment 19 finished with return code 0 and it was not cancelled.
+2026-12-05 19:24:04,332 - Submitting experiments with ids [22] to queue 1
+2026-12-05 19:24:04,332 - Submitting experiments with ids [23] to queue 1
+2026-12-05 19:24:04,332 - Submitting experiments with ids [24] to queue 1
+2026-12-05 19:24:04,506 - Master sending experiment 24 to worker
+2026-12-05 19:24:04,506 - Worker to execute experiment 24
+2026-12-05 19:24:04,506 - # Starting execution of experiment 24
+2026-12-05 19:24:04,506 - # Executing exp 24: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 4 7 5155918 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --episodes 173 --gamma 0.9039 --epsilon-decay 0.9971
+2026-12-05 19:24:04,514 - Waiting for available worker on master.
+2026-12-05 19:24:05,514 - Waiting for available worker on master.
+2026-12-05 19:24:06,522 - Waiting for available worker on master.
+2026-12-05 19:24:07,538 - Waiting for available worker on master.
+2026-12-05 19:24:08,542 - Waiting for available worker on master.
+2026-12-05 19:24:09,544 - Waiting for available worker on master.
+2026-12-05 19:24:10,547 - Waiting for available worker on master.
+2026-12-05 19:24:11,547 - Waiting for available worker on master.
+2026-12-05 19:24:12,551 - Waiting for available worker on master.
+2026-12-05 19:24:13,552 - Waiting for available worker on master.
+2026-12-05 19:24:14,554 - Waiting for available worker on master.
+2026-12-05 19:24:15,557 - Waiting for available worker on master.
+2026-12-05 19:24:16,560 - Waiting for available worker on master.
+2026-12-05 19:24:17,575 - Waiting for available worker on master.
+2026-12-05 19:24:18,575 - Waiting for available worker on master.
+2026-12-05 19:24:19,578 - Waiting for available worker on master.
+2026-12-05 19:24:20,582 - Waiting for available worker on master.
+2026-12-05 19:24:21,595 - Waiting for available worker on master.
+2026-12-05 19:24:22,609 - Waiting for available worker on master.
+2026-12-05 19:24:23,622 - Waiting for available worker on master.
+2026-12-05 19:24:24,623 - Waiting for available worker on master.
+2026-12-05 19:24:25,635 - Waiting for available worker on master.
+2026-12-05 19:24:26,639 - Waiting for available worker on master.
+2026-12-05 19:24:27,641 - Waiting for available worker on master.
+2026-12-05 19:24:28,645 - Waiting for available worker on master.
+2026-12-05 19:24:29,655 - Waiting for available worker on master.
+2026-12-05 19:24:30,656 - Waiting for available worker on master.
+2026-12-05 19:24:31,669 - Waiting for available worker on master.
+2026-12-05 19:24:32,408 - Finished execution of experiment 24
+2026-12-05 19:24:32,408 - Return code of the experiment was 0
+2026-12-05 19:24:32,409 - Worker finished execution of experiment 24 with return code 0
+2026-12-05 19:24:32,409 - Master received finished experiment 24
+2026-12-05 19:24:32,409 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:24:32,409 - Experiment 24 finished with return code 0 and it was not cancelled.
+2026-12-05 19:24:32,688 - Master sending experiment 23 to worker
+2026-12-05 19:24:32,688 - Worker to execute experiment 23
+2026-12-05 19:24:32,688 - # Starting execution of experiment 23
+2026-12-05 19:24:32,688 - # Executing exp 23: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 3 7 5155918 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --episodes 62 --gamma 0.9727 --epsilon-decay 0.992
+2026-12-05 19:24:32,695 - Waiting for available worker on master.
+2026-12-05 19:24:33,703 - Waiting for available worker on master.
+2026-12-05 19:24:34,716 - Waiting for available worker on master.
+2026-12-05 19:24:35,721 - Waiting for available worker on master.
+2026-12-05 19:24:36,727 - Waiting for available worker on master.
+2026-12-05 19:24:37,740 - Waiting for available worker on master.
+2026-12-05 19:24:38,753 - Waiting for available worker on master.
+2026-12-05 19:24:39,768 - Waiting for available worker on master.
+2026-12-05 19:24:40,771 - Waiting for available worker on master.
+2026-12-05 19:24:41,772 - Waiting for available worker on master.
+2026-12-05 19:24:42,774 - Waiting for available worker on master.
+2026-12-05 19:24:43,704 - Finished execution of experiment 23
+2026-12-05 19:24:43,704 - Return code of the experiment was 0
+2026-12-05 19:24:43,704 - Worker finished execution of experiment 23 with return code 0
+2026-12-05 19:24:43,704 - Master received finished experiment 23
+2026-12-05 19:24:43,704 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:24:43,704 - Experiment 23 finished with return code 0 and it was not cancelled.
+2026-12-05 19:24:43,774 - Master sending experiment 22 to worker
+2026-12-05 19:24:43,774 - Worker to execute experiment 22
+2026-12-05 19:24:43,774 - # Starting execution of experiment 22
+2026-12-05 19:24:43,774 - # Executing exp 22: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 2 7 5155918 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --episodes 290 --gamma 0.9115 --epsilon-decay 0.9921
+2026-12-05 19:24:43,781 - Waiting for available worker on master.
+2026-12-05 19:24:44,794 - Waiting for available worker on master.
+2026-12-05 19:24:45,798 - Waiting for available worker on master.
+2026-12-05 19:24:46,799 - Waiting for available worker on master.
+2026-12-05 19:24:47,813 - Waiting for available worker on master.
+2026-12-05 19:24:48,820 - Waiting for available worker on master.
+2026-12-05 19:24:49,835 - Waiting for available worker on master.
+2026-12-05 19:24:50,846 - Waiting for available worker on master.
+2026-12-05 19:24:51,854 - Waiting for available worker on master.
+2026-12-05 19:24:52,859 - Waiting for available worker on master.
+2026-12-05 19:24:53,871 - Waiting for available worker on master.
+2026-12-05 19:24:54,886 - Waiting for available worker on master.
+2026-12-05 19:24:55,901 - Waiting for available worker on master.
+2026-12-05 19:24:56,903 - Waiting for available worker on master.
+2026-12-05 19:24:57,918 - Waiting for available worker on master.
+2026-12-05 19:24:58,921 - Waiting for available worker on master.
+2026-12-05 19:24:59,924 - Waiting for available worker on master.
+2026-12-05 19:25:00,936 - Waiting for available worker on master.
+2026-12-05 19:25:01,939 - Waiting for available worker on master.
+2026-12-05 19:25:02,947 - Waiting for available worker on master.
+2026-12-05 19:25:03,948 - Waiting for available worker on master.
+2026-12-05 19:25:04,961 - Waiting for available worker on master.
+2026-12-05 19:25:05,963 - Waiting for available worker on master.
+2026-12-05 19:25:06,969 - Waiting for available worker on master.
+2026-12-05 19:25:07,970 - Waiting for available worker on master.
+2026-12-05 19:25:08,985 - Waiting for available worker on master.
+2026-12-05 19:25:10,000 - Waiting for available worker on master.
+2026-12-05 19:25:11,015 - Waiting for available worker on master.
+2026-12-05 19:25:12,016 - Waiting for available worker on master.
+2026-12-05 19:25:13,017 - Waiting for available worker on master.
+2026-12-05 19:25:14,029 - Waiting for available worker on master.
+2026-12-05 19:25:15,044 - Waiting for available worker on master.
+2026-12-05 19:25:16,044 - Waiting for available worker on master.
+2026-12-05 19:25:17,047 - Waiting for available worker on master.
+2026-12-05 19:25:18,050 - Waiting for available worker on master.
+2026-12-05 19:25:19,062 - Waiting for available worker on master.
+2026-12-05 19:25:20,062 - Waiting for available worker on master.
+2026-12-05 19:25:21,069 - Waiting for available worker on master.
+2026-12-05 19:25:22,072 - Waiting for available worker on master.
+2026-12-05 19:25:23,088 - Waiting for available worker on master.
+2026-12-05 19:25:24,088 - Waiting for available worker on master.
+2026-12-05 19:25:25,090 - Waiting for available worker on master.
+2026-12-05 19:25:26,092 - Waiting for available worker on master.
+2026-12-05 19:25:27,093 - Waiting for available worker on master.
+2026-12-05 19:25:28,099 - Waiting for available worker on master.
+2026-12-05 19:25:29,113 - Waiting for available worker on master.
+2026-12-05 19:25:30,124 - Waiting for available worker on master.
+2026-12-05 19:25:30,213 - Finished execution of experiment 22
+2026-12-05 19:25:30,213 - Return code of the experiment was 0
+2026-12-05 19:25:30,214 - Worker finished execution of experiment 22 with return code 0
+2026-12-05 19:25:30,214 - Master received finished experiment 22
+2026-12-05 19:25:30,214 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:25:30,214 - Experiment 22 finished with return code 0 and it was not cancelled.
+2026-12-05 19:25:30,229 - Submitting experiments with ids [25, 27, 29, 31, 33, 35, 37] to queue 1
+2026-12-05 19:25:30,229 - Submitting experiments with ids [26, 28, 30, 32, 34, 36, 38] to queue 1
+2026-12-05 19:25:31,127 - Master sending experiment 25 to worker
+2026-12-05 19:25:31,127 - Worker to execute experiment 25
+2026-12-05 19:25:31,127 - # Starting execution of experiment 25
+2026-12-05 19:25:31,127 - # Executing exp 25: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 5 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --episodes 268 --gamma 0.9119 --epsilon-decay 0.9932
+2026-12-05 19:25:31,134 - Waiting for available worker on master.
+2026-12-05 19:25:32,147 - Waiting for available worker on master.
+2026-12-05 19:25:33,149 - Waiting for available worker on master.
+2026-12-05 19:25:34,165 - Waiting for available worker on master.
+2026-12-05 19:25:35,166 - Waiting for available worker on master.
+2026-12-05 19:25:36,166 - Waiting for available worker on master.
+2026-12-05 19:25:37,181 - Waiting for available worker on master.
+2026-12-05 19:25:38,194 - Waiting for available worker on master.
+2026-12-05 19:25:39,197 - Waiting for available worker on master.
+2026-12-05 19:25:40,210 - Waiting for available worker on master.
+2026-12-05 19:25:41,211 - Waiting for available worker on master.
+2026-12-05 19:25:42,214 - Waiting for available worker on master.
+2026-12-05 19:25:43,228 - Waiting for available worker on master.
+2026-12-05 19:25:44,229 - Waiting for available worker on master.
+2026-12-05 19:25:45,234 - Waiting for available worker on master.
+2026-12-05 19:25:46,242 - Waiting for available worker on master.
+2026-12-05 19:25:47,248 - Waiting for available worker on master.
+2026-12-05 19:25:48,256 - Waiting for available worker on master.
+2026-12-05 19:25:49,271 - Waiting for available worker on master.
+2026-12-05 19:25:50,274 - Waiting for available worker on master.
+2026-12-05 19:25:51,284 - Waiting for available worker on master.
+2026-12-05 19:25:52,294 - Waiting for available worker on master.
+2026-12-05 19:25:53,300 - Waiting for available worker on master.
+2026-12-05 19:25:54,306 - Waiting for available worker on master.
+2026-12-05 19:25:55,313 - Waiting for available worker on master.
+2026-12-05 19:25:56,316 - Waiting for available worker on master.
+2026-12-05 19:25:57,322 - Waiting for available worker on master.
+2026-12-05 19:25:58,329 - Waiting for available worker on master.
+2026-12-05 19:25:59,337 - Waiting for available worker on master.
+2026-12-05 19:26:00,339 - Waiting for available worker on master.
+2026-12-05 19:26:01,341 - Waiting for available worker on master.
+2026-12-05 19:26:02,349 - Waiting for available worker on master.
+2026-12-05 19:26:03,353 - Waiting for available worker on master.
+2026-12-05 19:26:04,358 - Waiting for available worker on master.
+2026-12-05 19:26:05,364 - Waiting for available worker on master.
+2026-12-05 19:26:06,374 - Waiting for available worker on master.
+2026-12-05 19:26:07,376 - Waiting for available worker on master.
+2026-12-05 19:26:08,379 - Waiting for available worker on master.
+2026-12-05 19:26:09,383 - Waiting for available worker on master.
+2026-12-05 19:26:10,390 - Waiting for available worker on master.
+2026-12-05 19:26:11,395 - Waiting for available worker on master.
+2026-12-05 19:26:12,404 - Waiting for available worker on master.
+2026-12-05 19:26:13,412 - Waiting for available worker on master.
+2026-12-05 19:26:13,666 - Finished execution of experiment 25
+2026-12-05 19:26:13,666 - Return code of the experiment was 0
+2026-12-05 19:26:13,666 - Worker finished execution of experiment 25 with return code 0
+2026-12-05 19:26:13,666 - Master received finished experiment 25
+2026-12-05 19:26:13,666 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:26:13,666 - Experiment 25 finished with return code 0 and it was not cancelled.
+2026-12-05 19:26:14,414 - Master sending experiment 27 to worker
+2026-12-05 19:26:14,414 - Worker to execute experiment 27
+2026-12-05 19:26:14,414 - # Starting execution of experiment 27
+2026-12-05 19:26:14,414 - # Executing exp 27: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 5 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --episodes 268 --gamma 0.9119 --epsilon-decay 0.9932
+2026-12-05 19:26:14,421 - Waiting for available worker on master.
+2026-12-05 19:26:15,429 - Waiting for available worker on master.
+2026-12-05 19:26:16,443 - Waiting for available worker on master.
+2026-12-05 19:26:17,446 - Waiting for available worker on master.
+2026-12-05 19:26:18,460 - Waiting for available worker on master.
+2026-12-05 19:26:19,472 - Waiting for available worker on master.
+2026-12-05 19:26:20,485 - Waiting for available worker on master.
+2026-12-05 19:26:21,498 - Waiting for available worker on master.
+2026-12-05 19:26:22,511 - Waiting for available worker on master.
+2026-12-05 19:26:23,525 - Waiting for available worker on master.
+2026-12-05 19:26:24,535 - Waiting for available worker on master.
+2026-12-05 19:26:25,550 - Waiting for available worker on master.
+2026-12-05 19:26:26,562 - Waiting for available worker on master.
+2026-12-05 19:26:27,576 - Waiting for available worker on master.
+2026-12-05 19:26:28,590 - Waiting for available worker on master.
+2026-12-05 19:26:29,592 - Waiting for available worker on master.
+2026-12-05 19:26:30,594 - Waiting for available worker on master.
+2026-12-05 19:26:31,606 - Waiting for available worker on master.
+2026-12-05 19:26:32,619 - Waiting for available worker on master.
+2026-12-05 19:26:33,620 - Waiting for available worker on master.
+2026-12-05 19:26:34,634 - Waiting for available worker on master.
+2026-12-05 19:26:35,649 - Waiting for available worker on master.
+2026-12-05 19:26:36,665 - Waiting for available worker on master.
+2026-12-05 19:26:37,666 - Waiting for available worker on master.
+2026-12-05 19:26:38,668 - Waiting for available worker on master.
+2026-12-05 19:26:39,680 - Waiting for available worker on master.
+2026-12-05 19:26:40,684 - Waiting for available worker on master.
+2026-12-05 19:26:41,699 - Waiting for available worker on master.
+2026-12-05 19:26:42,711 - Waiting for available worker on master.
+2026-12-05 19:26:43,723 - Waiting for available worker on master.
+2026-12-05 19:26:44,736 - Waiting for available worker on master.
+2026-12-05 19:26:45,749 - Waiting for available worker on master.
+2026-12-05 19:26:46,757 - Waiting for available worker on master.
+2026-12-05 19:26:47,769 - Waiting for available worker on master.
+2026-12-05 19:26:48,781 - Waiting for available worker on master.
+2026-12-05 19:26:49,782 - Waiting for available worker on master.
+2026-12-05 19:26:50,789 - Waiting for available worker on master.
+2026-12-05 19:26:51,799 - Waiting for available worker on master.
+2026-12-05 19:26:52,801 - Waiting for available worker on master.
+2026-12-05 19:26:53,804 - Waiting for available worker on master.
+2026-12-05 19:26:54,807 - Waiting for available worker on master.
+2026-12-05 19:26:55,809 - Waiting for available worker on master.
+2026-12-05 19:26:56,813 - Waiting for available worker on master.
+2026-12-05 19:26:57,313 - Finished execution of experiment 27
+2026-12-05 19:26:57,315 - Return code of the experiment was 0
+2026-12-05 19:26:57,315 - Worker finished execution of experiment 27 with return code 0
+2026-12-05 19:26:57,315 - Master received finished experiment 27
+2026-12-05 19:26:57,315 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:26:57,315 - Experiment 27 finished with return code 0 and it was not cancelled.
+2026-12-05 19:26:57,830 - Master sending experiment 29 to worker
+2026-12-05 19:26:57,830 - Worker to execute experiment 29
+2026-12-05 19:26:57,830 - # Starting execution of experiment 29
+2026-12-05 19:26:57,830 - # Executing exp 29: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 5 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --episodes 268 --gamma 0.9119 --epsilon-decay 0.9932
+2026-12-05 19:26:57,836 - Waiting for available worker on master.
+2026-12-05 19:26:58,851 - Waiting for available worker on master.
+2026-12-05 19:26:59,853 - Waiting for available worker on master.
+2026-12-05 19:27:00,854 - Waiting for available worker on master.
+2026-12-05 19:27:01,855 - Waiting for available worker on master.
+2026-12-05 19:27:02,870 - Waiting for available worker on master.
+2026-12-05 19:27:03,880 - Waiting for available worker on master.
+2026-12-05 19:27:04,894 - Waiting for available worker on master.
+2026-12-05 19:27:05,897 - Waiting for available worker on master.
+2026-12-05 19:27:06,911 - Waiting for available worker on master.
+2026-12-05 19:27:07,912 - Waiting for available worker on master.
+2026-12-05 19:27:08,926 - Waiting for available worker on master.
+2026-12-05 19:27:09,928 - Waiting for available worker on master.
+2026-12-05 19:27:10,930 - Waiting for available worker on master.
+2026-12-05 19:27:11,935 - Waiting for available worker on master.
+2026-12-05 19:27:12,938 - Waiting for available worker on master.
+2026-12-05 19:27:13,938 - Waiting for available worker on master.
+2026-12-05 19:27:14,938 - Waiting for available worker on master.
+2026-12-05 19:27:15,949 - Waiting for available worker on master.
+2026-12-05 19:27:16,953 - Waiting for available worker on master.
+2026-12-05 19:27:17,956 - Waiting for available worker on master.
+2026-12-05 19:27:18,958 - Waiting for available worker on master.
+2026-12-05 19:27:19,973 - Waiting for available worker on master.
+2026-12-05 19:27:20,989 - Waiting for available worker on master.
+2026-12-05 19:27:21,991 - Waiting for available worker on master.
+2026-12-05 19:27:23,006 - Waiting for available worker on master.
+2026-12-05 19:27:24,021 - Waiting for available worker on master.
+2026-12-05 19:27:25,025 - Waiting for available worker on master.
+2026-12-05 19:27:26,025 - Waiting for available worker on master.
+2026-12-05 19:27:27,033 - Waiting for available worker on master.
+2026-12-05 19:27:28,044 - Waiting for available worker on master.
+2026-12-05 19:27:29,046 - Waiting for available worker on master.
+2026-12-05 19:27:30,049 - Waiting for available worker on master.
+2026-12-05 19:27:31,056 - Waiting for available worker on master.
+2026-12-05 19:27:32,057 - Waiting for available worker on master.
+2026-12-05 19:27:33,058 - Waiting for available worker on master.
+2026-12-05 19:27:34,062 - Waiting for available worker on master.
+2026-12-05 19:27:35,065 - Waiting for available worker on master.
+2026-12-05 19:27:36,067 - Waiting for available worker on master.
+2026-12-05 19:27:37,080 - Waiting for available worker on master.
+2026-12-05 19:27:38,082 - Waiting for available worker on master.
+2026-12-05 19:27:39,082 - Waiting for available worker on master.
+2026-12-05 19:27:39,901 - Finished execution of experiment 29
+2026-12-05 19:27:39,901 - Return code of the experiment was 0
+2026-12-05 19:27:39,901 - Worker finished execution of experiment 29 with return code 0
+2026-12-05 19:27:39,901 - Master received finished experiment 29
+2026-12-05 19:27:39,901 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:27:39,901 - Experiment 29 finished with return code 0 and it was not cancelled.
+2026-12-05 19:27:40,085 - Master sending experiment 31 to worker
+2026-12-05 19:27:40,085 - Worker to execute experiment 31
+2026-12-05 19:27:40,085 - # Starting execution of experiment 31
+2026-12-05 19:27:40,085 - # Executing exp 31: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 5 4 6098448 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --episodes 268 --gamma 0.9119 --epsilon-decay 0.9932
+2026-12-05 19:27:40,093 - Waiting for available worker on master.
+2026-12-05 19:27:41,101 - Waiting for available worker on master.
+2026-12-05 19:27:42,102 - Waiting for available worker on master.
+2026-12-05 19:27:43,117 - Waiting for available worker on master.
+2026-12-05 19:27:44,122 - Waiting for available worker on master.
+2026-12-05 19:27:45,128 - Waiting for available worker on master.
+2026-12-05 19:27:46,137 - Waiting for available worker on master.
+2026-12-05 19:27:47,146 - Waiting for available worker on master.
+2026-12-05 19:27:48,158 - Waiting for available worker on master.
+2026-12-05 19:27:49,167 - Waiting for available worker on master.
+2026-12-05 19:27:50,174 - Waiting for available worker on master.
+2026-12-05 19:27:51,182 - Waiting for available worker on master.
+2026-12-05 19:27:52,191 - Waiting for available worker on master.
+2026-12-05 19:27:53,204 - Waiting for available worker on master.
+2026-12-05 19:27:54,211 - Waiting for available worker on master.
+2026-12-05 19:27:55,215 - Waiting for available worker on master.
+2026-12-05 19:27:56,219 - Waiting for available worker on master.
+2026-12-05 19:27:57,223 - Waiting for available worker on master.
+2026-12-05 19:27:58,234 - Waiting for available worker on master.
+2026-12-05 19:27:59,240 - Waiting for available worker on master.
+2026-12-05 19:28:00,247 - Waiting for available worker on master.
+2026-12-05 19:28:01,259 - Waiting for available worker on master.
+2026-12-05 19:28:02,269 - Waiting for available worker on master.
+2026-12-05 19:28:03,280 - Waiting for available worker on master.
+2026-12-05 19:28:04,289 - Waiting for available worker on master.
+2026-12-05 19:28:05,298 - Waiting for available worker on master.
+2026-12-05 19:28:06,311 - Waiting for available worker on master.
+2026-12-05 19:28:07,320 - Waiting for available worker on master.
+2026-12-05 19:28:08,324 - Waiting for available worker on master.
+2026-12-05 19:28:09,326 - Waiting for available worker on master.
+2026-12-05 19:28:10,335 - Waiting for available worker on master.
+2026-12-05 19:28:11,338 - Waiting for available worker on master.
+2026-12-05 19:28:12,342 - Waiting for available worker on master.
+2026-12-05 19:28:13,349 - Waiting for available worker on master.
+2026-12-05 19:28:14,360 - Waiting for available worker on master.
+2026-12-05 19:28:15,372 - Waiting for available worker on master.
+2026-12-05 19:28:16,385 - Waiting for available worker on master.
+2026-12-05 19:28:17,400 - Waiting for available worker on master.
+2026-12-05 19:28:18,412 - Waiting for available worker on master.
+2026-12-05 19:28:19,416 - Waiting for available worker on master.
+2026-12-05 19:28:20,430 - Waiting for available worker on master.
+2026-12-05 19:28:21,445 - Waiting for available worker on master.
+2026-12-05 19:28:21,948 - Finished execution of experiment 31
+2026-12-05 19:28:21,948 - Return code of the experiment was 0
+2026-12-05 19:28:21,948 - Worker finished execution of experiment 31 with return code 0
+2026-12-05 19:28:21,948 - Master received finished experiment 31
+2026-12-05 19:28:21,948 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:28:21,949 - Experiment 31 finished with return code 0 and it was not cancelled.
+2026-12-05 19:28:22,446 - Master sending experiment 33 to worker
+2026-12-05 19:28:22,446 - Worker to execute experiment 33
+2026-12-05 19:28:22,446 - # Starting execution of experiment 33
+2026-12-05 19:28:22,446 - # Executing exp 33: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 5 5 439383 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --episodes 268 --gamma 0.9119 --epsilon-decay 0.9932
+2026-12-05 19:28:22,453 - Waiting for available worker on master.
+2026-12-05 19:28:23,462 - Waiting for available worker on master.
+2026-12-05 19:28:24,464 - Waiting for available worker on master.
+2026-12-05 19:28:25,472 - Waiting for available worker on master.
+2026-12-05 19:28:26,475 - Waiting for available worker on master.
+2026-12-05 19:28:27,476 - Waiting for available worker on master.
+2026-12-05 19:28:28,491 - Waiting for available worker on master.
+2026-12-05 19:28:29,506 - Waiting for available worker on master.
+2026-12-05 19:28:30,518 - Waiting for available worker on master.
+2026-12-05 19:28:31,519 - Waiting for available worker on master.
+2026-12-05 19:28:32,524 - Waiting for available worker on master.
+2026-12-05 19:28:33,537 - Waiting for available worker on master.
+2026-12-05 19:28:34,546 - Waiting for available worker on master.
+2026-12-05 19:28:35,549 - Waiting for available worker on master.
+2026-12-05 19:28:36,553 - Waiting for available worker on master.
+2026-12-05 19:28:37,564 - Waiting for available worker on master.
+2026-12-05 19:28:38,566 - Waiting for available worker on master.
+2026-12-05 19:28:39,578 - Waiting for available worker on master.
+2026-12-05 19:28:40,585 - Waiting for available worker on master.
+2026-12-05 19:28:41,586 - Waiting for available worker on master.
+2026-12-05 19:28:42,600 - Waiting for available worker on master.
+2026-12-05 19:28:43,602 - Waiting for available worker on master.
+2026-12-05 19:28:44,617 - Waiting for available worker on master.
+2026-12-05 19:28:45,631 - Waiting for available worker on master.
+2026-12-05 19:28:46,631 - Waiting for available worker on master.
+2026-12-05 19:28:47,646 - Waiting for available worker on master.
+2026-12-05 19:28:48,648 - Waiting for available worker on master.
+2026-12-05 19:28:49,662 - Waiting for available worker on master.
+2026-12-05 19:28:50,664 - Waiting for available worker on master.
+2026-12-05 19:28:51,666 - Waiting for available worker on master.
+2026-12-05 19:28:52,669 - Waiting for available worker on master.
+2026-12-05 19:28:53,682 - Waiting for available worker on master.
+2026-12-05 19:28:54,694 - Waiting for available worker on master.
+2026-12-05 19:28:55,708 - Waiting for available worker on master.
+2026-12-05 19:28:56,708 - Waiting for available worker on master.
+2026-12-05 19:28:57,708 - Waiting for available worker on master.
+2026-12-05 19:28:58,715 - Waiting for available worker on master.
+2026-12-05 19:28:59,726 - Waiting for available worker on master.
+2026-12-05 19:29:00,728 - Waiting for available worker on master.
+2026-12-05 19:29:01,730 - Waiting for available worker on master.
+2026-12-05 19:29:02,732 - Waiting for available worker on master.
+2026-12-05 19:29:03,746 - Waiting for available worker on master.
+2026-12-05 19:29:04,508 - Finished execution of experiment 33
+2026-12-05 19:29:04,508 - Return code of the experiment was 0
+2026-12-05 19:29:04,508 - Worker finished execution of experiment 33 with return code 0
+2026-12-05 19:29:04,508 - Master received finished experiment 33
+2026-12-05 19:29:04,508 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:29:04,508 - Experiment 33 finished with return code 0 and it was not cancelled.
+2026-12-05 19:29:04,762 - Master sending experiment 35 to worker
+2026-12-05 19:29:04,762 - Worker to execute experiment 35
+2026-12-05 19:29:04,762 - # Starting execution of experiment 35
+2026-12-05 19:29:04,762 - # Executing exp 35: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 5 6 2401708 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --episodes 268 --gamma 0.9119 --epsilon-decay 0.9932
+2026-12-05 19:29:04,769 - Waiting for available worker on master.
+2026-12-05 19:29:05,777 - Waiting for available worker on master.
+2026-12-05 19:29:06,788 - Waiting for available worker on master.
+2026-12-05 19:29:07,789 - Waiting for available worker on master.
+2026-12-05 19:29:08,804 - Waiting for available worker on master.
+2026-12-05 19:29:09,808 - Waiting for available worker on master.
+2026-12-05 19:29:10,822 - Waiting for available worker on master.
+2026-12-05 19:29:11,837 - Waiting for available worker on master.
+2026-12-05 19:29:12,842 - Waiting for available worker on master.
+2026-12-05 19:29:13,846 - Waiting for available worker on master.
+2026-12-05 19:29:14,850 - Waiting for available worker on master.
+2026-12-05 19:29:15,854 - Waiting for available worker on master.
+2026-12-05 19:29:16,855 - Waiting for available worker on master.
+2026-12-05 19:29:17,856 - Waiting for available worker on master.
+2026-12-05 19:29:18,869 - Waiting for available worker on master.
+2026-12-05 19:29:19,871 - Waiting for available worker on master.
+2026-12-05 19:29:20,875 - Waiting for available worker on master.
+2026-12-05 19:29:21,888 - Waiting for available worker on master.
+2026-12-05 19:29:22,900 - Waiting for available worker on master.
+2026-12-05 19:29:23,905 - Waiting for available worker on master.
+2026-12-05 19:29:24,918 - Waiting for available worker on master.
+2026-12-05 19:29:25,932 - Waiting for available worker on master.
+2026-12-05 19:29:26,943 - Waiting for available worker on master.
+2026-12-05 19:29:27,958 - Waiting for available worker on master.
+2026-12-05 19:29:28,958 - Waiting for available worker on master.
+2026-12-05 19:29:29,970 - Waiting for available worker on master.
+2026-12-05 19:29:30,970 - Waiting for available worker on master.
+2026-12-05 19:29:31,970 - Waiting for available worker on master.
+2026-12-05 19:29:32,971 - Waiting for available worker on master.
+2026-12-05 19:29:33,971 - Waiting for available worker on master.
+2026-12-05 19:29:34,976 - Waiting for available worker on master.
+2026-12-05 19:29:35,979 - Waiting for available worker on master.
+2026-12-05 19:29:36,981 - Waiting for available worker on master.
+2026-12-05 19:29:37,985 - Waiting for available worker on master.
+2026-12-05 19:29:39,000 - Waiting for available worker on master.
+2026-12-05 19:29:40,006 - Waiting for available worker on master.
+2026-12-05 19:29:41,020 - Waiting for available worker on master.
+2026-12-05 19:29:42,023 - Waiting for available worker on master.
+2026-12-05 19:29:43,028 - Waiting for available worker on master.
+2026-12-05 19:29:44,034 - Waiting for available worker on master.
+2026-12-05 19:29:45,046 - Waiting for available worker on master.
+2026-12-05 19:29:46,047 - Waiting for available worker on master.
+2026-12-05 19:29:46,657 - Finished execution of experiment 35
+2026-12-05 19:29:46,657 - Return code of the experiment was 0
+2026-12-05 19:29:46,658 - Worker finished execution of experiment 35 with return code 0
+2026-12-05 19:29:46,658 - Master received finished experiment 35
+2026-12-05 19:29:46,658 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:29:46,658 - Experiment 35 finished with return code 0 and it was not cancelled.
+2026-12-05 19:29:47,059 - Master sending experiment 37 to worker
+2026-12-05 19:29:47,059 - Worker to execute experiment 37
+2026-12-05 19:29:47,059 - # Starting execution of experiment 37
+2026-12-05 19:29:47,059 - # Executing exp 37: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 5 7 5155918 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --episodes 268 --gamma 0.9119 --epsilon-decay 0.9932
+2026-12-05 19:29:47,070 - Waiting for available worker on master.
+2026-12-05 19:29:48,072 - Waiting for available worker on master.
+2026-12-05 19:29:49,085 - Waiting for available worker on master.
+2026-12-05 19:29:50,091 - Waiting for available worker on master.
+2026-12-05 19:29:51,095 - Waiting for available worker on master.
+2026-12-05 19:29:52,102 - Waiting for available worker on master.
+2026-12-05 19:29:53,106 - Waiting for available worker on master.
+2026-12-05 19:29:54,108 - Waiting for available worker on master.
+2026-12-05 19:29:55,120 - Waiting for available worker on master.
+2026-12-05 19:29:56,124 - Waiting for available worker on master.
+2026-12-05 19:29:57,124 - Waiting for available worker on master.
+2026-12-05 19:29:58,125 - Waiting for available worker on master.
+2026-12-05 19:29:59,128 - Waiting for available worker on master.
+2026-12-05 19:30:00,139 - Waiting for available worker on master.
+2026-12-05 19:30:01,142 - Waiting for available worker on master.
+2026-12-05 19:30:02,156 - Waiting for available worker on master.
+2026-12-05 19:30:03,172 - Waiting for available worker on master.
+2026-12-05 19:30:04,173 - Waiting for available worker on master.
+2026-12-05 19:30:05,185 - Waiting for available worker on master.
+2026-12-05 19:30:06,187 - Waiting for available worker on master.
+2026-12-05 19:30:07,200 - Waiting for available worker on master.
+2026-12-05 19:30:08,215 - Waiting for available worker on master.
+2026-12-05 19:30:09,226 - Waiting for available worker on master.
+2026-12-05 19:30:10,227 - Waiting for available worker on master.
+2026-12-05 19:30:11,241 - Waiting for available worker on master.
+2026-12-05 19:30:12,242 - Waiting for available worker on master.
+2026-12-05 19:30:13,244 - Waiting for available worker on master.
+2026-12-05 19:30:14,244 - Waiting for available worker on master.
+2026-12-05 19:30:15,246 - Waiting for available worker on master.
+2026-12-05 19:30:16,249 - Waiting for available worker on master.
+2026-12-05 19:30:17,252 - Waiting for available worker on master.
+2026-12-05 19:30:18,253 - Waiting for available worker on master.
+2026-12-05 19:30:19,267 - Waiting for available worker on master.
+2026-12-05 19:30:20,281 - Waiting for available worker on master.
+2026-12-05 19:30:21,282 - Waiting for available worker on master.
+2026-12-05 19:30:22,291 - Waiting for available worker on master.
+2026-12-05 19:30:23,292 - Waiting for available worker on master.
+2026-12-05 19:30:24,294 - Waiting for available worker on master.
+2026-12-05 19:30:25,294 - Waiting for available worker on master.
+2026-12-05 19:30:26,295 - Waiting for available worker on master.
+2026-12-05 19:30:27,310 - Waiting for available worker on master.
+2026-12-05 19:30:28,316 - Waiting for available worker on master.
+2026-12-05 19:30:28,649 - Finished execution of experiment 37
+2026-12-05 19:30:28,649 - Return code of the experiment was 0
+2026-12-05 19:30:28,649 - Worker finished execution of experiment 37 with return code 0
+2026-12-05 19:30:28,649 - Master received finished experiment 37
+2026-12-05 19:30:28,649 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:30:28,649 - Experiment 37 finished with return code 0 and it was not cancelled.
+2026-12-05 19:30:29,334 - Master sending experiment 26 to worker
+2026-12-05 19:30:29,334 - Worker to execute experiment 26
+2026-12-05 19:30:29,334 - # Starting execution of experiment 26
+2026-12-05 19:30:29,334 - # Executing exp 26: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 6 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --episodes 120 --gamma 0.9001 --epsilon-decay 0.9921
+2026-12-05 19:30:29,344 - Waiting for available worker on master.
+2026-12-05 19:30:30,349 - Waiting for available worker on master.
+2026-12-05 19:30:31,364 - Waiting for available worker on master.
+2026-12-05 19:30:32,377 - Waiting for available worker on master.
+2026-12-05 19:30:33,390 - Waiting for available worker on master.
+2026-12-05 19:30:34,405 - Waiting for available worker on master.
+2026-12-05 19:30:35,419 - Waiting for available worker on master.
+2026-12-05 19:30:36,432 - Waiting for available worker on master.
+2026-12-05 19:30:37,446 - Waiting for available worker on master.
+2026-12-05 19:30:38,461 - Waiting for available worker on master.
+2026-12-05 19:30:39,475 - Waiting for available worker on master.
+2026-12-05 19:30:40,490 - Waiting for available worker on master.
+2026-12-05 19:30:41,491 - Waiting for available worker on master.
+2026-12-05 19:30:42,504 - Waiting for available worker on master.
+2026-12-05 19:30:43,518 - Waiting for available worker on master.
+2026-12-05 19:30:44,522 - Waiting for available worker on master.
+2026-12-05 19:30:45,526 - Waiting for available worker on master.
+2026-12-05 19:30:46,526 - Waiting for available worker on master.
+2026-12-05 19:30:47,533 - Waiting for available worker on master.
+2026-12-05 19:30:48,109 - Finished execution of experiment 26
+2026-12-05 19:30:48,109 - Return code of the experiment was 0
+2026-12-05 19:30:48,109 - Worker finished execution of experiment 26 with return code 0
+2026-12-05 19:30:48,109 - Master received finished experiment 26
+2026-12-05 19:30:48,109 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:30:48,109 - Experiment 26 finished with return code 0 and it was not cancelled.
+2026-12-05 19:30:48,533 - Master sending experiment 28 to worker
+2026-12-05 19:30:48,533 - Worker to execute experiment 28
+2026-12-05 19:30:48,533 - # Starting execution of experiment 28
+2026-12-05 19:30:48,534 - # Executing exp 28: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 6 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --episodes 120 --gamma 0.9001 --epsilon-decay 0.9921
+2026-12-05 19:30:48,549 - Waiting for available worker on master.
+2026-12-05 19:30:49,559 - Waiting for available worker on master.
+2026-12-05 19:30:50,562 - Waiting for available worker on master.
+2026-12-05 19:30:51,567 - Waiting for available worker on master.
+2026-12-05 19:30:52,570 - Waiting for available worker on master.
+2026-12-05 19:30:53,584 - Waiting for available worker on master.
+2026-12-05 19:30:54,596 - Waiting for available worker on master.
+2026-12-05 19:30:55,601 - Waiting for available worker on master.
+2026-12-05 19:30:56,610 - Waiting for available worker on master.
+2026-12-05 19:30:57,612 - Waiting for available worker on master.
+2026-12-05 19:30:58,626 - Waiting for available worker on master.
+2026-12-05 19:30:59,632 - Waiting for available worker on master.
+2026-12-05 19:31:00,643 - Waiting for available worker on master.
+2026-12-05 19:31:01,658 - Waiting for available worker on master.
+2026-12-05 19:31:02,659 - Waiting for available worker on master.
+2026-12-05 19:31:03,664 - Waiting for available worker on master.
+2026-12-05 19:31:04,668 - Waiting for available worker on master.
+2026-12-05 19:31:05,675 - Waiting for available worker on master.
+2026-12-05 19:31:06,689 - Waiting for available worker on master.
+2026-12-05 19:31:07,135 - Finished execution of experiment 28
+2026-12-05 19:31:07,135 - Return code of the experiment was 0
+2026-12-05 19:31:07,135 - Worker finished execution of experiment 28 with return code 0
+2026-12-05 19:31:07,135 - Master received finished experiment 28
+2026-12-05 19:31:07,135 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:31:07,135 - Experiment 28 finished with return code 0 and it was not cancelled.
+2026-12-05 19:31:07,704 - Master sending experiment 30 to worker
+2026-12-05 19:31:07,704 - Worker to execute experiment 30
+2026-12-05 19:31:07,704 - # Starting execution of experiment 30
+2026-12-05 19:31:07,704 - # Executing exp 30: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 6 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --episodes 120 --gamma 0.9001 --epsilon-decay 0.9921
+2026-12-05 19:31:07,714 - Waiting for available worker on master.
+2026-12-05 19:31:08,730 - Waiting for available worker on master.
+2026-12-05 19:31:09,742 - Waiting for available worker on master.
+2026-12-05 19:31:10,743 - Waiting for available worker on master.
+2026-12-05 19:31:11,746 - Waiting for available worker on master.
+2026-12-05 19:31:12,760 - Waiting for available worker on master.
+2026-12-05 19:31:13,772 - Waiting for available worker on master.
+2026-12-05 19:31:14,778 - Waiting for available worker on master.
+2026-12-05 19:31:15,779 - Waiting for available worker on master.
+2026-12-05 19:31:16,792 - Waiting for available worker on master.
+2026-12-05 19:31:17,800 - Waiting for available worker on master.
+2026-12-05 19:31:18,810 - Waiting for available worker on master.
+2026-12-05 19:31:19,815 - Waiting for available worker on master.
+2026-12-05 19:31:20,818 - Waiting for available worker on master.
+2026-12-05 19:31:21,819 - Waiting for available worker on master.
+2026-12-05 19:31:22,824 - Waiting for available worker on master.
+2026-12-05 19:31:23,832 - Waiting for available worker on master.
+2026-12-05 19:31:24,839 - Waiting for available worker on master.
+2026-12-05 19:31:25,839 - Waiting for available worker on master.
+2026-12-05 19:31:25,891 - Finished execution of experiment 30
+2026-12-05 19:31:25,891 - Return code of the experiment was 0
+2026-12-05 19:31:25,891 - Worker finished execution of experiment 30 with return code 0
+2026-12-05 19:31:25,891 - Master received finished experiment 30
+2026-12-05 19:31:25,891 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:31:25,891 - Experiment 30 finished with return code 0 and it was not cancelled.
+2026-12-05 19:31:26,839 - Master sending experiment 32 to worker
+2026-12-05 19:31:26,839 - Worker to execute experiment 32
+2026-12-05 19:31:26,839 - # Starting execution of experiment 32
+2026-12-05 19:31:26,839 - # Executing exp 32: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 6 4 6098448 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --episodes 120 --gamma 0.9001 --epsilon-decay 0.9921
+2026-12-05 19:31:26,858 - Waiting for available worker on master.
+2026-12-05 19:31:27,869 - Waiting for available worker on master.
+2026-12-05 19:31:28,880 - Waiting for available worker on master.
+2026-12-05 19:31:29,880 - Waiting for available worker on master.
+2026-12-05 19:31:30,883 - Waiting for available worker on master.
+2026-12-05 19:31:31,883 - Waiting for available worker on master.
+2026-12-05 19:31:32,885 - Waiting for available worker on master.
+2026-12-05 19:31:33,899 - Waiting for available worker on master.
+2026-12-05 19:31:34,902 - Waiting for available worker on master.
+2026-12-05 19:31:35,914 - Waiting for available worker on master.
+2026-12-05 19:31:36,927 - Waiting for available worker on master.
+2026-12-05 19:31:37,942 - Waiting for available worker on master.
+2026-12-05 19:31:38,943 - Waiting for available worker on master.
+2026-12-05 19:31:39,946 - Waiting for available worker on master.
+2026-12-05 19:31:40,958 - Waiting for available worker on master.
+2026-12-05 19:31:41,970 - Waiting for available worker on master.
+2026-12-05 19:31:42,985 - Waiting for available worker on master.
+2026-12-05 19:31:43,997 - Waiting for available worker on master.
+2026-12-05 19:31:45,000 - Waiting for available worker on master.
+2026-12-05 19:31:45,040 - Finished execution of experiment 32
+2026-12-05 19:31:45,040 - Return code of the experiment was 0
+2026-12-05 19:31:45,040 - Worker finished execution of experiment 32 with return code 0
+2026-12-05 19:31:45,040 - Master received finished experiment 32
+2026-12-05 19:31:45,040 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:31:45,040 - Experiment 32 finished with return code 0 and it was not cancelled.
+2026-12-05 19:31:46,027 - Master sending experiment 34 to worker
+2026-12-05 19:31:46,027 - Worker to execute experiment 34
+2026-12-05 19:31:46,027 - # Starting execution of experiment 34
+2026-12-05 19:31:46,027 - # Executing exp 34: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 6 5 439383 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --episodes 120 --gamma 0.9001 --epsilon-decay 0.9921
+2026-12-05 19:31:46,041 - Waiting for available worker on master.
+2026-12-05 19:31:47,044 - Waiting for available worker on master.
+2026-12-05 19:31:48,045 - Waiting for available worker on master.
+2026-12-05 19:31:49,057 - Waiting for available worker on master.
+2026-12-05 19:31:50,059 - Waiting for available worker on master.
+2026-12-05 19:31:51,065 - Waiting for available worker on master.
+2026-12-05 19:31:52,068 - Waiting for available worker on master.
+2026-12-05 19:31:53,080 - Waiting for available worker on master.
+2026-12-05 19:31:54,090 - Waiting for available worker on master.
+2026-12-05 19:31:55,104 - Waiting for available worker on master.
+2026-12-05 19:31:56,117 - Waiting for available worker on master.
+2026-12-05 19:31:57,131 - Waiting for available worker on master.
+2026-12-05 19:31:58,134 - Waiting for available worker on master.
+2026-12-05 19:31:59,136 - Waiting for available worker on master.
+2026-12-05 19:32:00,150 - Waiting for available worker on master.
+2026-12-05 19:32:01,154 - Waiting for available worker on master.
+2026-12-05 19:32:02,158 - Waiting for available worker on master.
+2026-12-05 19:32:03,164 - Waiting for available worker on master.
+2026-12-05 19:32:04,177 - Waiting for available worker on master.
+2026-12-05 19:32:04,750 - Finished execution of experiment 34
+2026-12-05 19:32:04,750 - Return code of the experiment was 0
+2026-12-05 19:32:04,750 - Worker finished execution of experiment 34 with return code 0
+2026-12-05 19:32:04,750 - Master received finished experiment 34
+2026-12-05 19:32:04,750 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:32:04,750 - Experiment 34 finished with return code 0 and it was not cancelled.
+2026-12-05 19:32:05,180 - Master sending experiment 36 to worker
+2026-12-05 19:32:05,181 - Worker to execute experiment 36
+2026-12-05 19:32:05,181 - # Starting execution of experiment 36
+2026-12-05 19:32:05,181 - # Executing exp 36: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 6 6 2401708 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --episodes 120 --gamma 0.9001 --epsilon-decay 0.9921
+2026-12-05 19:32:05,196 - Waiting for available worker on master.
+2026-12-05 19:32:06,209 - Waiting for available worker on master.
+2026-12-05 19:32:07,223 - Waiting for available worker on master.
+2026-12-05 19:32:08,238 - Waiting for available worker on master.
+2026-12-05 19:32:09,251 - Waiting for available worker on master.
+2026-12-05 19:32:10,255 - Waiting for available worker on master.
+2026-12-05 19:32:11,257 - Waiting for available worker on master.
+2026-12-05 19:32:12,263 - Waiting for available worker on master.
+2026-12-05 19:32:13,270 - Waiting for available worker on master.
+2026-12-05 19:32:14,284 - Waiting for available worker on master.
+2026-12-05 19:32:15,298 - Waiting for available worker on master.
+2026-12-05 19:32:16,300 - Waiting for available worker on master.
+2026-12-05 19:32:17,315 - Waiting for available worker on master.
+2026-12-05 19:32:18,329 - Waiting for available worker on master.
+2026-12-05 19:32:19,334 - Waiting for available worker on master.
+2026-12-05 19:32:20,346 - Waiting for available worker on master.
+2026-12-05 19:32:21,351 - Waiting for available worker on master.
+2026-12-05 19:32:22,365 - Waiting for available worker on master.
+2026-12-05 19:32:23,367 - Waiting for available worker on master.
+2026-12-05 19:32:23,962 - Finished execution of experiment 36
+2026-12-05 19:32:23,962 - Return code of the experiment was 0
+2026-12-05 19:32:23,962 - Worker finished execution of experiment 36 with return code 0
+2026-12-05 19:32:23,962 - Master received finished experiment 36
+2026-12-05 19:32:23,962 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:32:23,962 - Experiment 36 finished with return code 0 and it was not cancelled.
+2026-12-05 19:32:24,374 - Master sending experiment 38 to worker
+2026-12-05 19:32:24,374 - Worker to execute experiment 38
+2026-12-05 19:32:24,375 - # Starting execution of experiment 38
+2026-12-05 19:32:24,375 - # Executing exp 38: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 6 7 5155918 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --episodes 120 --gamma 0.9001 --epsilon-decay 0.9921
+2026-12-05 19:32:24,396 - Waiting for available worker on master.
+2026-12-05 19:32:25,400 - Waiting for available worker on master.
+2026-12-05 19:32:26,413 - Waiting for available worker on master.
+2026-12-05 19:32:27,415 - Waiting for available worker on master.
+2026-12-05 19:32:28,415 - Waiting for available worker on master.
+2026-12-05 19:32:29,428 - Waiting for available worker on master.
+2026-12-05 19:32:30,439 - Waiting for available worker on master.
+2026-12-05 19:32:31,454 - Waiting for available worker on master.
+2026-12-05 19:32:32,454 - Waiting for available worker on master.
+2026-12-05 19:32:33,468 - Waiting for available worker on master.
+2026-12-05 19:32:34,473 - Waiting for available worker on master.
+2026-12-05 19:32:35,486 - Waiting for available worker on master.
+2026-12-05 19:32:36,500 - Waiting for available worker on master.
+2026-12-05 19:32:37,514 - Waiting for available worker on master.
+2026-12-05 19:32:38,527 - Waiting for available worker on master.
+2026-12-05 19:32:39,542 - Waiting for available worker on master.
+2026-12-05 19:32:40,556 - Waiting for available worker on master.
+2026-12-05 19:32:41,571 - Waiting for available worker on master.
+2026-12-05 19:32:42,575 - Waiting for available worker on master.
+2026-12-05 19:32:43,038 - Finished execution of experiment 38
+2026-12-05 19:32:43,038 - Return code of the experiment was 0
+2026-12-05 19:32:43,038 - Worker finished execution of experiment 38 with return code 0
+2026-12-05 19:32:43,038 - Master received finished experiment 38
+2026-12-05 19:32:43,038 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:32:43,038 - Experiment 38 finished with return code 0 and it was not cancelled.
+2026-12-05 19:32:43,043 - Submitting experiments with ids [39] to queue 1
+2026-12-05 19:32:43,043 - Submitting experiments with ids [40] to queue 1
+2026-12-05 19:32:43,043 - Submitting experiments with ids [41] to queue 1
+2026-12-05 19:32:43,587 - Master sending experiment 41 to worker
+2026-12-05 19:32:43,587 - Worker to execute experiment 41
+2026-12-05 19:32:43,587 - # Starting execution of experiment 41
+2026-12-05 19:32:43,587 - # Executing exp 41: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 6 8 3748012 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --episodes 120 --gamma 0.9001 --epsilon-decay 0.9921
+2026-12-05 19:32:43,603 - Waiting for available worker on master.
+2026-12-05 19:32:44,605 - Waiting for available worker on master.
+2026-12-05 19:32:45,612 - Waiting for available worker on master.
+2026-12-05 19:32:46,612 - Waiting for available worker on master.
+2026-12-05 19:32:47,625 - Waiting for available worker on master.
+2026-12-05 19:32:48,632 - Waiting for available worker on master.
+2026-12-05 19:32:49,637 - Waiting for available worker on master.
+2026-12-05 19:32:50,637 - Waiting for available worker on master.
+2026-12-05 19:32:51,638 - Waiting for available worker on master.
+2026-12-05 19:32:52,639 - Waiting for available worker on master.
+2026-12-05 19:32:53,654 - Waiting for available worker on master.
+2026-12-05 19:32:54,668 - Waiting for available worker on master.
+2026-12-05 19:32:55,682 - Waiting for available worker on master.
+2026-12-05 19:32:56,689 - Waiting for available worker on master.
+2026-12-05 19:32:57,692 - Waiting for available worker on master.
+2026-12-05 19:32:58,706 - Waiting for available worker on master.
+2026-12-05 19:32:59,720 - Waiting for available worker on master.
+2026-12-05 19:33:00,725 - Waiting for available worker on master.
+2026-12-05 19:33:01,735 - Waiting for available worker on master.
+2026-12-05 19:33:02,475 - Finished execution of experiment 41
+2026-12-05 19:33:02,475 - Return code of the experiment was 0
+2026-12-05 19:33:02,475 - Worker finished execution of experiment 41 with return code 0
+2026-12-05 19:33:02,475 - Master received finished experiment 41
+2026-12-05 19:33:02,475 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:33:02,475 - Experiment 41 finished with return code 0 and it was not cancelled.
+2026-12-05 19:33:02,754 - Master sending experiment 40 to worker
+2026-12-05 19:33:02,754 - Worker to execute experiment 40
+2026-12-05 19:33:02,754 - # Starting execution of experiment 40
+2026-12-05 19:33:02,754 - # Executing exp 40: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat 5 8 3748012 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --episodes 268 --gamma 0.9119 --epsilon-decay 0.9932
+2026-12-05 19:33:02,762 - Waiting for available worker on master.
+2026-12-05 19:33:03,769 - Waiting for available worker on master.
+2026-12-05 19:33:04,771 - Waiting for available worker on master.
+2026-12-05 19:33:05,776 - Waiting for available worker on master.
+2026-12-05 19:33:06,789 - Waiting for available worker on master.
+2026-12-05 19:33:07,804 - Waiting for available worker on master.
+2026-12-05 19:33:08,819 - Waiting for available worker on master.
+2026-12-05 19:33:09,820 - Waiting for available worker on master.
+2026-12-05 19:33:10,822 - Waiting for available worker on master.
+2026-12-05 19:33:11,824 - Waiting for available worker on master.
+2026-12-05 19:33:12,837 - Waiting for available worker on master.
+2026-12-05 19:33:13,851 - Waiting for available worker on master.
+2026-12-05 19:33:14,854 - Waiting for available worker on master.
+2026-12-05 19:33:15,866 - Waiting for available worker on master.
+2026-12-05 19:33:16,869 - Waiting for available worker on master.
+2026-12-05 19:33:17,871 - Waiting for available worker on master.
+2026-12-05 19:33:18,875 - Waiting for available worker on master.
+2026-12-05 19:33:19,886 - Waiting for available worker on master.
+2026-12-05 19:33:20,889 - Waiting for available worker on master.
+2026-12-05 19:33:21,893 - Waiting for available worker on master.
+2026-12-05 19:33:22,907 - Waiting for available worker on master.
+2026-12-05 19:33:23,907 - Waiting for available worker on master.
+2026-12-05 19:33:24,908 - Waiting for available worker on master.
+2026-12-05 19:33:25,913 - Waiting for available worker on master.
+2026-12-05 19:33:26,926 - Waiting for available worker on master.
+2026-12-05 19:33:27,941 - Waiting for available worker on master.
+2026-12-05 19:33:28,942 - Waiting for available worker on master.
+2026-12-05 19:33:29,943 - Waiting for available worker on master.
+2026-12-05 19:33:30,944 - Waiting for available worker on master.
+2026-12-05 19:33:31,945 - Waiting for available worker on master.
+2026-12-05 19:33:32,959 - Waiting for available worker on master.
+2026-12-05 19:33:33,964 - Waiting for available worker on master.
+2026-12-05 19:33:34,978 - Waiting for available worker on master.
+2026-12-05 19:33:35,984 - Waiting for available worker on master.
+2026-12-05 19:33:36,987 - Waiting for available worker on master.
+2026-12-05 19:33:37,988 - Waiting for available worker on master.
+2026-12-05 19:33:38,994 - Waiting for available worker on master.
+2026-12-05 19:33:40,008 - Waiting for available worker on master.
+2026-12-05 19:33:41,014 - Waiting for available worker on master.
+2026-12-05 19:33:42,017 - Waiting for available worker on master.
+2026-12-05 19:33:43,026 - Waiting for available worker on master.
+2026-12-05 19:33:44,031 - Waiting for available worker on master.
+2026-12-05 19:33:44,323 - Finished execution of experiment 40
+2026-12-05 19:33:44,323 - Return code of the experiment was 0
+2026-12-05 19:33:44,323 - Worker finished execution of experiment 40 with return code 0
+2026-12-05 19:33:44,323 - Master received finished experiment 40
+2026-12-05 19:33:44,323 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:33:44,323 - Experiment 40 finished with return code 0 and it was not cancelled.
+2026-12-05 19:33:44,333 - Submitting experiments with ids [42, 43, 44, 45, 46, 47, 48, 49] to queue 1
+2026-12-05 19:33:44,334 - Cancelling scheduled experiment 39 (configuration 2).
+2026-12-05 19:33:44,334 - Cancelling scheduled experiment 42 (configuration 7).
+2026-12-05 19:33:44,335 - Cancelling scheduled experiment 43 (configuration 7).
+2026-12-05 19:33:44,335 - Cancelling scheduled experiment 44 (configuration 7).
+2026-12-05 19:33:44,335 - Cancelling scheduled experiment 45 (configuration 7).
+2026-12-05 19:33:44,335 - Cancelling scheduled experiment 46 (configuration 7).
+2026-12-05 19:33:44,335 - Cancelling scheduled experiment 47 (configuration 7).
+2026-12-05 19:33:44,335 - Cancelling scheduled experiment 48 (configuration 7).
+2026-12-05 19:33:44,335 - Cancelling scheduled experiment 49 (configuration 7).
+2026-12-05 19:33:44,335 - [<crace.containers.configurations.ConfigurationEntry object at 0x0000022DC35BFBC0>, <crace.containers.configurations.ConfigurationEntry object at 0x0000022D93638560>]
+2026-12-05 19:33:44,335 - The ExperimentPool is closed.

@@ -1,0 +1,33 @@
+2026-12-05 18:52:14,272 - Using proactor: IocpProactor
+2026-12-05 18:52:15,288 - Exception in callback ConcurrentExecutionWorker.execute_experiment.<locals>.<lambda>(<Task finishe...r") to list')>) at C:\ProgramData\anaconda3\Lib\site-packages\crace\execution\local_concurrent.py:268
+handle: <Handle ConcurrentExecutionWorker.execute_experiment.<locals>.<lambda>(<Task finishe...r") to list')>) at C:\ProgramData\anaconda3\Lib\site-packages\crace\execution\local_concurrent.py:268>
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\crace\execution\local_concurrent.py", line 268, in <lambda>
+    task.add_done_callback(lambda t: self._handle_task_result(t, experiment))
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\crace\execution\local_concurrent.py", line 283, in _handle_task_result
+    raise e
+  File "C:\ProgramData\anaconda3\Lib\site-packages\crace\execution\local_concurrent.py", line 279, in _handle_task_result
+    task.result()
+  File "C:\ProgramData\anaconda3\Lib\site-packages\crace\execution\local_concurrent.py", line 224, in run_job
+    full_line, return_code, stdout, stderr, start_time, end_time = await self.target.run_experiment(experiment)
+                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\crace\execution\target_runner.py", line 161, in run_experiment
+    full_line = self.exec_cmd + " " + self.target + " " + command_line
+                ~~~~~~~~~~~~~~^~~~~
+TypeError: can only concatenate list (not "str") to list
+2026-12-05 18:52:15,294 - Event loop stopped before Future completed.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\Lib\site-packages\crace\scripts\main.py", line 103, in start_cmdline
+    data = start_crace(scenario=scenario, console=console)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\crace\scripts\main.py", line 43, in start_crace
+    _ = configurator.run()
+        ^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\crace\configurator\crace.py", line 102, in run
+    loop.run_until_complete(future)
+  File "C:\ProgramData\anaconda3\Lib\asyncio\base_events.py", line 685, in run_until_complete
+    raise RuntimeError('Event loop stopped before Future completed.')
+RuntimeError: Event loop stopped before Future completed.

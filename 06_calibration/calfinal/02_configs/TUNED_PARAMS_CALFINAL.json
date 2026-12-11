@@ -1,0 +1,25 @@
+{
+  "schema": "cal_tuned_params_v1",
+  "phase": "CALFINAL",
+  "tool": "crace 1.4.1",
+  "objective": "D + 20*F",
+  "source": "03_configs/crace/ppo_calfinal/formal_stdout.txt",
+  "search_path": "run_ppo_multistart_seed.py, in-memory env, 60 s, no report rebuild",
+  "algorithms": {
+    "ppo": {
+      "status": "DONE",
+      "params": {
+        "max_pass": "57"
+      },
+      "elite_mean_objective": 1502.66667,
+      "experiments_used": 30,
+      "boundary_hits": [],
+      "capped_trials": 0,
+      "failed_trials": 0,
+      "real_objective_min": 1454.0,
+      "real_objective_max": 1560.0,
+      "note": "CALFINAL uses the EQFINAL in-memory multi-start path (60 s) with no report-to-env reconstruction; original CAL/CALFIX retained. No trial hit the 1e9 penalty.",
+      "eqfinal_relation": "EQFINAL pre-registered max_pass=57 is not changed by CALFINAL; a different elite only justifies a separately pre-registered sensitivity run."
+    }
+  }
+}

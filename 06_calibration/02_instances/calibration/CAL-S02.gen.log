@@ -1,0 +1,5 @@
+港口槽位: 32 (需容纳 M1×6+N1×6=12)
+铁路槽位: 16 (需容纳 M2×6+N2×6=12)
+[警告] 模板文件不存在: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\01_code\generator_v1_patched\example_small.txt, 将从头生成
+已生成: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  (N1=6, N2=6, M1=6, M2=6, T=0..64)
+CMD: C:\ProgramData\anaconda3\python.exe C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\01_code\generator_v1_patched\generate_feasible_input.py --preset small --seed 2002 --output C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat

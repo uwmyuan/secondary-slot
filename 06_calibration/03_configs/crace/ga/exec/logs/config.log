@@ -1,0 +1,5 @@
+configuration_id,parent_id,model_id,iterations,pop,pc,pm,penalty,cmd,is_alive
+1,0,0,272,56,0.8429,0.1924,1368034.7559, --iterations 272 --pop 56 --pc 0.8429 --pm 0.1924 --penalty 1368034.7559,True
+2,0,0,193,24,0.8826,0.0513,6398176.3442, --iterations 193 --pop 24 --pc 0.8826 --pm 0.0513 --penalty 6398176.3442,True
+3,0,0,128,28,0.6716,0.1274,7079646.941, --iterations 128 --pop 28 --pc 0.6716 --pm 0.1274 --penalty 7079646.941,True
+4,0,0,340,29,0.6925,0.1967,4243545.7208, --iterations 340 --pop 29 --pc 0.6925 --pm 0.1967 --penalty 4243545.7208,True

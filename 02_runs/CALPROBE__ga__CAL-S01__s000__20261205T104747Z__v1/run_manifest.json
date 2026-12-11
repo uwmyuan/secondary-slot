@@ -1,0 +1,31 @@
+{
+  "run_id": "CALPROBE__ga__CAL-S01__s000__20261205T104747Z__v1",
+  "phase": "CALPROBE",
+  "algo": "ga",
+  "instance": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\02_instances\\calibration\\CAL-S01.dat",
+  "instance_sha256": "ab7263b0abdc7649eeecba8495d873503b982555aee40b8264250725b1a05d61",
+  "seed": 0,
+  "params": {
+    "iterations": 30,
+    "episodes": null,
+    "pop": 20,
+    "no_gurobi": null,
+    "src_result": null,
+    "ls_f_weight": null,
+    "ls_hard_penalty": null,
+    "exact_model": null,
+    "solver_time_fraction": null,
+    "cplex_threads": null,
+    "budget_sec": 0.0
+  },
+  "python": "C:\\ProgramData\\anaconda3\\python.exe",
+  "code_version": "ga_v1_patched",
+  "started_at": "2026-12-05T10:47:47Z",
+  "ended_at": "2026-12-05T10:47:56Z",
+  "exit_code": 0,
+  "status": "DONE",
+  "command": "C:\\ProgramData\\anaconda3\\python.exe C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\01_code\\ga_v1_patched\\main.py --data C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\02_instances\\calibration\\CAL-S01.dat --iterations 30 --pop 20 --seed 0",
+  "cwd": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\04_runs\\CALPROBE__ga__CAL-S01__s000__20261205T104747Z__v1",
+  "elapsed_sec": 9.167,
+  "report": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\04_runs\\CALPROBE__ga__CAL-S01__s000__20261205T104747Z__v1\\results\\20261205_184756\\ga_result.txt"
+}

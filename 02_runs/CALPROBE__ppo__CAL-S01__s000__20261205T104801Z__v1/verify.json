@@ -1,0 +1,21 @@
+{
+  "run_id": "CALPROBE__ppo__CAL-S01__s000__20261205T104801Z__v1",
+  "key": "CALPROBE__ppo__CAL-S01__s000",
+  "status": "DONE",
+  "elapsed_sec": 2.162,
+  "report": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\04_runs\\CALPROBE__ppo__CAL-S01__s000__20261205T104801Z__v1\\result\\ppo_result.txt",
+  "D": 1614.0,
+  "F": 6,
+  "feasible": false,
+  "total_violations": 1,
+  "six_metrics": {
+    "C21": 1,
+    "C23": 0,
+    "C24": 0,
+    "unassigned": 0,
+    "formula_fail": 0,
+    "init_mismatch": 0
+  },
+  "verify_note": "",
+  "verified_at": "2026-12-05T10:48:04Z"
+}

@@ -1,0 +1,43 @@
+重建 sanity: six={'C21': 6, 'C23': 0, 'C24': 5, 'unassigned': 0, 'n_total': 12, 'formula_fail': 0, 'formula_total': 76, 'init_mismatch': 0, 'non_integer_times': 0} D=1650.0 F6=3
+[warn] 重建后六项硬指标非零(切换简化时间模型所致), 局部搜索将优先压减硬指标并重新优化布局
+[init] D=1650.0 F6=3 hard=11 obj=11001710.0
+[pass1] 箱0(N1) → ('P', 1, 1, 1)/('R', 3, 2, 2)  hard=10 D=1680.0 F6=4
+[pass1] 箱0(N1) → ('P', 3, 1, 1)/('R', 3, 2, 2)  hard=10 D=1650.0 F6=4
+[pass1] 箱0(N1) → ('P', 3, 3, 2)/('R', 3, 2, 2)  hard=10 D=1650.0 F6=3
+[pass1] 箱1(N1) → ('P', 1, 1, 1)/None  hard=9 D=1674.0 F6=3
+[pass1] 箱1(N1) → ('P', 3, 3, 2)/None  hard=9 D=1644.0 F6=3
+[pass1] 箱2(N1) → ('P', 1, 1, 1)/None  hard=8 D=1656.0 F6=3
+[pass1] 箱2(N1) → ('P', 3, 4, 1)/None  hard=8 D=1626.0 F6=3
+[pass1] 箱4(N1) → ('P', 3, 2, 1)/None  hard=7 D=1620.0 F6=3
+[pass1] 箱4(N1) → ('P', 3, 2, 1)/('R', 1, 2, 1)  hard=6 D=1638.0 F6=3
+[pass1] 箱5(N1) → ('P', 1, 1, 1)/('R', 1, 2, 2)  hard=6 D=1638.0 F6=1
+[pass1] 箱5(N1) → ('P', 3, 2, 1)/('R', 1, 2, 2)  hard=6 D=1608.0 F6=2
+[pass1] 箱6(N2) → ('R', 4, 1, 1)/('P', 3, 2, 2)  hard=6 D=1602.0 F6=2
+[pass1] 箱6(N2) → ('R', 3, 2, 2)/None  hard=6 D=1590.0 F6=2
+[pass1] 箱6(N2) → ('R', 3, 2, 2)/('P', 1, 1, 1)  hard=5 D=1614.0 F6=1
+[pass1] 箱6(N2) → ('R', 3, 2, 2)/('P', 2, 1, 2)  hard=5 D=1602.0 F6=1
+[pass1] 箱7(N2) → ('P', 4, 1, 1)/None  hard=5 D=1590.0 F6=1
+[pass1] 箱8(N2) → ('P', 2, 3, 2)/None  hard=5 D=1578.0 F6=1
+[pass1] 箱8(N2) → ('P', 4, 2, 1)/None  hard=5 D=1572.0 F6=1
+[pass1] 箱8(N2) → ('R', 4, 1, 1)/None  hard=5 D=1566.0 F6=1
+[pass1] 箱10(N2) → ('P', 1, 1, 1)/None  hard=4 D=1578.0 F6=2
+[pass1] 箱10(N2) → ('P', 1, 3, 2)/None  hard=4 D=1578.0 F6=1
+[pass1] 箱10(N2) → ('P', 2, 3, 2)/None  hard=4 D=1566.0 F6=1
+[pass1] 箱13(M1) → ('P', 3, 4, 1)/('R', 2, 1, 1)  hard=4 D=1560.0 F6=1
+[pass1] 箱13(M1) → ('P', 3, 4, 1)/('R', 2, 2, 1)  hard=3 D=1560.0 F6=1
+[pass1] 箱15(M1) → ('P', 1, 3, 1)/('R', 3, 1, 1)  hard=2 D=1566.0 F6=2
+[pass1] 箱16(M1) → ('P', 4, 2, 1)/None  hard=2 D=1566.0 F6=1
+[pass1] 箱18(M2) → ('R', 4, 1, 1)/('P', 1, 1, 1)  hard=1 D=1572.0 F6=2
+[pass1] 箱18(M2) → ('R', 4, 1, 1)/('P', 3, 1, 1)  hard=1 D=1566.0 F6=1
+[pass1] 箱18(M2) → ('R', 4, 1, 1)/('P', 4, 2, 2)  hard=1 D=1554.0 F6=1
+[pass1] 箱20(M2) → ('R', 3, 2, 1)/('P', 1, 1, 1)  hard=0 D=1566.0 F6=2
+[pass1] 箱20(M2) → ('R', 3, 2, 1)/('P', 2, 4, 1)  hard=0 D=1554.0 F6=1
+[pass2] 箱0(N1) → ('P', 3, 3, 2)/('R', 4, 2, 1)  hard=0 D=1548.0 F6=1
+[pass2] 箱6(N2) → ('R', 4, 1, 1)/('P', 2, 1, 2)  hard=0 D=1542.0 F6=1
+[pass2] 箱17(M1) → ('P', 4, 4, 1)/None  hard=0 D=1536.0 F6=1
+[pass3] 无改进, 收敛
+[final] D=1536.0 F6=1 hard=0 obj=1556.0
+报告已生成: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\04_runs\calibration\ppo\c3_i2_s6842516_20261205T111011Z_23116\ls\result
+PPO_LS seed=6842516 source=C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\04_runs\calibration\ppo\c3_i2_s6842516_20261205T111011Z_23116\rollout\result\ppo_result.txt out_root=C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\04_runs\calibration\ppo\c3_i2_s6842516_20261205T111011Z_23116\ls
+CMD: C:\ProgramData\anaconda3\python.exe C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\01_code\ppo_v1_patched\run_ppo_ls_seed.py --src-result C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\04_runs\calibration\ppo\c3_i2_s6842516_20261205T111011Z_23116\rollout\result\ppo_result.txt --data C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat --seed 6842516 --out-root C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\04_runs\calibration\ppo\c3_i2_s6842516_20261205T111011Z_23116\ls --max-pass 42
+

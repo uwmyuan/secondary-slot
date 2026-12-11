@@ -1,0 +1,14 @@
+{
+  "run_id": "EQFINAL__ga__TEST-S03__s008__20261209T060830Z__v1",
+  "key": "EQFINAL__ga__TEST-S03__s008",
+  "status": "DONE",
+  "elapsed_sec": 66.66,
+  "report": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\04_runs\\EQFINAL__ga__TEST-S03__s008__20261209T060830Z__v1\\results\\20261209_140936\\ga_result.txt",
+  "D": 1656.0,
+  "F": 6,
+  "feasible": false,
+  "total_violations": 1,
+  "six_metrics": {},
+  "verify_note": "报告未逐项给出六项硬指标，仅记录报告口径的总违反数。",
+  "verified_at": "2026-12-09T06:09:37Z"
+}

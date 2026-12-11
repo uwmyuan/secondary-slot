@@ -1,0 +1,85 @@
+{
+  "generated_at": "2026-12-01T21:48:00+08:00",
+  "tuning_tool": {
+    "name": "crace",
+    "version": "1.4.1",
+    "python": "C:\\ProgramData\\anaconda3\\python.exe",
+    "cli": "C:\\ProgramData\\anaconda3\\Scripts\\crace.exe",
+    "site_packages": "C:\\ProgramData\\anaconda3\\Lib\\site-packages",
+    "install_command": "pieq install crace",
+    "installed_by": "user",
+    "installed_at": "2026-12-01T21:45:00+08:00",
+    "dependencies": {
+      "numpy": "1.26.4",
+      "pandas": "2.2.2",
+      "scipy": "1.16.3",
+      "statsmodels": "0.14.2",
+      "statutils": "0.1.1",
+      "tzlocal": "5.4.5"
+    },
+    "references": {
+      "homepage": "https://race-autoconfig.github.io/crace/",
+      "user_guide": "supplemental_evidence_20261201/00_plan/crace_user_guide.pdf",
+      "cli_help": "supplemental_evidence_20261201/00_plan/crace_help.txt",
+      "templates": "supplemental_evidence_20261201/03_configs/crace/template_20261201/templates"
+    },
+    "notes": "conda base 环境带 WARNING: Ignoring invalid distribution ~umpy，后续若出现 numpy 异常需单独核查；crace --help 退出码为 1 但输出完整，已在证据中保留。"
+  },
+  "exact_solver": {
+    "active": "cplex",
+    "reason": "Active exact solver is CPLEX; Gurobi-related historical runs are not part of this public package.",
+    "cplex": {
+      "version": "12.6.1.0",
+      "executable": "C:\\Program Files\\IBM\\ILOG\\CPLEX_Studio1261\\cplex\\bin\\x64_win64\\cplex.exe",
+      "python": "C:\\ProgramData\\anaconda3\\python.exe",
+      "pyomo_interface": "SolverFactory('cplex') executable shell (CPLEXSHELL)",
+      "python_bindings_available": false,
+      "python_bindings_note": "Studio 12.6.1 ships cplex APIs only for Python 2.7/3.4; cplex_direct and cplex_persistent are unavailable on Python 3.12.",
+      "options": {
+        "timelimit": "CPLEX-native spelling; Pyomo's generic time_limit produces invalid 'set time limit' command on 12.6.1",
+        "mipgap": 0.0,
+        "threads": "configurable via CPLEX_THREADS / --cplex-threads; 0 = auto (all available threads), default 1",
+        "mip_emphasis_note": "CPLEX 12.6.1 CLI has no 'set mip emphasis'; the attempted feasibility-emphasis option was reverted.",
+        "solver_time_fraction": 0.9,
+        "solver_time_fraction_note": "CPLEX internal timelimit must be shorter than the runner's external subprocess budget; otherwise the subprocess is killed before CPLEX writes the solution file."
+      },
+      "smoke_test": {
+        "model": "exact/model.py",
+        "instance": "example_small2.dat",
+        "timelimit_sec": 30,
+        "termination_condition": "optimal",
+        "D": 0.0,
+        "F": 0.0,
+        "Fmax": 3.0,
+        "Fmin": 3.0,
+        "gurobi_reference": "example_small2.dat.gurobi_solve_tl120.yml has D=0, F=0, Fmax=3, Fmin=3"
+      },
+      "lp_direct_probe": {
+        "lp_file": "Temp/tmpoorshxpp.pyomo.lp",
+        "lp_size_mb": 146.8,
+        "timelimit_sec": 60,
+        "result": "CPLEX read the LP and completed root-node processing (63428 iterations), then reported 'MIP - Time limit exceeded, no integer solution'",
+        "conclusion": "LP generation and CPLEX parsing are not the bottleneck; the external subprocess budget was killing CPLEX before it could flush and write a solution."
+      },
+      "bigger2_runs": []
+    },
+    "gurobi": {
+      "status": "historical_only",
+      "executable": "C:\\gurobi1201\\win64\\bin",
+      "table2_artifact_provenance": {
+        "file": "mod0610/prt_D+20F=20x1+3930=3950.yml",
+        "reported_D": 3930.0,
+        "reported_F": 1.0,
+        "model_constraints": 164,
+        "binary_variables": 0,
+        "nonzeros": 0,
+        "objective_bounds": "lower=upper=0, Objective: No values",
+        "termination": "maxTimeLimit",
+        "comparison_family_constraints": 90911,
+        "comparison_family_binary_variables": 1789132,
+        "conclusion": "Historical archive only; not a comparable exact optimum on the full MILP. Do not use as CPLEX acceptance target or mix with corrected CPLEX incumbents.",
+        "driver_note": "Original run_gurobi_solve.py is byte-identical to the frozen copy and deletes the NewObj component, which in exact/modelbig.py is the D == sum(distances) constraint."
+      }
+    }
+  }
+}

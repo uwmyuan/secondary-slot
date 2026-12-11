@@ -1,0 +1,10 @@
+[解析] 正在读取 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat ...
+[解析] 找到集合：['T0', 'Tother', 'N1', 'N2', 'M1', 'M2', 'I1', 'J1coast', 'J1notcoast', 'K1', 'I2', 'J2', 'K2', 'B1', 'B2']
+[解析] 完成。参数数量：17
+[解析] 标量参数：{'M': 10000, 'C': 2, 'v': 6, 'g': 1, 'q': 0.0001, 'epsilon': 0}
+  [后处理修复] 共修复 0 处违反
+
+完成! 结果已保存到: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\04_runs\calibration\dqn\c2_i1_s242621_20261205T111447Z_39912\results\20261205_191542\dqn_result.txt
+公式核验清单已保存到: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\04_runs\calibration\dqn\c2_i1_s242621_20261205T111447Z_39912\results\20261205_191542\formula_check.txt
+CMD: C:\ProgramData\anaconda3\python.exe C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\01_code\dqn_v1_patched\main.py --data C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat --episodes 290 --gamma 0.9115 --epsilon-decay 0.9921 --seed 242621 --quiet
+

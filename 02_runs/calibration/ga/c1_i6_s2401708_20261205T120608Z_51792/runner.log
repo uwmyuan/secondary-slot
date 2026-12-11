@@ -1,0 +1,24 @@
+[GA] 已固定随机种子: 2401708
+[GA] 正在加载模型与数据...
+[GA] 动态规模检测: T_max=61 | K1_max=2, K2_max=2 | N1=6, N2=6 | M1=6, M2=6
+[GA] 模型加载成功 | 变量: 186526 | 约束实例: 26504 | 目标: NewObj
+[GA] 模型加载成功 | 变量: 186526 | 约束实例: 26504
+[GA] 正在初始化遗传算法...
+[GA] 变量分类 | 总变量: 186526 | primary: 1152 | 辅助: 185374
+[GA] 初始化 GA | 变量: 186526 | 种群: 56
+[GA] 启动遗传算法 | 变量数: 186526 | 种群: 56 | 代数: 272
+[GA] Gen    0 | 最优目标:    1852.00 | 结构违反:       0.00 | 惩罚: 1e+06
+[GA]   找到可行解! 距离=1852
+[GA] Gen  271 | 最优目标:    1792.00 | 结构违反:       0.00 | 惩罚: 1e+06
+[GA]   找到可行解! 距离=1792
+[GA] 算法结束 | 是否可行: True | 最终目标值: 1792.00 | 最终违反量: 0.0000
+[GA] 
+==================================================
+[GA] 成功找到可行解！
+[GA] 目标函数值: 1792.00
+[GA] ==================================================
+[GA] 结果报告目录: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\04_runs\calibration\ga\c1_i6_s2401708_20261205T120608Z_51792\results\20261205_200840
+报告已保存: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\04_runs\calibration\ga\c1_i6_s2401708_20261205T120608Z_51792\results\20261205_200840\ga_result.txt
+公式核验清单已保存: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\04_runs\calibration\ga\c1_i6_s2401708_20261205T120608Z_51792\results\20261205_200840\formula_check.txt
+CMD: C:\ProgramData\anaconda3\python.exe C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\01_code\ga_v1_patched\main.py --data C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat --iterations 272 --pop 56 --pc 0.8429 --pm 0.1924 --penalty 1368034.7559 --seed 2401708 --quiet
+

@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-12-10T02:47:18.485162+00:00",
+  "source_summary_csv": "per_run_summary_eqfinal.csv",
+  "source_summary_csv_sha256": "915b6b27fda287f9a70b1a6d9281a5d7795789a90f87bda1c37d1f8bf9a3529a",
+  "identity_check_rows_with_F": 898,
+  "identity_check_mismatches": [],
+  "recovered_rows": [
+    {
+      "run_id": "EQFINAL__dqn__TEST-S01__s016__20261209T054942Z__v1",
+      "algo": "dqn",
+      "instance": "TEST-S01",
+      "seed": "16",
+      "original_F_in_csv": "",
+      "original_F_in_verify_json": null,
+      "recovered_F": 2,
+      "report_path": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\04_runs\\EQFINAL__dqn__TEST-S01__s016__20261209T054942Z__v1\\results\\20261209_135046\\dqn_result.txt",
+      "report_sha256": "740786a5114c258c5c845403e2c8559a7399f2b636c763d7bd3b0776f01a9136",
+      "verify_json_sha256": "7293d88288946e2242f3136d2017594a04b98a9833270d97629bad20b9a95c25",
+      "report_fmax6": 6,
+      "report_fmin6": 4
+    },
+    {
+      "run_id": "EQFINAL__dqn__TEST-S01__s026__20261209T055345Z__v1",
+      "algo": "dqn",
+      "instance": "TEST-S01",
+      "seed": "26",
+      "original_F_in_csv": "",
+      "original_F_in_verify_json": null,
+      "recovered_F": 2,
+      "report_path": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\04_runs\\EQFINAL__dqn__TEST-S01__s026__20261209T055345Z__v1\\results\\20261209_135449\\dqn_result.txt",
+      "report_sha256": "3c59377f451da2fbec81903cc27b5aae946abe2de05e3b67de1f7ffb6de62d41",
+      "verify_json_sha256": "57b6156eaf57ae20cbe76e9a1b25efe5b9b428b943c0d90f3a8af4ccafba7c61",
+      "report_fmax6": 6,
+      "report_fmin6": 4
+    }
+  ],
+  "canonical_objective": "J = D + 20 * F",
+  "dqn_internal_report_penalty": "10*(F-2) as printed in dqn_result.txt; canonical J recomputed from reported D and F",
+  "original_evidence_modified": false
+}

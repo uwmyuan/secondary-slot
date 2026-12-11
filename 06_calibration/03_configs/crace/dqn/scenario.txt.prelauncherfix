@@ -1,0 +1,21 @@
+############################################################################
+## crace scenario for CAL calibration - dqn
+## Generated from TUNING_SPACE.json; budget fixed before runs.
+############################################################################
+debugLevel = 0
+logLevel = 1
+execDir = "C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\dqn\exec"
+logDir = "C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\dqn\logs"
+parameterFile = "C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\dqn\parameters.txt"
+trainInstancesDir = ""
+trainInstancesFile = "C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\dqn\instances-list.txt"
+sampleInstances = 0
+targetRunner = "C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.py"
+targetRunnerLauncher = "C:\ProgramData\anaconda3\python.exe C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.py"
+maxExperiments = 40
+maxTime = 0
+seed = 20261205
+parallel = 0
+firstTest = 3
+eachTest = 1
+confidence = 0.95

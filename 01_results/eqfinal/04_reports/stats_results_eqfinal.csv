@@ -1,0 +1,7 @@
+metric,baseline,n_pairs,test,p_raw,p_holm,effect_size,ci_low,ci_high,direction,significant
+D,alns,240,paired_t,6.241820933774552e-103,1.2483641867549105e-102,2.443308874401239,156.88675357428326,174.11324642571674,PPO_better,True
+F,alns,240,wilcoxon,5.210323571160647e-37,5.210323571160647e-37,0.9616036137775268,3.0,3.0,PPO_better,True
+D,ga,0,NOT_TESTABLE,,,,,,insufficient_feasible_pairs,False
+F,ga,0,NOT_TESTABLE,,,,,,insufficient_feasible_pairs,False
+D,dqn,2,NOT_TESTABLE,,,,,,insufficient_feasible_pairs,False
+F,dqn,0,NOT_TESTABLE,,,,,,insufficient_feasible_pairs,False

@@ -1,0 +1,3 @@
+{"3": {"max_pass": {"name": "max_pass", "type": "i", "sd": 0.0279, "domain": [10, 120]}}}
+{"4": {"max_pass": {"name": "max_pass", "type": "i", "sd": 0.0094, "domain": [10, 120]}}}
+{"4": [1], "3": [9]}

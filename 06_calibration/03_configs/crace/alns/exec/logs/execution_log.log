@@ -1,0 +1,1172 @@
+2026-12-05 19:03:14,237 - Starting execution master.
+2026-12-05 19:03:14,248 - Waiting for available experiment on master.
+2026-12-05 19:03:14,259 - Submitting experiments with ids [1, 4, 7] to queue 1
+2026-12-05 19:03:14,259 - Submitting experiments with ids [2, 5, 8] to queue 1
+2026-12-05 19:03:14,259 - Submitting experiments with ids [3, 6, 9] to queue 1
+2026-12-05 19:03:15,262 - Master sending experiment 1 to worker
+2026-12-05 19:03:15,262 - Worker to execute experiment 1
+2026-12-05 19:03:15,262 - # Starting execution of experiment 1
+2026-12-05 19:03:15,263 - # Executing exp 1: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 1 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 459 --destroy-size 0.2808
+2026-12-05 19:03:15,277 - Waiting for available worker on master.
+2026-12-05 19:03:16,285 - Waiting for available worker on master.
+2026-12-05 19:03:17,292 - Waiting for available worker on master.
+2026-12-05 19:03:18,295 - Waiting for available worker on master.
+2026-12-05 19:03:19,301 - Waiting for available worker on master.
+2026-12-05 19:03:19,912 - Finished execution of experiment 1
+2026-12-05 19:03:19,912 - Return code of the experiment was 0
+2026-12-05 19:03:19,912 - Worker finished execution of experiment 1 with return code 0
+2026-12-05 19:03:19,912 - Master received finished experiment 1
+2026-12-05 19:03:19,912 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:03:19,912 - Experiment 1 finished with return code 0 and it was not cancelled.
+2026-12-05 19:03:20,321 - Master sending experiment 4 to worker
+2026-12-05 19:03:20,321 - Worker to execute experiment 4
+2026-12-05 19:03:20,321 - # Starting execution of experiment 4
+2026-12-05 19:03:20,321 - # Executing exp 4: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 1 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 459 --destroy-size 0.2808
+2026-12-05 19:03:20,333 - Waiting for available worker on master.
+2026-12-05 19:03:21,345 - Waiting for available worker on master.
+2026-12-05 19:03:22,350 - Waiting for available worker on master.
+2026-12-05 19:03:23,358 - Waiting for available worker on master.
+2026-12-05 19:03:23,427 - Finished execution of experiment 4
+2026-12-05 19:03:23,427 - Return code of the experiment was 0
+2026-12-05 19:03:23,427 - Worker finished execution of experiment 4 with return code 0
+2026-12-05 19:03:23,427 - Master received finished experiment 4
+2026-12-05 19:03:23,427 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:03:23,427 - Experiment 4 finished with return code 0 and it was not cancelled.
+2026-12-05 19:03:24,375 - Master sending experiment 7 to worker
+2026-12-05 19:03:24,375 - Worker to execute experiment 7
+2026-12-05 19:03:24,375 - # Starting execution of experiment 7
+2026-12-05 19:03:24,375 - # Executing exp 7: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 1 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 459 --destroy-size 0.2808
+2026-12-05 19:03:24,382 - Waiting for available worker on master.
+2026-12-05 19:03:25,384 - Waiting for available worker on master.
+2026-12-05 19:03:26,391 - Waiting for available worker on master.
+2026-12-05 19:03:27,398 - Waiting for available worker on master.
+2026-12-05 19:03:28,076 - Finished execution of experiment 7
+2026-12-05 19:03:28,076 - Return code of the experiment was 0
+2026-12-05 19:03:28,076 - Worker finished execution of experiment 7 with return code 0
+2026-12-05 19:03:28,076 - Master received finished experiment 7
+2026-12-05 19:03:28,076 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:03:28,076 - Experiment 7 finished with return code 0 and it was not cancelled.
+2026-12-05 19:03:28,405 - Master sending experiment 2 to worker
+2026-12-05 19:03:28,405 - Worker to execute experiment 2
+2026-12-05 19:03:28,405 - # Starting execution of experiment 2
+2026-12-05 19:03:28,405 - # Executing exp 2: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 2 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 616 --destroy-size 0.484
+2026-12-05 19:03:28,416 - Waiting for available worker on master.
+2026-12-05 19:03:29,425 - Waiting for available worker on master.
+2026-12-05 19:03:30,428 - Waiting for available worker on master.
+2026-12-05 19:03:31,429 - Waiting for available worker on master.
+2026-12-05 19:03:32,439 - Waiting for available worker on master.
+2026-12-05 19:03:33,287 - Finished execution of experiment 2
+2026-12-05 19:03:33,287 - Return code of the experiment was 0
+2026-12-05 19:03:33,288 - Worker finished execution of experiment 2 with return code 0
+2026-12-05 19:03:33,288 - Master received finished experiment 2
+2026-12-05 19:03:33,288 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:03:33,288 - Experiment 2 finished with return code 0 and it was not cancelled.
+2026-12-05 19:03:33,462 - Master sending experiment 5 to worker
+2026-12-05 19:03:33,462 - Worker to execute experiment 5
+2026-12-05 19:03:33,462 - # Starting execution of experiment 5
+2026-12-05 19:03:33,462 - # Executing exp 5: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 2 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 616 --destroy-size 0.484
+2026-12-05 19:03:33,471 - Waiting for available worker on master.
+2026-12-05 19:03:34,483 - Waiting for available worker on master.
+2026-12-05 19:03:35,492 - Waiting for available worker on master.
+2026-12-05 19:03:36,492 - Waiting for available worker on master.
+2026-12-05 19:03:37,266 - Finished execution of experiment 5
+2026-12-05 19:03:37,266 - Return code of the experiment was 0
+2026-12-05 19:03:37,266 - Worker finished execution of experiment 5 with return code 0
+2026-12-05 19:03:37,266 - Master received finished experiment 5
+2026-12-05 19:03:37,266 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:03:37,266 - Experiment 5 finished with return code 0 and it was not cancelled.
+2026-12-05 19:03:37,499 - Master sending experiment 8 to worker
+2026-12-05 19:03:37,499 - Worker to execute experiment 8
+2026-12-05 19:03:37,499 - # Starting execution of experiment 8
+2026-12-05 19:03:37,499 - # Executing exp 8: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 2 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 616 --destroy-size 0.484
+2026-12-05 19:03:37,508 - Waiting for available worker on master.
+2026-12-05 19:03:38,522 - Waiting for available worker on master.
+2026-12-05 19:03:39,529 - Waiting for available worker on master.
+2026-12-05 19:03:40,535 - Waiting for available worker on master.
+2026-12-05 19:03:41,544 - Waiting for available worker on master.
+2026-12-05 19:03:41,954 - Finished execution of experiment 8
+2026-12-05 19:03:41,954 - Return code of the experiment was 0
+2026-12-05 19:03:41,954 - Worker finished execution of experiment 8 with return code 0
+2026-12-05 19:03:41,954 - Master received finished experiment 8
+2026-12-05 19:03:41,954 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:03:41,954 - Experiment 8 finished with return code 0 and it was not cancelled.
+2026-12-05 19:03:41,974 - Submitting experiments with ids [10, 11, 12] to queue 1
+2026-12-05 19:03:42,562 - Master sending experiment 3 to worker
+2026-12-05 19:03:42,562 - Worker to execute experiment 3
+2026-12-05 19:03:42,562 - # Starting execution of experiment 3
+2026-12-05 19:03:42,562 - # Executing exp 3: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 3 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 276 --destroy-size 0.1937
+2026-12-05 19:03:42,570 - Waiting for available worker on master.
+2026-12-05 19:03:43,584 - Waiting for available worker on master.
+2026-12-05 19:03:44,598 - Waiting for available worker on master.
+2026-12-05 19:03:45,604 - Waiting for available worker on master.
+2026-12-05 19:03:45,669 - Finished execution of experiment 3
+2026-12-05 19:03:45,669 - Return code of the experiment was 0
+2026-12-05 19:03:45,669 - Worker finished execution of experiment 3 with return code 0
+2026-12-05 19:03:45,669 - Master received finished experiment 3
+2026-12-05 19:03:45,669 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:03:45,669 - Experiment 3 finished with return code 0 and it was not cancelled.
+2026-12-05 19:03:46,610 - Master sending experiment 6 to worker
+2026-12-05 19:03:46,610 - Worker to execute experiment 6
+2026-12-05 19:03:46,610 - # Starting execution of experiment 6
+2026-12-05 19:03:46,610 - # Executing exp 6: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 3 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 276 --destroy-size 0.1937
+2026-12-05 19:03:46,618 - Waiting for available worker on master.
+2026-12-05 19:03:47,629 - Waiting for available worker on master.
+2026-12-05 19:03:48,634 - Waiting for available worker on master.
+2026-12-05 19:03:48,805 - Finished execution of experiment 6
+2026-12-05 19:03:48,805 - Return code of the experiment was 0
+2026-12-05 19:03:48,805 - Worker finished execution of experiment 6 with return code 0
+2026-12-05 19:03:48,805 - Master received finished experiment 6
+2026-12-05 19:03:48,805 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:03:48,805 - Experiment 6 finished with return code 0 and it was not cancelled.
+2026-12-05 19:03:49,635 - Master sending experiment 9 to worker
+2026-12-05 19:03:49,635 - Worker to execute experiment 9
+2026-12-05 19:03:49,635 - # Starting execution of experiment 9
+2026-12-05 19:03:49,635 - # Executing exp 9: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 3 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 276 --destroy-size 0.1937
+2026-12-05 19:03:49,646 - Waiting for available worker on master.
+2026-12-05 19:03:50,658 - Waiting for available worker on master.
+2026-12-05 19:03:51,669 - Waiting for available worker on master.
+2026-12-05 19:03:52,301 - Finished execution of experiment 9
+2026-12-05 19:03:52,301 - Return code of the experiment was 0
+2026-12-05 19:03:52,301 - Worker finished execution of experiment 9 with return code 0
+2026-12-05 19:03:52,302 - Master received finished experiment 9
+2026-12-05 19:03:52,302 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:03:52,302 - Experiment 9 finished with return code 0 and it was not cancelled.
+2026-12-05 19:03:52,313 - Submitting experiments with ids [13, 14, 15] to queue 1
+2026-12-05 19:03:52,675 - Master sending experiment 10 to worker
+2026-12-05 19:03:52,675 - Worker to execute experiment 10
+2026-12-05 19:03:52,675 - # Starting execution of experiment 10
+2026-12-05 19:03:52,675 - # Executing exp 10: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 4 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 376 --destroy-size 0.1292
+2026-12-05 19:03:52,683 - Waiting for available worker on master.
+2026-12-05 19:03:53,685 - Waiting for available worker on master.
+2026-12-05 19:03:54,693 - Waiting for available worker on master.
+2026-12-05 19:03:55,698 - Waiting for available worker on master.
+2026-12-05 19:03:56,706 - Waiting for available worker on master.
+2026-12-05 19:03:56,776 - Finished execution of experiment 10
+2026-12-05 19:03:56,776 - Return code of the experiment was 0
+2026-12-05 19:03:56,776 - Worker finished execution of experiment 10 with return code 0
+2026-12-05 19:03:56,776 - Master received finished experiment 10
+2026-12-05 19:03:56,777 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:03:56,777 - Experiment 10 finished with return code 0 and it was not cancelled.
+2026-12-05 19:03:57,713 - Master sending experiment 11 to worker
+2026-12-05 19:03:57,713 - Worker to execute experiment 11
+2026-12-05 19:03:57,713 - # Starting execution of experiment 11
+2026-12-05 19:03:57,713 - # Executing exp 11: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 4 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 376 --destroy-size 0.1292
+2026-12-05 19:03:57,722 - Waiting for available worker on master.
+2026-12-05 19:03:58,736 - Waiting for available worker on master.
+2026-12-05 19:03:59,746 - Waiting for available worker on master.
+2026-12-05 19:04:00,309 - Finished execution of experiment 11
+2026-12-05 19:04:00,309 - Return code of the experiment was 0
+2026-12-05 19:04:00,310 - Worker finished execution of experiment 11 with return code 0
+2026-12-05 19:04:00,310 - Master received finished experiment 11
+2026-12-05 19:04:00,310 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:04:00,310 - Experiment 11 finished with return code 0 and it was not cancelled.
+2026-12-05 19:04:00,765 - Master sending experiment 12 to worker
+2026-12-05 19:04:00,765 - Worker to execute experiment 12
+2026-12-05 19:04:00,765 - # Starting execution of experiment 12
+2026-12-05 19:04:00,765 - # Executing exp 12: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 4 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 376 --destroy-size 0.1292
+2026-12-05 19:04:00,775 - Waiting for available worker on master.
+2026-12-05 19:04:01,785 - Waiting for available worker on master.
+2026-12-05 19:04:02,790 - Waiting for available worker on master.
+2026-12-05 19:04:03,796 - Waiting for available worker on master.
+2026-12-05 19:04:04,335 - Finished execution of experiment 12
+2026-12-05 19:04:04,335 - Return code of the experiment was 0
+2026-12-05 19:04:04,335 - Worker finished execution of experiment 12 with return code 0
+2026-12-05 19:04:04,335 - Master received finished experiment 12
+2026-12-05 19:04:04,336 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:04:04,336 - Experiment 12 finished with return code 0 and it was not cancelled.
+2026-12-05 19:04:04,347 - Submitting experiments with ids [16, 17, 18] to queue 1
+2026-12-05 19:04:04,803 - Master sending experiment 13 to worker
+2026-12-05 19:04:04,803 - Worker to execute experiment 13
+2026-12-05 19:04:04,803 - # Starting execution of experiment 13
+2026-12-05 19:04:04,803 - # Executing exp 13: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 5 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 705 --destroy-size 0.3857
+2026-12-05 19:04:04,812 - Waiting for available worker on master.
+2026-12-05 19:04:05,826 - Waiting for available worker on master.
+2026-12-05 19:04:06,839 - Waiting for available worker on master.
+2026-12-05 19:04:07,845 - Waiting for available worker on master.
+2026-12-05 19:04:08,855 - Waiting for available worker on master.
+2026-12-05 19:04:09,863 - Waiting for available worker on master.
+2026-12-05 19:04:10,698 - Finished execution of experiment 13
+2026-12-05 19:04:10,698 - Return code of the experiment was 0
+2026-12-05 19:04:10,698 - Worker finished execution of experiment 13 with return code 0
+2026-12-05 19:04:10,698 - Master received finished experiment 13
+2026-12-05 19:04:10,698 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:04:10,698 - Experiment 13 finished with return code 0 and it was not cancelled.
+2026-12-05 19:04:10,870 - Master sending experiment 14 to worker
+2026-12-05 19:04:10,870 - Worker to execute experiment 14
+2026-12-05 19:04:10,870 - # Starting execution of experiment 14
+2026-12-05 19:04:10,870 - # Executing exp 14: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 5 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 705 --destroy-size 0.3857
+2026-12-05 19:04:10,877 - Waiting for available worker on master.
+2026-12-05 19:04:11,879 - Waiting for available worker on master.
+2026-12-05 19:04:12,887 - Waiting for available worker on master.
+2026-12-05 19:04:13,892 - Waiting for available worker on master.
+2026-12-05 19:04:14,895 - Waiting for available worker on master.
+2026-12-05 19:04:14,999 - Finished execution of experiment 14
+2026-12-05 19:04:15,000 - Return code of the experiment was 0
+2026-12-05 19:04:15,000 - Worker finished execution of experiment 14 with return code 0
+2026-12-05 19:04:15,000 - Master received finished experiment 14
+2026-12-05 19:04:15,000 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:04:15,000 - Experiment 14 finished with return code 0 and it was not cancelled.
+2026-12-05 19:04:15,902 - Master sending experiment 15 to worker
+2026-12-05 19:04:15,902 - Worker to execute experiment 15
+2026-12-05 19:04:15,902 - # Starting execution of experiment 15
+2026-12-05 19:04:15,902 - # Executing exp 15: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 5 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 705 --destroy-size 0.3857
+2026-12-05 19:04:15,912 - Waiting for available worker on master.
+2026-12-05 19:04:16,925 - Waiting for available worker on master.
+2026-12-05 19:04:17,932 - Waiting for available worker on master.
+2026-12-05 19:04:18,932 - Waiting for available worker on master.
+2026-12-05 19:04:19,939 - Waiting for available worker on master.
+2026-12-05 19:04:20,929 - Finished execution of experiment 15
+2026-12-05 19:04:20,929 - Return code of the experiment was 0
+2026-12-05 19:04:20,929 - Worker finished execution of experiment 15 with return code 0
+2026-12-05 19:04:20,929 - Master received finished experiment 15
+2026-12-05 19:04:20,929 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:04:20,929 - Experiment 15 finished with return code 0 and it was not cancelled.
+2026-12-05 19:04:20,945 - Submitting experiments with ids [19, 20, 21] to queue 1
+2026-12-05 19:04:20,945 - Master sending experiment 16 to worker
+2026-12-05 19:04:20,945 - Worker to execute experiment 16
+2026-12-05 19:04:20,945 - # Starting execution of experiment 16
+2026-12-05 19:04:20,945 - # Executing exp 16: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 6 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 334 --destroy-size 0.2917
+2026-12-05 19:04:20,956 - Waiting for available worker on master.
+2026-12-05 19:04:21,958 - Waiting for available worker on master.
+2026-12-05 19:04:22,970 - Waiting for available worker on master.
+2026-12-05 19:04:23,980 - Waiting for available worker on master.
+2026-12-05 19:04:24,679 - Finished execution of experiment 16
+2026-12-05 19:04:24,680 - Return code of the experiment was 0
+2026-12-05 19:04:24,680 - Worker finished execution of experiment 16 with return code 0
+2026-12-05 19:04:24,680 - Master received finished experiment 16
+2026-12-05 19:04:24,680 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:04:24,680 - Experiment 16 finished with return code 0 and it was not cancelled.
+2026-12-05 19:04:25,004 - Master sending experiment 17 to worker
+2026-12-05 19:04:25,004 - Worker to execute experiment 17
+2026-12-05 19:04:25,004 - # Starting execution of experiment 17
+2026-12-05 19:04:25,004 - # Executing exp 17: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 6 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 334 --destroy-size 0.2917
+2026-12-05 19:04:25,012 - Waiting for available worker on master.
+2026-12-05 19:04:26,012 - Waiting for available worker on master.
+2026-12-05 19:04:27,020 - Waiting for available worker on master.
+2026-12-05 19:04:27,484 - Finished execution of experiment 17
+2026-12-05 19:04:27,484 - Return code of the experiment was 0
+2026-12-05 19:04:27,485 - Worker finished execution of experiment 17 with return code 0
+2026-12-05 19:04:27,485 - Master received finished experiment 17
+2026-12-05 19:04:27,485 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:04:27,485 - Experiment 17 finished with return code 0 and it was not cancelled.
+2026-12-05 19:04:28,026 - Master sending experiment 18 to worker
+2026-12-05 19:04:28,026 - Worker to execute experiment 18
+2026-12-05 19:04:28,026 - # Starting execution of experiment 18
+2026-12-05 19:04:28,026 - # Executing exp 18: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 6 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 334 --destroy-size 0.2917
+2026-12-05 19:04:28,034 - Waiting for available worker on master.
+2026-12-05 19:04:29,037 - Waiting for available worker on master.
+2026-12-05 19:04:30,039 - Waiting for available worker on master.
+2026-12-05 19:04:31,041 - Waiting for available worker on master.
+2026-12-05 19:04:31,122 - Finished execution of experiment 18
+2026-12-05 19:04:31,122 - Return code of the experiment was 0
+2026-12-05 19:04:31,122 - Worker finished execution of experiment 18 with return code 0
+2026-12-05 19:04:31,122 - Master received finished experiment 18
+2026-12-05 19:04:31,122 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:04:31,122 - Experiment 18 finished with return code 0 and it was not cancelled.
+2026-12-05 19:04:31,133 - Submitting experiments with ids [22, 23, 24] to queue 1
+2026-12-05 19:04:32,046 - Master sending experiment 19 to worker
+2026-12-05 19:04:32,046 - Worker to execute experiment 19
+2026-12-05 19:04:32,046 - # Starting execution of experiment 19
+2026-12-05 19:04:32,046 - # Executing exp 19: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 7 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 271 --destroy-size 0.1024
+2026-12-05 19:04:32,053 - Waiting for available worker on master.
+2026-12-05 19:04:33,055 - Waiting for available worker on master.
+2026-12-05 19:04:34,064 - Waiting for available worker on master.
+2026-12-05 19:04:35,070 - Waiting for available worker on master.
+2026-12-05 19:04:35,359 - Finished execution of experiment 19
+2026-12-05 19:04:35,359 - Return code of the experiment was 0
+2026-12-05 19:04:35,359 - Worker finished execution of experiment 19 with return code 0
+2026-12-05 19:04:35,359 - Master received finished experiment 19
+2026-12-05 19:04:35,359 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:04:35,359 - Experiment 19 finished with return code 0 and it was not cancelled.
+2026-12-05 19:04:36,079 - Master sending experiment 20 to worker
+2026-12-05 19:04:36,079 - Worker to execute experiment 20
+2026-12-05 19:04:36,079 - # Starting execution of experiment 20
+2026-12-05 19:04:36,079 - # Executing exp 20: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 7 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 271 --destroy-size 0.1024
+2026-12-05 19:04:36,087 - Waiting for available worker on master.
+2026-12-05 19:04:37,100 - Waiting for available worker on master.
+2026-12-05 19:04:38,107 - Waiting for available worker on master.
+2026-12-05 19:04:38,230 - Finished execution of experiment 20
+2026-12-05 19:04:38,230 - Return code of the experiment was 0
+2026-12-05 19:04:38,230 - Worker finished execution of experiment 20 with return code 0
+2026-12-05 19:04:38,230 - Master received finished experiment 20
+2026-12-05 19:04:38,230 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:04:38,230 - Experiment 20 finished with return code 0 and it was not cancelled.
+2026-12-05 19:04:39,109 - Master sending experiment 21 to worker
+2026-12-05 19:04:39,109 - Worker to execute experiment 21
+2026-12-05 19:04:39,109 - # Starting execution of experiment 21
+2026-12-05 19:04:39,109 - # Executing exp 21: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 7 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 271 --destroy-size 0.1024
+2026-12-05 19:04:39,118 - Waiting for available worker on master.
+2026-12-05 19:04:40,127 - Waiting for available worker on master.
+2026-12-05 19:04:41,135 - Waiting for available worker on master.
+2026-12-05 19:04:41,832 - Finished execution of experiment 21
+2026-12-05 19:04:41,832 - Return code of the experiment was 0
+2026-12-05 19:04:41,832 - Worker finished execution of experiment 21 with return code 0
+2026-12-05 19:04:41,832 - Master received finished experiment 21
+2026-12-05 19:04:41,832 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:04:41,832 - Experiment 21 finished with return code 0 and it was not cancelled.
+2026-12-05 19:04:41,844 - Submitting experiments with ids [25, 26, 27] to queue 1
+2026-12-05 19:04:42,137 - Master sending experiment 22 to worker
+2026-12-05 19:04:42,137 - Worker to execute experiment 22
+2026-12-05 19:04:42,137 - # Starting execution of experiment 22
+2026-12-05 19:04:42,137 - # Executing exp 22: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 8 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 398 --destroy-size 0.3692
+2026-12-05 19:04:42,149 - Waiting for available worker on master.
+2026-12-05 19:04:43,150 - Waiting for available worker on master.
+2026-12-05 19:04:44,158 - Waiting for available worker on master.
+2026-12-05 19:04:45,163 - Waiting for available worker on master.
+2026-12-05 19:04:45,953 - Finished execution of experiment 22
+2026-12-05 19:04:45,954 - Return code of the experiment was 0
+2026-12-05 19:04:45,954 - Worker finished execution of experiment 22 with return code 0
+2026-12-05 19:04:45,954 - Master received finished experiment 22
+2026-12-05 19:04:45,954 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:04:45,954 - Experiment 22 finished with return code 0 and it was not cancelled.
+2026-12-05 19:04:46,169 - Master sending experiment 23 to worker
+2026-12-05 19:04:46,169 - Worker to execute experiment 23
+2026-12-05 19:04:46,169 - # Starting execution of experiment 23
+2026-12-05 19:04:46,169 - # Executing exp 23: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 8 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 398 --destroy-size 0.3692
+2026-12-05 19:04:46,177 - Waiting for available worker on master.
+2026-12-05 19:04:47,190 - Waiting for available worker on master.
+2026-12-05 19:04:48,192 - Waiting for available worker on master.
+2026-12-05 19:04:49,029 - Finished execution of experiment 23
+2026-12-05 19:04:49,029 - Return code of the experiment was 0
+2026-12-05 19:04:49,029 - Worker finished execution of experiment 23 with return code 0
+2026-12-05 19:04:49,029 - Master received finished experiment 23
+2026-12-05 19:04:49,029 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:04:49,029 - Experiment 23 finished with return code 0 and it was not cancelled.
+2026-12-05 19:04:49,199 - Master sending experiment 24 to worker
+2026-12-05 19:04:49,199 - Worker to execute experiment 24
+2026-12-05 19:04:49,199 - # Starting execution of experiment 24
+2026-12-05 19:04:49,199 - # Executing exp 24: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 8 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 398 --destroy-size 0.3692
+2026-12-05 19:04:49,210 - Waiting for available worker on master.
+2026-12-05 19:04:50,222 - Waiting for available worker on master.
+2026-12-05 19:04:51,223 - Waiting for available worker on master.
+2026-12-05 19:04:52,227 - Waiting for available worker on master.
+2026-12-05 19:04:52,454 - Finished execution of experiment 24
+2026-12-05 19:04:52,454 - Return code of the experiment was 0
+2026-12-05 19:04:52,454 - Worker finished execution of experiment 24 with return code 0
+2026-12-05 19:04:52,454 - Master received finished experiment 24
+2026-12-05 19:04:52,454 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:04:52,454 - Experiment 24 finished with return code 0 and it was not cancelled.
+2026-12-05 19:04:52,464 - Submitting experiments with ids [28, 29, 30] to queue 1
+2026-12-05 19:04:53,218 - Master sending experiment 25 to worker
+2026-12-05 19:04:53,218 - Worker to execute experiment 25
+2026-12-05 19:04:53,218 - # Starting execution of experiment 25
+2026-12-05 19:04:53,218 - # Executing exp 25: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 9 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 518 --destroy-size 0.2716
+2026-12-05 19:04:53,226 - Waiting for available worker on master.
+2026-12-05 19:04:54,237 - Waiting for available worker on master.
+2026-12-05 19:04:55,248 - Waiting for available worker on master.
+2026-12-05 19:04:56,260 - Waiting for available worker on master.
+2026-12-05 19:04:57,267 - Waiting for available worker on master.
+2026-12-05 19:04:58,257 - Finished execution of experiment 25
+2026-12-05 19:04:58,257 - Return code of the experiment was 0
+2026-12-05 19:04:58,257 - Worker finished execution of experiment 25 with return code 0
+2026-12-05 19:04:58,257 - Master received finished experiment 25
+2026-12-05 19:04:58,257 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:04:58,257 - Experiment 25 finished with return code 0 and it was not cancelled.
+2026-12-05 19:04:58,278 - Master sending experiment 26 to worker
+2026-12-05 19:04:58,278 - Worker to execute experiment 26
+2026-12-05 19:04:58,278 - # Starting execution of experiment 26
+2026-12-05 19:04:58,278 - # Executing exp 26: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 9 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 518 --destroy-size 0.2716
+2026-12-05 19:04:58,289 - Waiting for available worker on master.
+2026-12-05 19:04:59,298 - Waiting for available worker on master.
+2026-12-05 19:05:00,301 - Waiting for available worker on master.
+2026-12-05 19:05:01,308 - Waiting for available worker on master.
+2026-12-05 19:05:01,545 - Finished execution of experiment 26
+2026-12-05 19:05:01,545 - Return code of the experiment was 0
+2026-12-05 19:05:01,545 - Worker finished execution of experiment 26 with return code 0
+2026-12-05 19:05:01,545 - Master received finished experiment 26
+2026-12-05 19:05:01,545 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:05:01,545 - Experiment 26 finished with return code 0 and it was not cancelled.
+2026-12-05 19:05:02,308 - Master sending experiment 27 to worker
+2026-12-05 19:05:02,308 - Worker to execute experiment 27
+2026-12-05 19:05:02,308 - # Starting execution of experiment 27
+2026-12-05 19:05:02,308 - # Executing exp 27: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 9 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 518 --destroy-size 0.2716
+2026-12-05 19:05:02,317 - Waiting for available worker on master.
+2026-12-05 19:05:03,322 - Waiting for available worker on master.
+2026-12-05 19:05:04,327 - Waiting for available worker on master.
+2026-12-05 19:05:05,336 - Waiting for available worker on master.
+2026-12-05 19:05:06,339 - Waiting for available worker on master.
+2026-12-05 19:05:06,590 - Finished execution of experiment 27
+2026-12-05 19:05:06,590 - Return code of the experiment was 0
+2026-12-05 19:05:06,590 - Worker finished execution of experiment 27 with return code 0
+2026-12-05 19:05:06,591 - Master received finished experiment 27
+2026-12-05 19:05:06,591 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:05:06,591 - Experiment 27 finished with return code 0 and it was not cancelled.
+2026-12-05 19:05:06,607 - Submitting experiments with ids [31, 32, 33] to queue 1
+2026-12-05 19:05:07,327 - Master sending experiment 28 to worker
+2026-12-05 19:05:07,327 - Worker to execute experiment 28
+2026-12-05 19:05:07,327 - # Starting execution of experiment 28
+2026-12-05 19:05:07,327 - # Executing exp 28: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 10 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 365 --destroy-size 0.2136
+2026-12-05 19:05:07,339 - Waiting for available worker on master.
+2026-12-05 19:05:08,345 - Waiting for available worker on master.
+2026-12-05 19:05:09,357 - Waiting for available worker on master.
+2026-12-05 19:05:10,359 - Waiting for available worker on master.
+2026-12-05 19:05:11,361 - Waiting for available worker on master.
+2026-12-05 19:05:11,414 - Finished execution of experiment 28
+2026-12-05 19:05:11,414 - Return code of the experiment was 0
+2026-12-05 19:05:11,414 - Worker finished execution of experiment 28 with return code 0
+2026-12-05 19:05:11,414 - Master received finished experiment 28
+2026-12-05 19:05:11,414 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:05:11,414 - Experiment 28 finished with return code 0 and it was not cancelled.
+2026-12-05 19:05:12,377 - Master sending experiment 29 to worker
+2026-12-05 19:05:12,377 - Worker to execute experiment 29
+2026-12-05 19:05:12,377 - # Starting execution of experiment 29
+2026-12-05 19:05:12,377 - # Executing exp 29: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 10 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 365 --destroy-size 0.2136
+2026-12-05 19:05:12,387 - Waiting for available worker on master.
+2026-12-05 19:05:13,396 - Waiting for available worker on master.
+2026-12-05 19:05:14,406 - Waiting for available worker on master.
+2026-12-05 19:05:15,007 - Finished execution of experiment 29
+2026-12-05 19:05:15,007 - Return code of the experiment was 0
+2026-12-05 19:05:15,007 - Worker finished execution of experiment 29 with return code 0
+2026-12-05 19:05:15,007 - Master received finished experiment 29
+2026-12-05 19:05:15,007 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:05:15,007 - Experiment 29 finished with return code 0 and it was not cancelled.
+2026-12-05 19:05:15,427 - Master sending experiment 30 to worker
+2026-12-05 19:05:15,427 - Worker to execute experiment 30
+2026-12-05 19:05:15,427 - # Starting execution of experiment 30
+2026-12-05 19:05:15,427 - # Executing exp 30: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 10 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 365 --destroy-size 0.2136
+2026-12-05 19:05:15,434 - Waiting for available worker on master.
+2026-12-05 19:05:16,446 - Waiting for available worker on master.
+2026-12-05 19:05:17,453 - Waiting for available worker on master.
+2026-12-05 19:05:18,460 - Waiting for available worker on master.
+2026-12-05 19:05:18,640 - Finished execution of experiment 30
+2026-12-05 19:05:18,640 - Return code of the experiment was 0
+2026-12-05 19:05:18,640 - Worker finished execution of experiment 30 with return code 0
+2026-12-05 19:05:18,640 - Master received finished experiment 30
+2026-12-05 19:05:18,640 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:05:18,640 - Experiment 30 finished with return code 0 and it was not cancelled.
+2026-12-05 19:05:18,651 - Submitting experiments with ids [34, 35, 36] to queue 1
+2026-12-05 19:05:19,470 - Master sending experiment 31 to worker
+2026-12-05 19:05:19,470 - Worker to execute experiment 31
+2026-12-05 19:05:19,470 - # Starting execution of experiment 31
+2026-12-05 19:05:19,470 - # Executing exp 31: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 11 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 557 --destroy-size 0.304
+2026-12-05 19:05:19,478 - Waiting for available worker on master.
+2026-12-05 19:05:20,487 - Waiting for available worker on master.
+2026-12-05 19:05:21,494 - Waiting for available worker on master.
+2026-12-05 19:05:22,497 - Waiting for available worker on master.
+2026-12-05 19:05:23,504 - Waiting for available worker on master.
+2026-12-05 19:05:24,508 - Waiting for available worker on master.
+2026-12-05 19:05:24,643 - Finished execution of experiment 31
+2026-12-05 19:05:24,643 - Return code of the experiment was 0
+2026-12-05 19:05:24,643 - Worker finished execution of experiment 31 with return code 0
+2026-12-05 19:05:24,643 - Master received finished experiment 31
+2026-12-05 19:05:24,643 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:05:24,643 - Experiment 31 finished with return code 0 and it was not cancelled.
+2026-12-05 19:05:25,516 - Master sending experiment 32 to worker
+2026-12-05 19:05:25,516 - Worker to execute experiment 32
+2026-12-05 19:05:25,516 - # Starting execution of experiment 32
+2026-12-05 19:05:25,516 - # Executing exp 32: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 11 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 557 --destroy-size 0.304
+2026-12-05 19:05:25,528 - Waiting for available worker on master.
+2026-12-05 19:05:26,539 - Waiting for available worker on master.
+2026-12-05 19:05:27,545 - Waiting for available worker on master.
+2026-12-05 19:05:28,549 - Waiting for available worker on master.
+2026-12-05 19:05:29,139 - Finished execution of experiment 32
+2026-12-05 19:05:29,139 - Return code of the experiment was 0
+2026-12-05 19:05:29,139 - Worker finished execution of experiment 32 with return code 0
+2026-12-05 19:05:29,139 - Master received finished experiment 32
+2026-12-05 19:05:29,139 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:05:29,139 - Experiment 32 finished with return code 0 and it was not cancelled.
+2026-12-05 19:05:29,557 - Master sending experiment 33 to worker
+2026-12-05 19:05:29,557 - Worker to execute experiment 33
+2026-12-05 19:05:29,557 - # Starting execution of experiment 33
+2026-12-05 19:05:29,557 - # Executing exp 33: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 11 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 557 --destroy-size 0.304
+2026-12-05 19:05:29,566 - Waiting for available worker on master.
+2026-12-05 19:05:30,579 - Waiting for available worker on master.
+2026-12-05 19:05:31,590 - Waiting for available worker on master.
+2026-12-05 19:05:32,598 - Waiting for available worker on master.
+2026-12-05 19:05:33,605 - Waiting for available worker on master.
+2026-12-05 19:05:33,853 - Finished execution of experiment 33
+2026-12-05 19:05:33,853 - Return code of the experiment was 0
+2026-12-05 19:05:33,853 - Worker finished execution of experiment 33 with return code 0
+2026-12-05 19:05:33,853 - Master received finished experiment 33
+2026-12-05 19:05:33,853 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:05:33,853 - Experiment 33 finished with return code 0 and it was not cancelled.
+2026-12-05 19:05:33,866 - Submitting experiments with ids [37, 38, 39] to queue 1
+2026-12-05 19:05:34,611 - Master sending experiment 34 to worker
+2026-12-05 19:05:34,611 - Worker to execute experiment 34
+2026-12-05 19:05:34,611 - # Starting execution of experiment 34
+2026-12-05 19:05:34,611 - # Executing exp 34: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 12 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 387 --destroy-size 0.2565
+2026-12-05 19:05:34,621 - Waiting for available worker on master.
+2026-12-05 19:05:35,631 - Waiting for available worker on master.
+2026-12-05 19:05:36,638 - Waiting for available worker on master.
+2026-12-05 19:05:37,643 - Waiting for available worker on master.
+2026-12-05 19:05:38,651 - Waiting for available worker on master.
+2026-12-05 19:05:38,686 - Finished execution of experiment 34
+2026-12-05 19:05:38,686 - Return code of the experiment was 0
+2026-12-05 19:05:38,686 - Worker finished execution of experiment 34 with return code 0
+2026-12-05 19:05:38,686 - Master received finished experiment 34
+2026-12-05 19:05:38,686 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:05:38,686 - Experiment 34 finished with return code 0 and it was not cancelled.
+2026-12-05 19:05:39,654 - Master sending experiment 35 to worker
+2026-12-05 19:05:39,654 - Worker to execute experiment 35
+2026-12-05 19:05:39,654 - # Starting execution of experiment 35
+2026-12-05 19:05:39,654 - # Executing exp 35: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 12 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 387 --destroy-size 0.2565
+2026-12-05 19:05:39,665 - Waiting for available worker on master.
+2026-12-05 19:05:40,674 - Waiting for available worker on master.
+2026-12-05 19:05:41,681 - Waiting for available worker on master.
+2026-12-05 19:05:42,335 - Finished execution of experiment 35
+2026-12-05 19:05:42,335 - Return code of the experiment was 0
+2026-12-05 19:05:42,335 - Worker finished execution of experiment 35 with return code 0
+2026-12-05 19:05:42,335 - Master received finished experiment 35
+2026-12-05 19:05:42,335 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:05:42,335 - Experiment 35 finished with return code 0 and it was not cancelled.
+2026-12-05 19:05:42,695 - Master sending experiment 36 to worker
+2026-12-05 19:05:42,695 - Worker to execute experiment 36
+2026-12-05 19:05:42,695 - # Starting execution of experiment 36
+2026-12-05 19:05:42,695 - # Executing exp 36: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 12 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 387 --destroy-size 0.2565
+2026-12-05 19:05:42,706 - Waiting for available worker on master.
+2026-12-05 19:05:43,715 - Waiting for available worker on master.
+2026-12-05 19:05:44,722 - Waiting for available worker on master.
+2026-12-05 19:05:45,729 - Waiting for available worker on master.
+2026-12-05 19:05:46,166 - Finished execution of experiment 36
+2026-12-05 19:05:46,166 - Return code of the experiment was 0
+2026-12-05 19:05:46,166 - Worker finished execution of experiment 36 with return code 0
+2026-12-05 19:05:46,166 - Master received finished experiment 36
+2026-12-05 19:05:46,166 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:05:46,166 - Experiment 36 finished with return code 0 and it was not cancelled.
+2026-12-05 19:05:46,179 - Submitting experiments with ids [40, 41, 42] to queue 1
+2026-12-05 19:05:46,735 - Master sending experiment 37 to worker
+2026-12-05 19:05:46,735 - Worker to execute experiment 37
+2026-12-05 19:05:46,735 - # Starting execution of experiment 37
+2026-12-05 19:05:46,735 - # Executing exp 37: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 13 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 485 --destroy-size 0.317
+2026-12-05 19:05:46,745 - Waiting for available worker on master.
+2026-12-05 19:05:47,754 - Waiting for available worker on master.
+2026-12-05 19:05:48,758 - Waiting for available worker on master.
+2026-12-05 19:05:49,767 - Waiting for available worker on master.
+2026-12-05 19:05:50,775 - Waiting for available worker on master.
+2026-12-05 19:05:51,331 - Finished execution of experiment 37
+2026-12-05 19:05:51,331 - Return code of the experiment was 0
+2026-12-05 19:05:51,332 - Worker finished execution of experiment 37 with return code 0
+2026-12-05 19:05:51,332 - Master received finished experiment 37
+2026-12-05 19:05:51,332 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:05:51,332 - Experiment 37 finished with return code 0 and it was not cancelled.
+2026-12-05 19:05:51,786 - Master sending experiment 38 to worker
+2026-12-05 19:05:51,786 - Worker to execute experiment 38
+2026-12-05 19:05:51,786 - # Starting execution of experiment 38
+2026-12-05 19:05:51,786 - # Executing exp 38: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 13 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 485 --destroy-size 0.317
+2026-12-05 19:05:51,797 - Waiting for available worker on master.
+2026-12-05 19:05:52,803 - Waiting for available worker on master.
+2026-12-05 19:05:53,809 - Waiting for available worker on master.
+2026-12-05 19:05:54,815 - Waiting for available worker on master.
+2026-12-05 19:05:54,957 - Finished execution of experiment 38
+2026-12-05 19:05:54,957 - Return code of the experiment was 0
+2026-12-05 19:05:54,957 - Worker finished execution of experiment 38 with return code 0
+2026-12-05 19:05:54,957 - Master received finished experiment 38
+2026-12-05 19:05:54,957 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:05:54,957 - Experiment 38 finished with return code 0 and it was not cancelled.
+2026-12-05 19:05:55,821 - Master sending experiment 39 to worker
+2026-12-05 19:05:55,821 - Worker to execute experiment 39
+2026-12-05 19:05:55,821 - # Starting execution of experiment 39
+2026-12-05 19:05:55,821 - # Executing exp 39: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 13 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 485 --destroy-size 0.317
+2026-12-05 19:05:55,833 - Waiting for available worker on master.
+2026-12-05 19:05:56,845 - Waiting for available worker on master.
+2026-12-05 19:05:57,851 - Waiting for available worker on master.
+2026-12-05 19:05:58,855 - Waiting for available worker on master.
+2026-12-05 19:05:59,659 - Finished execution of experiment 39
+2026-12-05 19:05:59,660 - Return code of the experiment was 0
+2026-12-05 19:05:59,660 - Worker finished execution of experiment 39 with return code 0
+2026-12-05 19:05:59,660 - Master received finished experiment 39
+2026-12-05 19:05:59,660 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:05:59,660 - Experiment 39 finished with return code 0 and it was not cancelled.
+2026-12-05 19:05:59,673 - Submitting experiments with ids [43, 44, 45] to queue 1
+2026-12-05 19:05:59,855 - Master sending experiment 40 to worker
+2026-12-05 19:05:59,855 - Worker to execute experiment 40
+2026-12-05 19:05:59,855 - # Starting execution of experiment 40
+2026-12-05 19:05:59,855 - # Executing exp 40: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 14 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 463 --destroy-size 0.2937
+2026-12-05 19:05:59,865 - Waiting for available worker on master.
+2026-12-05 19:06:00,874 - Waiting for available worker on master.
+2026-12-05 19:06:01,884 - Waiting for available worker on master.
+2026-12-05 19:06:02,894 - Waiting for available worker on master.
+2026-12-05 19:06:03,900 - Waiting for available worker on master.
+2026-12-05 19:06:04,315 - Finished execution of experiment 40
+2026-12-05 19:06:04,316 - Return code of the experiment was 0
+2026-12-05 19:06:04,316 - Worker finished execution of experiment 40 with return code 0
+2026-12-05 19:06:04,316 - Master received finished experiment 40
+2026-12-05 19:06:04,316 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:06:04,316 - Experiment 40 finished with return code 0 and it was not cancelled.
+2026-12-05 19:06:04,905 - Master sending experiment 41 to worker
+2026-12-05 19:06:04,905 - Worker to execute experiment 41
+2026-12-05 19:06:04,905 - # Starting execution of experiment 41
+2026-12-05 19:06:04,905 - # Executing exp 41: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 14 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 463 --destroy-size 0.2937
+2026-12-05 19:06:04,916 - Waiting for available worker on master.
+2026-12-05 19:06:05,932 - Waiting for available worker on master.
+2026-12-05 19:06:06,938 - Waiting for available worker on master.
+2026-12-05 19:06:07,943 - Waiting for available worker on master.
+2026-12-05 19:06:08,026 - Finished execution of experiment 41
+2026-12-05 19:06:08,026 - Return code of the experiment was 0
+2026-12-05 19:06:08,026 - Worker finished execution of experiment 41 with return code 0
+2026-12-05 19:06:08,026 - Master received finished experiment 41
+2026-12-05 19:06:08,026 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:06:08,026 - Experiment 41 finished with return code 0 and it was not cancelled.
+2026-12-05 19:06:08,944 - Master sending experiment 42 to worker
+2026-12-05 19:06:08,944 - Worker to execute experiment 42
+2026-12-05 19:06:08,944 - # Starting execution of experiment 42
+2026-12-05 19:06:08,944 - # Executing exp 42: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 14 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 463 --destroy-size 0.2937
+2026-12-05 19:06:08,955 - Waiting for available worker on master.
+2026-12-05 19:06:09,967 - Waiting for available worker on master.
+2026-12-05 19:06:10,973 - Waiting for available worker on master.
+2026-12-05 19:06:11,977 - Waiting for available worker on master.
+2026-12-05 19:06:12,703 - Finished execution of experiment 42
+2026-12-05 19:06:12,703 - Return code of the experiment was 0
+2026-12-05 19:06:12,703 - Worker finished execution of experiment 42 with return code 0
+2026-12-05 19:06:12,703 - Master received finished experiment 42
+2026-12-05 19:06:12,703 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:06:12,703 - Experiment 42 finished with return code 0 and it was not cancelled.
+2026-12-05 19:06:12,717 - Submitting experiments with ids [46, 47, 48] to queue 1
+2026-12-05 19:06:12,982 - Master sending experiment 43 to worker
+2026-12-05 19:06:12,982 - Worker to execute experiment 43
+2026-12-05 19:06:12,982 - # Starting execution of experiment 43
+2026-12-05 19:06:12,982 - # Executing exp 43: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 15 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 504 --destroy-size 0.2501
+2026-12-05 19:06:12,990 - Waiting for available worker on master.
+2026-12-05 19:06:13,997 - Waiting for available worker on master.
+2026-12-05 19:06:15,006 - Waiting for available worker on master.
+2026-12-05 19:06:16,016 - Waiting for available worker on master.
+2026-12-05 19:06:17,023 - Waiting for available worker on master.
+2026-12-05 19:06:17,861 - Finished execution of experiment 43
+2026-12-05 19:06:17,861 - Return code of the experiment was 0
+2026-12-05 19:06:17,861 - Worker finished execution of experiment 43 with return code 0
+2026-12-05 19:06:17,861 - Master received finished experiment 43
+2026-12-05 19:06:17,861 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:06:17,861 - Experiment 43 finished with return code 0 and it was not cancelled.
+2026-12-05 19:06:18,022 - Master sending experiment 44 to worker
+2026-12-05 19:06:18,022 - Worker to execute experiment 44
+2026-12-05 19:06:18,022 - # Starting execution of experiment 44
+2026-12-05 19:06:18,022 - # Executing exp 44: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 15 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 504 --destroy-size 0.2501
+2026-12-05 19:06:18,029 - Waiting for available worker on master.
+2026-12-05 19:06:19,031 - Waiting for available worker on master.
+2026-12-05 19:06:20,037 - Waiting for available worker on master.
+2026-12-05 19:06:21,049 - Waiting for available worker on master.
+2026-12-05 19:06:21,288 - Finished execution of experiment 44
+2026-12-05 19:06:21,288 - Return code of the experiment was 0
+2026-12-05 19:06:21,288 - Worker finished execution of experiment 44 with return code 0
+2026-12-05 19:06:21,288 - Master received finished experiment 44
+2026-12-05 19:06:21,288 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:06:21,288 - Experiment 44 finished with return code 0 and it was not cancelled.
+2026-12-05 19:06:22,064 - Master sending experiment 45 to worker
+2026-12-05 19:06:22,064 - Worker to execute experiment 45
+2026-12-05 19:06:22,064 - # Starting execution of experiment 45
+2026-12-05 19:06:22,064 - # Executing exp 45: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 15 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 504 --destroy-size 0.2501
+2026-12-05 19:06:22,072 - Waiting for available worker on master.
+2026-12-05 19:06:23,082 - Waiting for available worker on master.
+2026-12-05 19:06:24,085 - Waiting for available worker on master.
+2026-12-05 19:06:25,092 - Waiting for available worker on master.
+2026-12-05 19:06:26,094 - Waiting for available worker on master.
+2026-12-05 19:06:26,172 - Finished execution of experiment 45
+2026-12-05 19:06:26,172 - Return code of the experiment was 0
+2026-12-05 19:06:26,172 - Worker finished execution of experiment 45 with return code 0
+2026-12-05 19:06:26,172 - Master received finished experiment 45
+2026-12-05 19:06:26,172 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:06:26,172 - Experiment 45 finished with return code 0 and it was not cancelled.
+2026-12-05 19:06:26,182 - Submitting experiments with ids [49, 50, 51] to queue 1
+2026-12-05 19:06:27,116 - Master sending experiment 46 to worker
+2026-12-05 19:06:27,116 - Worker to execute experiment 46
+2026-12-05 19:06:27,116 - # Starting execution of experiment 46
+2026-12-05 19:06:27,116 - # Executing exp 46: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 16 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 447 --destroy-size 0.2771
+2026-12-05 19:06:27,122 - Waiting for available worker on master.
+2026-12-05 19:06:28,138 - Waiting for available worker on master.
+2026-12-05 19:06:29,147 - Waiting for available worker on master.
+2026-12-05 19:06:30,160 - Waiting for available worker on master.
+2026-12-05 19:06:31,169 - Waiting for available worker on master.
+2026-12-05 19:06:31,438 - Finished execution of experiment 46
+2026-12-05 19:06:31,438 - Return code of the experiment was 0
+2026-12-05 19:06:31,438 - Worker finished execution of experiment 46 with return code 0
+2026-12-05 19:06:31,438 - Master received finished experiment 46
+2026-12-05 19:06:31,438 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:06:31,438 - Experiment 46 finished with return code 0 and it was not cancelled.
+2026-12-05 19:06:32,178 - Master sending experiment 47 to worker
+2026-12-05 19:06:32,178 - Worker to execute experiment 47
+2026-12-05 19:06:32,178 - # Starting execution of experiment 47
+2026-12-05 19:06:32,178 - # Executing exp 47: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 16 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 447 --destroy-size 0.2771
+2026-12-05 19:06:32,190 - Waiting for available worker on master.
+2026-12-05 19:06:33,205 - Waiting for available worker on master.
+2026-12-05 19:06:34,209 - Waiting for available worker on master.
+2026-12-05 19:06:35,135 - Finished execution of experiment 47
+2026-12-05 19:06:35,135 - Return code of the experiment was 0
+2026-12-05 19:06:35,135 - Worker finished execution of experiment 47 with return code 0
+2026-12-05 19:06:35,135 - Master received finished experiment 47
+2026-12-05 19:06:35,135 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:06:35,135 - Experiment 47 finished with return code 0 and it was not cancelled.
+2026-12-05 19:06:35,212 - Master sending experiment 48 to worker
+2026-12-05 19:06:35,212 - Worker to execute experiment 48
+2026-12-05 19:06:35,212 - # Starting execution of experiment 48
+2026-12-05 19:06:35,212 - # Executing exp 48: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 16 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 447 --destroy-size 0.2771
+2026-12-05 19:06:35,220 - Waiting for available worker on master.
+2026-12-05 19:06:36,224 - Waiting for available worker on master.
+2026-12-05 19:06:37,234 - Waiting for available worker on master.
+2026-12-05 19:06:38,240 - Waiting for available worker on master.
+2026-12-05 19:06:38,887 - Finished execution of experiment 48
+2026-12-05 19:06:38,887 - Return code of the experiment was 0
+2026-12-05 19:06:38,887 - Worker finished execution of experiment 48 with return code 0
+2026-12-05 19:06:38,887 - Master received finished experiment 48
+2026-12-05 19:06:38,887 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:06:38,887 - Experiment 48 finished with return code 0 and it was not cancelled.
+2026-12-05 19:06:38,897 - Submitting experiments with ids [52, 53, 54] to queue 1
+2026-12-05 19:06:39,248 - Master sending experiment 49 to worker
+2026-12-05 19:06:39,248 - Worker to execute experiment 49
+2026-12-05 19:06:39,248 - # Starting execution of experiment 49
+2026-12-05 19:06:39,248 - # Executing exp 49: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 17 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 510 --destroy-size 0.2907
+2026-12-05 19:06:39,254 - Waiting for available worker on master.
+2026-12-05 19:06:40,259 - Waiting for available worker on master.
+2026-12-05 19:06:41,268 - Waiting for available worker on master.
+2026-12-05 19:06:42,270 - Waiting for available worker on master.
+2026-12-05 19:06:43,281 - Waiting for available worker on master.
+2026-12-05 19:06:44,219 - Finished execution of experiment 49
+2026-12-05 19:06:44,219 - Return code of the experiment was 0
+2026-12-05 19:06:44,219 - Worker finished execution of experiment 49 with return code 0
+2026-12-05 19:06:44,219 - Master received finished experiment 49
+2026-12-05 19:06:44,219 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:06:44,219 - Experiment 49 finished with return code 0 and it was not cancelled.
+2026-12-05 19:06:44,299 - Master sending experiment 50 to worker
+2026-12-05 19:06:44,299 - Worker to execute experiment 50
+2026-12-05 19:06:44,299 - # Starting execution of experiment 50
+2026-12-05 19:06:44,299 - # Executing exp 50: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 17 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 510 --destroy-size 0.2907
+2026-12-05 19:06:44,307 - Waiting for available worker on master.
+2026-12-05 19:06:45,307 - Waiting for available worker on master.
+2026-12-05 19:06:46,313 - Waiting for available worker on master.
+2026-12-05 19:06:47,318 - Waiting for available worker on master.
+2026-12-05 19:06:47,591 - Finished execution of experiment 50
+2026-12-05 19:06:47,591 - Return code of the experiment was 0
+2026-12-05 19:06:47,591 - Worker finished execution of experiment 50 with return code 0
+2026-12-05 19:06:47,591 - Master received finished experiment 50
+2026-12-05 19:06:47,591 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:06:47,591 - Experiment 50 finished with return code 0 and it was not cancelled.
+2026-12-05 19:06:48,326 - Master sending experiment 51 to worker
+2026-12-05 19:06:48,326 - Worker to execute experiment 51
+2026-12-05 19:06:48,326 - # Starting execution of experiment 51
+2026-12-05 19:06:48,326 - # Executing exp 51: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 17 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 510 --destroy-size 0.2907
+2026-12-05 19:06:48,336 - Waiting for available worker on master.
+2026-12-05 19:06:49,345 - Waiting for available worker on master.
+2026-12-05 19:06:50,354 - Waiting for available worker on master.
+2026-12-05 19:06:51,365 - Waiting for available worker on master.
+2026-12-05 19:06:52,296 - Finished execution of experiment 51
+2026-12-05 19:06:52,297 - Return code of the experiment was 0
+2026-12-05 19:06:52,297 - Worker finished execution of experiment 51 with return code 0
+2026-12-05 19:06:52,297 - Master received finished experiment 51
+2026-12-05 19:06:52,297 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:06:52,297 - Experiment 51 finished with return code 0 and it was not cancelled.
+2026-12-05 19:06:52,310 - Submitting experiments with ids [55, 56, 57] to queue 1
+2026-12-05 19:06:52,371 - Master sending experiment 52 to worker
+2026-12-05 19:06:52,371 - Worker to execute experiment 52
+2026-12-05 19:06:52,371 - # Starting execution of experiment 52
+2026-12-05 19:06:52,371 - # Executing exp 52: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 18 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 433 --destroy-size 0.2653
+2026-12-05 19:06:52,382 - Waiting for available worker on master.
+2026-12-05 19:06:53,385 - Waiting for available worker on master.
+2026-12-05 19:06:54,395 - Waiting for available worker on master.
+2026-12-05 19:06:55,401 - Waiting for available worker on master.
+2026-12-05 19:06:56,404 - Waiting for available worker on master.
+2026-12-05 19:06:56,694 - Finished execution of experiment 52
+2026-12-05 19:06:56,694 - Return code of the experiment was 0
+2026-12-05 19:06:56,694 - Worker finished execution of experiment 52 with return code 0
+2026-12-05 19:06:56,694 - Master received finished experiment 52
+2026-12-05 19:06:56,694 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:06:56,694 - Experiment 52 finished with return code 0 and it was not cancelled.
+2026-12-05 19:06:57,421 - Master sending experiment 53 to worker
+2026-12-05 19:06:57,421 - Worker to execute experiment 53
+2026-12-05 19:06:57,421 - # Starting execution of experiment 53
+2026-12-05 19:06:57,421 - # Executing exp 53: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 18 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 433 --destroy-size 0.2653
+2026-12-05 19:06:57,429 - Waiting for available worker on master.
+2026-12-05 19:06:58,442 - Waiting for available worker on master.
+2026-12-05 19:06:59,450 - Waiting for available worker on master.
+2026-12-05 19:07:00,295 - Finished execution of experiment 53
+2026-12-05 19:07:00,295 - Return code of the experiment was 0
+2026-12-05 19:07:00,295 - Worker finished execution of experiment 53 with return code 0
+2026-12-05 19:07:00,295 - Master received finished experiment 53
+2026-12-05 19:07:00,295 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:07:00,295 - Experiment 53 finished with return code 0 and it was not cancelled.
+2026-12-05 19:07:00,463 - Master sending experiment 54 to worker
+2026-12-05 19:07:00,463 - Worker to execute experiment 54
+2026-12-05 19:07:00,463 - # Starting execution of experiment 54
+2026-12-05 19:07:00,463 - # Executing exp 54: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 18 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 433 --destroy-size 0.2653
+2026-12-05 19:07:00,470 - Waiting for available worker on master.
+2026-12-05 19:07:01,484 - Waiting for available worker on master.
+2026-12-05 19:07:02,488 - Waiting for available worker on master.
+2026-12-05 19:07:03,499 - Waiting for available worker on master.
+2026-12-05 19:07:04,164 - Finished execution of experiment 54
+2026-12-05 19:07:04,165 - Return code of the experiment was 0
+2026-12-05 19:07:04,165 - Worker finished execution of experiment 54 with return code 0
+2026-12-05 19:07:04,165 - Master received finished experiment 54
+2026-12-05 19:07:04,165 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:07:04,165 - Experiment 54 finished with return code 0 and it was not cancelled.
+2026-12-05 19:07:04,174 - Submitting experiments with ids [58, 59, 60] to queue 1
+2026-12-05 19:07:04,504 - Master sending experiment 55 to worker
+2026-12-05 19:07:04,504 - Worker to execute experiment 55
+2026-12-05 19:07:04,504 - # Starting execution of experiment 55
+2026-12-05 19:07:04,504 - # Executing exp 55: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 19 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 442 --destroy-size 0.2661
+2026-12-05 19:07:04,511 - Waiting for available worker on master.
+2026-12-05 19:07:05,526 - Waiting for available worker on master.
+2026-12-05 19:07:06,529 - Waiting for available worker on master.
+2026-12-05 19:07:07,540 - Waiting for available worker on master.
+2026-12-05 19:07:08,544 - Waiting for available worker on master.
+2026-12-05 19:07:08,933 - Finished execution of experiment 55
+2026-12-05 19:07:08,933 - Return code of the experiment was 0
+2026-12-05 19:07:08,933 - Worker finished execution of experiment 55 with return code 0
+2026-12-05 19:07:08,933 - Master received finished experiment 55
+2026-12-05 19:07:08,933 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:07:08,933 - Experiment 55 finished with return code 0 and it was not cancelled.
+2026-12-05 19:07:09,552 - Master sending experiment 56 to worker
+2026-12-05 19:07:09,552 - Worker to execute experiment 56
+2026-12-05 19:07:09,552 - # Starting execution of experiment 56
+2026-12-05 19:07:09,552 - # Executing exp 56: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 19 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 442 --destroy-size 0.2661
+2026-12-05 19:07:09,558 - Waiting for available worker on master.
+2026-12-05 19:07:10,555 - Waiting for available worker on master.
+2026-12-05 19:07:11,558 - Waiting for available worker on master.
+2026-12-05 19:07:12,506 - Finished execution of experiment 56
+2026-12-05 19:07:12,506 - Return code of the experiment was 0
+2026-12-05 19:07:12,506 - Worker finished execution of experiment 56 with return code 0
+2026-12-05 19:07:12,506 - Master received finished experiment 56
+2026-12-05 19:07:12,506 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:07:12,506 - Experiment 56 finished with return code 0 and it was not cancelled.
+2026-12-05 19:07:12,566 - Master sending experiment 57 to worker
+2026-12-05 19:07:12,566 - Worker to execute experiment 57
+2026-12-05 19:07:12,566 - # Starting execution of experiment 57
+2026-12-05 19:07:12,566 - # Executing exp 57: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 19 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 442 --destroy-size 0.2661
+2026-12-05 19:07:12,575 - Waiting for available worker on master.
+2026-12-05 19:07:13,584 - Waiting for available worker on master.
+2026-12-05 19:07:14,586 - Waiting for available worker on master.
+2026-12-05 19:07:15,590 - Waiting for available worker on master.
+2026-12-05 19:07:16,315 - Finished execution of experiment 57
+2026-12-05 19:07:16,315 - Return code of the experiment was 0
+2026-12-05 19:07:16,315 - Worker finished execution of experiment 57 with return code 0
+2026-12-05 19:07:16,316 - Master received finished experiment 57
+2026-12-05 19:07:16,316 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:07:16,316 - Experiment 57 finished with return code 0 and it was not cancelled.
+2026-12-05 19:07:16,326 - Submitting experiments with ids [61, 62, 63] to queue 1
+2026-12-05 19:07:16,594 - Master sending experiment 58 to worker
+2026-12-05 19:07:16,594 - Worker to execute experiment 58
+2026-12-05 19:07:16,594 - # Starting execution of experiment 58
+2026-12-05 19:07:16,594 - # Executing exp 58: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 20 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 451 --destroy-size 0.2949
+2026-12-05 19:07:16,604 - Waiting for available worker on master.
+2026-12-05 19:07:17,617 - Waiting for available worker on master.
+2026-12-05 19:07:18,624 - Waiting for available worker on master.
+2026-12-05 19:07:19,632 - Waiting for available worker on master.
+2026-12-05 19:07:20,640 - Waiting for available worker on master.
+2026-12-05 19:07:20,945 - Finished execution of experiment 58
+2026-12-05 19:07:20,945 - Return code of the experiment was 0
+2026-12-05 19:07:20,945 - Worker finished execution of experiment 58 with return code 0
+2026-12-05 19:07:20,945 - Master received finished experiment 58
+2026-12-05 19:07:20,945 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:07:20,945 - Experiment 58 finished with return code 0 and it was not cancelled.
+2026-12-05 19:07:21,644 - Master sending experiment 59 to worker
+2026-12-05 19:07:21,644 - Worker to execute experiment 59
+2026-12-05 19:07:21,644 - # Starting execution of experiment 59
+2026-12-05 19:07:21,644 - # Executing exp 59: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 20 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 451 --destroy-size 0.2949
+2026-12-05 19:07:21,652 - Waiting for available worker on master.
+2026-12-05 19:07:22,665 - Waiting for available worker on master.
+2026-12-05 19:07:23,669 - Waiting for available worker on master.
+2026-12-05 19:07:24,588 - Finished execution of experiment 59
+2026-12-05 19:07:24,588 - Return code of the experiment was 0
+2026-12-05 19:07:24,588 - Worker finished execution of experiment 59 with return code 0
+2026-12-05 19:07:24,588 - Master received finished experiment 59
+2026-12-05 19:07:24,588 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:07:24,588 - Experiment 59 finished with return code 0 and it was not cancelled.
+2026-12-05 19:07:24,692 - Master sending experiment 60 to worker
+2026-12-05 19:07:24,692 - Worker to execute experiment 60
+2026-12-05 19:07:24,692 - # Starting execution of experiment 60
+2026-12-05 19:07:24,692 - # Executing exp 60: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 20 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 451 --destroy-size 0.2949
+2026-12-05 19:07:24,700 - Waiting for available worker on master.
+2026-12-05 19:07:25,700 - Waiting for available worker on master.
+2026-12-05 19:07:26,704 - Waiting for available worker on master.
+2026-12-05 19:07:27,709 - Waiting for available worker on master.
+2026-12-05 19:07:28,460 - Finished execution of experiment 60
+2026-12-05 19:07:28,462 - Return code of the experiment was 0
+2026-12-05 19:07:28,462 - Worker finished execution of experiment 60 with return code 0
+2026-12-05 19:07:28,462 - Master received finished experiment 60
+2026-12-05 19:07:28,462 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:07:28,462 - Experiment 60 finished with return code 0 and it was not cancelled.
+2026-12-05 19:07:28,475 - Submitting experiments with ids [64, 65, 66] to queue 1
+2026-12-05 19:07:28,710 - Master sending experiment 61 to worker
+2026-12-05 19:07:28,710 - Worker to execute experiment 61
+2026-12-05 19:07:28,710 - # Starting execution of experiment 61
+2026-12-05 19:07:28,710 - # Executing exp 61: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 21 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 482 --destroy-size 0.2936
+2026-12-05 19:07:28,718 - Waiting for available worker on master.
+2026-12-05 19:07:29,721 - Waiting for available worker on master.
+2026-12-05 19:07:30,728 - Waiting for available worker on master.
+2026-12-05 19:07:31,736 - Waiting for available worker on master.
+2026-12-05 19:07:32,740 - Waiting for available worker on master.
+2026-12-05 19:07:33,234 - Finished execution of experiment 61
+2026-12-05 19:07:33,234 - Return code of the experiment was 0
+2026-12-05 19:07:33,234 - Worker finished execution of experiment 61 with return code 0
+2026-12-05 19:07:33,234 - Master received finished experiment 61
+2026-12-05 19:07:33,234 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:07:33,234 - Experiment 61 finished with return code 0 and it was not cancelled.
+2026-12-05 19:07:33,747 - Master sending experiment 62 to worker
+2026-12-05 19:07:33,747 - Worker to execute experiment 62
+2026-12-05 19:07:33,747 - # Starting execution of experiment 62
+2026-12-05 19:07:33,747 - # Executing exp 62: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 21 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 482 --destroy-size 0.2936
+2026-12-05 19:07:33,756 - Waiting for available worker on master.
+2026-12-05 19:07:34,772 - Waiting for available worker on master.
+2026-12-05 19:07:35,782 - Waiting for available worker on master.
+2026-12-05 19:07:36,787 - Waiting for available worker on master.
+2026-12-05 19:07:36,939 - Finished execution of experiment 62
+2026-12-05 19:07:36,939 - Return code of the experiment was 0
+2026-12-05 19:07:36,939 - Worker finished execution of experiment 62 with return code 0
+2026-12-05 19:07:36,939 - Master received finished experiment 62
+2026-12-05 19:07:36,939 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:07:36,939 - Experiment 62 finished with return code 0 and it was not cancelled.
+2026-12-05 19:07:37,795 - Master sending experiment 63 to worker
+2026-12-05 19:07:37,795 - Worker to execute experiment 63
+2026-12-05 19:07:37,795 - # Starting execution of experiment 63
+2026-12-05 19:07:37,795 - # Executing exp 63: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 21 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 482 --destroy-size 0.2936
+2026-12-05 19:07:37,802 - Waiting for available worker on master.
+2026-12-05 19:07:38,805 - Waiting for available worker on master.
+2026-12-05 19:07:39,812 - Waiting for available worker on master.
+2026-12-05 19:07:40,818 - Waiting for available worker on master.
+2026-12-05 19:07:41,727 - Finished execution of experiment 63
+2026-12-05 19:07:41,727 - Return code of the experiment was 0
+2026-12-05 19:07:41,727 - Worker finished execution of experiment 63 with return code 0
+2026-12-05 19:07:41,727 - Master received finished experiment 63
+2026-12-05 19:07:41,727 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:07:41,727 - Experiment 63 finished with return code 0 and it was not cancelled.
+2026-12-05 19:07:41,740 - Submitting experiments with ids [67, 68, 69] to queue 1
+2026-12-05 19:07:41,831 - Master sending experiment 64 to worker
+2026-12-05 19:07:41,831 - Worker to execute experiment 64
+2026-12-05 19:07:41,831 - # Starting execution of experiment 64
+2026-12-05 19:07:41,831 - # Executing exp 64: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 22 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 456 --destroy-size 0.2781
+2026-12-05 19:07:41,840 - Waiting for available worker on master.
+2026-12-05 19:07:42,853 - Waiting for available worker on master.
+2026-12-05 19:07:43,861 - Waiting for available worker on master.
+2026-12-05 19:07:44,865 - Waiting for available worker on master.
+2026-12-05 19:07:45,875 - Waiting for available worker on master.
+2026-12-05 19:07:46,479 - Finished execution of experiment 64
+2026-12-05 19:07:46,479 - Return code of the experiment was 0
+2026-12-05 19:07:46,479 - Worker finished execution of experiment 64 with return code 0
+2026-12-05 19:07:46,479 - Master received finished experiment 64
+2026-12-05 19:07:46,479 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:07:46,479 - Experiment 64 finished with return code 0 and it was not cancelled.
+2026-12-05 19:07:46,882 - Master sending experiment 65 to worker
+2026-12-05 19:07:46,882 - Worker to execute experiment 65
+2026-12-05 19:07:46,882 - # Starting execution of experiment 65
+2026-12-05 19:07:46,882 - # Executing exp 65: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 22 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 456 --destroy-size 0.2781
+2026-12-05 19:07:46,890 - Waiting for available worker on master.
+2026-12-05 19:07:47,890 - Waiting for available worker on master.
+2026-12-05 19:07:48,903 - Waiting for available worker on master.
+2026-12-05 19:07:49,830 - Finished execution of experiment 65
+2026-12-05 19:07:49,830 - Return code of the experiment was 0
+2026-12-05 19:07:49,830 - Worker finished execution of experiment 65 with return code 0
+2026-12-05 19:07:49,830 - Master received finished experiment 65
+2026-12-05 19:07:49,830 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:07:49,830 - Experiment 65 finished with return code 0 and it was not cancelled.
+2026-12-05 19:07:49,925 - Master sending experiment 66 to worker
+2026-12-05 19:07:49,925 - Worker to execute experiment 66
+2026-12-05 19:07:49,925 - # Starting execution of experiment 66
+2026-12-05 19:07:49,925 - # Executing exp 66: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 22 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 456 --destroy-size 0.2781
+2026-12-05 19:07:49,934 - Waiting for available worker on master.
+2026-12-05 19:07:50,943 - Waiting for available worker on master.
+2026-12-05 19:07:51,949 - Waiting for available worker on master.
+2026-12-05 19:07:52,957 - Waiting for available worker on master.
+2026-12-05 19:07:53,780 - Finished execution of experiment 66
+2026-12-05 19:07:53,780 - Return code of the experiment was 0
+2026-12-05 19:07:53,780 - Worker finished execution of experiment 66 with return code 0
+2026-12-05 19:07:53,780 - Master received finished experiment 66
+2026-12-05 19:07:53,780 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:07:53,780 - Experiment 66 finished with return code 0 and it was not cancelled.
+2026-12-05 19:07:53,793 - Submitting experiments with ids [70, 71, 72] to queue 1
+2026-12-05 19:07:53,956 - Master sending experiment 67 to worker
+2026-12-05 19:07:53,956 - Worker to execute experiment 67
+2026-12-05 19:07:53,956 - # Starting execution of experiment 67
+2026-12-05 19:07:53,956 - # Executing exp 67: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 23 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 458 --destroy-size 0.2737
+2026-12-05 19:07:53,964 - Waiting for available worker on master.
+2026-12-05 19:07:54,966 - Waiting for available worker on master.
+2026-12-05 19:07:55,972 - Waiting for available worker on master.
+2026-12-05 19:07:56,984 - Waiting for available worker on master.
+2026-12-05 19:07:57,993 - Waiting for available worker on master.
+2026-12-05 19:07:58,486 - Finished execution of experiment 67
+2026-12-05 19:07:58,486 - Return code of the experiment was 0
+2026-12-05 19:07:58,486 - Worker finished execution of experiment 67 with return code 0
+2026-12-05 19:07:58,486 - Master received finished experiment 67
+2026-12-05 19:07:58,486 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:07:58,486 - Experiment 67 finished with return code 0 and it was not cancelled.
+2026-12-05 19:07:59,002 - Master sending experiment 68 to worker
+2026-12-05 19:07:59,002 - Worker to execute experiment 68
+2026-12-05 19:07:59,002 - # Starting execution of experiment 68
+2026-12-05 19:07:59,002 - # Executing exp 68: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 23 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 458 --destroy-size 0.2737
+2026-12-05 19:07:59,009 - Waiting for available worker on master.
+2026-12-05 19:08:00,021 - Waiting for available worker on master.
+2026-12-05 19:08:01,030 - Waiting for available worker on master.
+2026-12-05 19:08:01,983 - Finished execution of experiment 68
+2026-12-05 19:08:01,983 - Return code of the experiment was 0
+2026-12-05 19:08:01,983 - Worker finished execution of experiment 68 with return code 0
+2026-12-05 19:08:01,983 - Master received finished experiment 68
+2026-12-05 19:08:01,983 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:08:01,983 - Experiment 68 finished with return code 0 and it was not cancelled.
+2026-12-05 19:08:02,040 - Master sending experiment 69 to worker
+2026-12-05 19:08:02,040 - Worker to execute experiment 69
+2026-12-05 19:08:02,040 - # Starting execution of experiment 69
+2026-12-05 19:08:02,040 - # Executing exp 69: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 23 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 458 --destroy-size 0.2737
+2026-12-05 19:08:02,052 - Waiting for available worker on master.
+2026-12-05 19:08:03,059 - Waiting for available worker on master.
+2026-12-05 19:08:04,062 - Waiting for available worker on master.
+2026-12-05 19:08:05,069 - Waiting for available worker on master.
+2026-12-05 19:08:05,809 - Finished execution of experiment 69
+2026-12-05 19:08:05,809 - Return code of the experiment was 0
+2026-12-05 19:08:05,809 - Worker finished execution of experiment 69 with return code 0
+2026-12-05 19:08:05,809 - Master received finished experiment 69
+2026-12-05 19:08:05,809 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:08:05,810 - Experiment 69 finished with return code 0 and it was not cancelled.
+2026-12-05 19:08:05,819 - Submitting experiments with ids [73, 74, 75] to queue 1
+2026-12-05 19:08:06,081 - Master sending experiment 70 to worker
+2026-12-05 19:08:06,081 - Worker to execute experiment 70
+2026-12-05 19:08:06,081 - # Starting execution of experiment 70
+2026-12-05 19:08:06,081 - # Executing exp 70: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 24 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 457 --destroy-size 0.2785
+2026-12-05 19:08:06,089 - Waiting for available worker on master.
+2026-12-05 19:08:07,091 - Waiting for available worker on master.
+2026-12-05 19:08:08,104 - Waiting for available worker on master.
+2026-12-05 19:08:09,111 - Waiting for available worker on master.
+2026-12-05 19:08:10,114 - Waiting for available worker on master.
+2026-12-05 19:08:10,625 - Finished execution of experiment 70
+2026-12-05 19:08:10,625 - Return code of the experiment was 0
+2026-12-05 19:08:10,625 - Worker finished execution of experiment 70 with return code 0
+2026-12-05 19:08:10,625 - Master received finished experiment 70
+2026-12-05 19:08:10,625 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:08:10,625 - Experiment 70 finished with return code 0 and it was not cancelled.
+2026-12-05 19:08:11,119 - Master sending experiment 71 to worker
+2026-12-05 19:08:11,119 - Worker to execute experiment 71
+2026-12-05 19:08:11,119 - # Starting execution of experiment 71
+2026-12-05 19:08:11,119 - # Executing exp 71: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 24 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 457 --destroy-size 0.2785
+2026-12-05 19:08:11,128 - Waiting for available worker on master.
+2026-12-05 19:08:12,140 - Waiting for available worker on master.
+2026-12-05 19:08:13,153 - Waiting for available worker on master.
+2026-12-05 19:08:14,166 - Waiting for available worker on master.
+2026-12-05 19:08:14,192 - Finished execution of experiment 71
+2026-12-05 19:08:14,192 - Return code of the experiment was 0
+2026-12-05 19:08:14,192 - Worker finished execution of experiment 71 with return code 0
+2026-12-05 19:08:14,192 - Master received finished experiment 71
+2026-12-05 19:08:14,192 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:08:14,192 - Experiment 71 finished with return code 0 and it was not cancelled.
+2026-12-05 19:08:15,174 - Master sending experiment 72 to worker
+2026-12-05 19:08:15,174 - Worker to execute experiment 72
+2026-12-05 19:08:15,174 - # Starting execution of experiment 72
+2026-12-05 19:08:15,174 - # Executing exp 72: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 24 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 457 --destroy-size 0.2785
+2026-12-05 19:08:15,185 - Waiting for available worker on master.
+2026-12-05 19:08:16,200 - Waiting for available worker on master.
+2026-12-05 19:08:17,207 - Waiting for available worker on master.
+2026-12-05 19:08:18,215 - Waiting for available worker on master.
+2026-12-05 19:08:18,869 - Finished execution of experiment 72
+2026-12-05 19:08:18,869 - Return code of the experiment was 0
+2026-12-05 19:08:18,869 - Worker finished execution of experiment 72 with return code 0
+2026-12-05 19:08:18,869 - Master received finished experiment 72
+2026-12-05 19:08:18,869 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:08:18,869 - Experiment 72 finished with return code 0 and it was not cancelled.
+2026-12-05 19:08:18,883 - Submitting experiments with ids [76, 77, 78] to queue 1
+2026-12-05 19:08:19,225 - Master sending experiment 73 to worker
+2026-12-05 19:08:19,225 - Worker to execute experiment 73
+2026-12-05 19:08:19,225 - # Starting execution of experiment 73
+2026-12-05 19:08:19,225 - # Executing exp 73: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 25 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 474 --destroy-size 0.2804
+2026-12-05 19:08:19,233 - Waiting for available worker on master.
+2026-12-05 19:08:20,235 - Waiting for available worker on master.
+2026-12-05 19:08:21,245 - Waiting for available worker on master.
+2026-12-05 19:08:22,253 - Waiting for available worker on master.
+2026-12-05 19:08:23,262 - Waiting for available worker on master.
+2026-12-05 19:08:23,765 - Finished execution of experiment 73
+2026-12-05 19:08:23,765 - Return code of the experiment was 0
+2026-12-05 19:08:23,765 - Worker finished execution of experiment 73 with return code 0
+2026-12-05 19:08:23,765 - Master received finished experiment 73
+2026-12-05 19:08:23,765 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:08:23,765 - Experiment 73 finished with return code 0 and it was not cancelled.
+2026-12-05 19:08:24,280 - Master sending experiment 74 to worker
+2026-12-05 19:08:24,280 - Worker to execute experiment 74
+2026-12-05 19:08:24,280 - # Starting execution of experiment 74
+2026-12-05 19:08:24,280 - # Executing exp 74: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 25 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 474 --destroy-size 0.2804
+2026-12-05 19:08:24,288 - Waiting for available worker on master.
+2026-12-05 19:08:25,289 - Waiting for available worker on master.
+2026-12-05 19:08:26,298 - Waiting for available worker on master.
+2026-12-05 19:08:27,305 - Waiting for available worker on master.
+2026-12-05 19:08:27,420 - Finished execution of experiment 74
+2026-12-05 19:08:27,420 - Return code of the experiment was 0
+2026-12-05 19:08:27,420 - Worker finished execution of experiment 74 with return code 0
+2026-12-05 19:08:27,420 - Master received finished experiment 74
+2026-12-05 19:08:27,420 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:08:27,420 - Experiment 74 finished with return code 0 and it was not cancelled.
+2026-12-05 19:08:28,310 - Master sending experiment 75 to worker
+2026-12-05 19:08:28,310 - Worker to execute experiment 75
+2026-12-05 19:08:28,310 - # Starting execution of experiment 75
+2026-12-05 19:08:28,310 - # Executing exp 75: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 25 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 474 --destroy-size 0.2804
+2026-12-05 19:08:28,320 - Waiting for available worker on master.
+2026-12-05 19:08:29,323 - Waiting for available worker on master.
+2026-12-05 19:08:30,324 - Waiting for available worker on master.
+2026-12-05 19:08:31,332 - Waiting for available worker on master.
+2026-12-05 19:08:32,152 - Finished execution of experiment 75
+2026-12-05 19:08:32,152 - Return code of the experiment was 0
+2026-12-05 19:08:32,152 - Worker finished execution of experiment 75 with return code 0
+2026-12-05 19:08:32,152 - Master received finished experiment 75
+2026-12-05 19:08:32,152 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:08:32,152 - Experiment 75 finished with return code 0 and it was not cancelled.
+2026-12-05 19:08:32,162 - Submitting experiments with ids [79, 80, 81] to queue 1
+2026-12-05 19:08:32,340 - Master sending experiment 76 to worker
+2026-12-05 19:08:32,340 - Worker to execute experiment 76
+2026-12-05 19:08:32,340 - # Starting execution of experiment 76
+2026-12-05 19:08:32,340 - # Executing exp 76: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 26 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 457 --destroy-size 0.2823
+2026-12-05 19:08:32,347 - Waiting for available worker on master.
+2026-12-05 19:08:33,351 - Waiting for available worker on master.
+2026-12-05 19:08:34,358 - Waiting for available worker on master.
+2026-12-05 19:08:35,372 - Waiting for available worker on master.
+2026-12-05 19:08:36,381 - Waiting for available worker on master.
+2026-12-05 19:08:36,799 - Finished execution of experiment 76
+2026-12-05 19:08:36,799 - Return code of the experiment was 0
+2026-12-05 19:08:36,799 - Worker finished execution of experiment 76 with return code 0
+2026-12-05 19:08:36,799 - Master received finished experiment 76
+2026-12-05 19:08:36,799 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:08:36,799 - Experiment 76 finished with return code 0 and it was not cancelled.
+2026-12-05 19:08:37,393 - Master sending experiment 77 to worker
+2026-12-05 19:08:37,393 - Worker to execute experiment 77
+2026-12-05 19:08:37,393 - # Starting execution of experiment 77
+2026-12-05 19:08:37,393 - # Executing exp 77: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 26 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 457 --destroy-size 0.2823
+2026-12-05 19:08:37,404 - Waiting for available worker on master.
+2026-12-05 19:08:38,418 - Waiting for available worker on master.
+2026-12-05 19:08:39,424 - Waiting for available worker on master.
+2026-12-05 19:08:40,431 - Waiting for available worker on master.
+2026-12-05 19:08:40,525 - Finished execution of experiment 77
+2026-12-05 19:08:40,525 - Return code of the experiment was 0
+2026-12-05 19:08:40,525 - Worker finished execution of experiment 77 with return code 0
+2026-12-05 19:08:40,526 - Master received finished experiment 77
+2026-12-05 19:08:40,526 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:08:40,526 - Experiment 77 finished with return code 0 and it was not cancelled.
+2026-12-05 19:08:41,422 - Master sending experiment 78 to worker
+2026-12-05 19:08:41,422 - Worker to execute experiment 78
+2026-12-05 19:08:41,422 - # Starting execution of experiment 78
+2026-12-05 19:08:41,422 - # Executing exp 78: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 26 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --iterations 457 --destroy-size 0.2823
+2026-12-05 19:08:41,430 - Waiting for available worker on master.
+2026-12-05 19:08:42,433 - Waiting for available worker on master.
+2026-12-05 19:08:43,440 - Waiting for available worker on master.
+2026-12-05 19:08:44,441 - Waiting for available worker on master.
+2026-12-05 19:08:45,233 - Finished execution of experiment 78
+2026-12-05 19:08:45,233 - Return code of the experiment was 0
+2026-12-05 19:08:45,233 - Worker finished execution of experiment 78 with return code 0
+2026-12-05 19:08:45,233 - Master received finished experiment 78
+2026-12-05 19:08:45,233 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:08:45,233 - Experiment 78 finished with return code 0 and it was not cancelled.
+2026-12-05 19:08:45,246 - Submitting experiments with ids [82, 83, 84] to queue 1
+2026-12-05 19:08:45,462 - Master sending experiment 79 to worker
+2026-12-05 19:08:45,462 - Worker to execute experiment 79
+2026-12-05 19:08:45,462 - # Starting execution of experiment 79
+2026-12-05 19:08:45,462 - # Executing exp 79: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 27 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --iterations 456 --destroy-size 0.28
+2026-12-05 19:08:45,470 - Waiting for available worker on master.
+2026-12-05 19:08:46,470 - Waiting for available worker on master.
+2026-12-05 19:08:47,476 - Waiting for available worker on master.
+2026-12-05 19:08:48,485 - Waiting for available worker on master.
+2026-12-05 19:08:49,493 - Waiting for available worker on master.
+2026-12-05 19:08:49,892 - Finished execution of experiment 79
+2026-12-05 19:08:49,892 - Return code of the experiment was 0
+2026-12-05 19:08:49,894 - Worker finished execution of experiment 79 with return code 0
+2026-12-05 19:08:49,894 - Master received finished experiment 79
+2026-12-05 19:08:49,894 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:08:49,894 - Experiment 79 finished with return code 0 and it was not cancelled.
+2026-12-05 19:08:50,501 - Master sending experiment 80 to worker
+2026-12-05 19:08:50,501 - Worker to execute experiment 80
+2026-12-05 19:08:50,501 - # Starting execution of experiment 80
+2026-12-05 19:08:50,501 - # Executing exp 80: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat 27 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --iterations 456 --destroy-size 0.28
+2026-12-05 19:08:50,510 - Waiting for available worker on master.
+2026-12-05 19:08:51,520 - Waiting for available worker on master.
+2026-12-05 19:08:52,530 - Waiting for available worker on master.
+2026-12-05 19:08:53,513 - Waiting for available worker on master.
+2026-12-05 19:08:53,513 - Finished execution of experiment 80
+2026-12-05 19:08:53,513 - Return code of the experiment was 0
+2026-12-05 19:08:53,513 - Worker finished execution of experiment 80 with return code 0
+2026-12-05 19:08:53,513 - Master received finished experiment 80
+2026-12-05 19:08:53,513 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:08:53,513 - Experiment 80 finished with return code 0 and it was not cancelled.
+2026-12-05 19:08:53,515 - Cancelling scheduled experiment 81 (configuration 27).
+2026-12-05 19:08:53,516 - Cancelling scheduled experiment 82 (configuration 28).
+2026-12-05 19:08:53,516 - Cancelling scheduled experiment 83 (configuration 28).
+2026-12-05 19:08:53,516 - Cancelling scheduled experiment 84 (configuration 28).
+2026-12-05 19:08:53,516 - [<crace.containers.configurations.ConfigurationEntry object at 0x000002503DFF8CE0>]
+2026-12-05 19:08:53,517 - The ExperimentPool is closed.

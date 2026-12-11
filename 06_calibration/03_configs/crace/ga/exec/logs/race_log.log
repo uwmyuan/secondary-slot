@@ -1,0 +1,98 @@
+2026-12-05 19:33:46,961 - # Sampling 4 new configurations...
+2026-12-05 19:33:46,981 - # Adding experiments config: [1, 2, 3, 4] instances: [1, 2, 3] exp ids: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] 
+2026-12-05 19:36:24,261 - # Termination check. Total experiments: 1 Total time: 156.285710811615
+2026-12-05 19:39:00,555 - # Termination check. Total experiments: 2 Total time: 311.6501817703247
+2026-12-05 19:41:34,723 - # Termination check. Total experiments: 3 Total time: 464.9502053260803
+2026-12-05 19:42:25,126 - # Termination check. Total experiments: 4 Total time: 514.6279015541077
+2026-12-05 19:43:15,334 - # Model update 1/1 (total/current), used budget 5
+2026-12-05 19:43:15,335 - # Elite configs: {1: 3}
+2026-12-05 19:43:15,335 - # Model 2 is updated.
+2026-12-05 19:43:15,336 - # Termination check. Total experiments: 5 Total time: 564.0459587574005
+2026-12-05 19:44:04,818 - # After correction best: 2 alive: [1, 2, 3, 4] discarded []
+2026-12-05 19:44:04,820 - # Termination check. Total experiments: 6 Total time: 612.5844204425812
+2026-12-05 19:44:45,209 - # Termination check. Total experiments: 7 Total time: 652.0693409442902
+2026-12-05 19:45:25,786 - # Termination check. Total experiments: 8 Total time: 691.8377485275269
+2026-12-05 19:46:05,366 - # After correction best: 3 alive: [1, 2, 3, 4] discarded []
+2026-12-05 19:46:05,367 - # Termination check. Total experiments: 9 Total time: 730.8499829769135
+2026-12-05 19:47:50,417 - # Model update 2/2 (total/current), used budget 10
+2026-12-05 19:47:50,417 - # Elite configs: {3: 3, 1: 3, 2: 3}
+2026-12-05 19:47:50,417 - # Model 3 is updated.
+2026-12-05 19:47:50,419 - # Termination check. Total experiments: 10 Total time: 835.5656821727753
+2026-12-05 19:49:34,040 - # Termination check. Total experiments: 11 Total time: 939.0673568248749
+2026-12-05 19:51:16,941 - # After correction best: 3 alive: [1, 2, 3, 4] discarded []
+2026-12-05 19:51:16,947 - # Adding experiments config: [1, 2, 3, 4] instances: [4] exp ids: [13, 14, 15, 16] 
+2026-12-05 19:51:16,947 - # Termination check. Total experiments: 12 Total time: 1041.516836643219
+2026-12-05 19:53:02,461 - # Termination check. Total experiments: 13 Total time: 1146.5713906288147
+2026-12-05 19:53:42,787 - # After correction best: 3 alive: [1, 2, 3, 4] discarded []
+2026-12-05 19:53:42,788 - # Termination check. Total experiments: 14 Total time: 1186.0689716339111
+2026-12-05 19:54:32,838 - # After correction best: 3 alive: [1, 2, 3, 4] discarded []
+2026-12-05 19:54:32,838 - # Model update 3/3 (total/current), used budget 15
+2026-12-05 19:54:32,838 - # Elite configs: {3: 4, 4: 4, 2: 4, 1: 3}
+2026-12-05 19:54:32,838 - # Model 4 is updated.
+2026-12-05 19:54:32,840 - # Termination check. Total experiments: 15 Total time: 1235.3384757041931
+2026-12-05 19:57:09,106 - # After correction best: 3 alive: [1, 2, 3, 4] discarded []
+2026-12-05 19:57:09,108 - # Adding experiments config: [1, 2, 3, 4] instances: [5] exp ids: [17, 18, 19, 20] 
+2026-12-05 19:57:09,108 - # Termination check. Total experiments: 16 Total time: 1391.4345338344574
+2026-12-05 19:58:53,291 - # Termination check. Total experiments: 17 Total time: 1495.4125621318817
+2026-12-05 19:59:33,795 - # After correction best: 3 alive: [1, 2, 3, 4] discarded []
+2026-12-05 19:59:33,795 - # Termination check. Total experiments: 18 Total time: 1535.1333861351013
+2026-12-05 20:00:23,346 - # After correction best: 3 alive: [1, 2, 3, 4] discarded []
+2026-12-05 20:00:23,346 - # Termination check. Total experiments: 19 Total time: 1584.107393503189
+2026-12-05 20:02:57,954 - # After correction best: 3 alive: [1, 2, 3, 4] discarded []
+2026-12-05 20:02:57,957 - # Adding experiments config: [1, 2, 3, 4] instances: [6] exp ids: [21, 22, 23, 24] 
+2026-12-05 20:02:57,957 - # Model update 4/4 (total/current), used budget 20
+2026-12-05 20:02:57,957 - # Elite configs: {3: 5, 4: 5, 2: 5, 1: 5}
+2026-12-05 20:02:57,957 - # Model 5 is updated.
+2026-12-05 20:02:57,959 - # Termination check. Total experiments: 20 Total time: 1738.3634133338928
+2026-12-05 20:04:39,430 - # Termination check. Total experiments: 21 Total time: 1839.7661790847778
+2026-12-05 20:05:18,616 - # After correction best: 3 alive: [1, 2, 3, 4] discarded []
+2026-12-05 20:05:18,616 - # Termination check. Total experiments: 22 Total time: 1878.7232220172882
+2026-12-05 20:06:07,718 - # After correction best: 3 alive: [1, 2, 3, 4] discarded []
+2026-12-05 20:06:07,719 - # Termination check. Total experiments: 23 Total time: 1927.383795261383
+2026-12-05 20:08:40,989 - # After correction best: 3 alive: [1, 2, 3, 4] discarded []
+2026-12-05 20:08:40,994 - # Adding experiments config: [1, 2, 3, 4] instances: [7] exp ids: [25, 26, 27, 28] 
+2026-12-05 20:08:40,994 - # Model update 5/5 (total/current), used budget 24
+2026-12-05 20:08:40,994 - # Elite configs: {3: 6, 4: 6, 2: 6, 1: 6}
+2026-12-05 20:08:40,994 - # Model 6 is updated.
+2026-12-05 20:08:40,995 - # Termination check. Total experiments: 24 Total time: 2079.9206273555756
+2026-12-05 20:10:23,831 - # Termination check. Total experiments: 25 Total time: 2182.2633509635925
+2026-12-05 20:11:03,501 - # After correction best: 3 alive: [1, 2, 3, 4] discarded []
+2026-12-05 20:11:03,501 - # Termination check. Total experiments: 26 Total time: 2221.611184835434
+2026-12-05 20:11:54,169 - # After correction best: 3 alive: [1, 2, 3, 4] discarded []
+2026-12-05 20:11:54,170 - # Termination check. Total experiments: 27 Total time: 2271.311456680298
+2026-12-05 20:14:30,003 - # After correction best: 3 alive: [1, 2, 3, 4] discarded []
+2026-12-05 20:14:30,006 - # Adding experiments config: [1, 2, 3, 4] instances: [8] exp ids: [29, 30, 31, 32] 
+2026-12-05 20:14:30,006 - # Model update 6/6 (total/current), used budget 28
+2026-12-05 20:14:30,006 - # Elite configs: {3: 7, 2: 7, 4: 7, 1: 7}
+2026-12-05 20:14:30,006 - # Model 7 is updated.
+2026-12-05 20:14:30,008 - # Termination check. Total experiments: 28 Total time: 2426.5390269756317
+2026-12-05 20:16:13,560 - # Termination check. Total experiments: 29 Total time: 2529.959319114685
+2026-12-05 20:16:54,072 - # After correction best: 3 alive: [1, 2, 3, 4] discarded []
+2026-12-05 20:16:54,074 - # Termination check. Total experiments: 30 Total time: 2570.0267057418823
+2026-12-05 20:17:43,802 - # After correction best: 3 alive: [1, 2, 3, 4] discarded []
+2026-12-05 20:17:43,802 - # Termination check. Total experiments: 31 Total time: 2619.483147382736
+2026-12-05 20:20:22,171 - # After correction best: 3 alive: [1, 2, 3, 4] discarded []
+2026-12-05 20:20:22,173 - # Adding experiments config: [1, 2, 3, 4] instances: [9] exp ids: [33, 34, 35, 36] 
+2026-12-05 20:20:22,173 - # Model update 7/7 (total/current), used budget 32
+2026-12-05 20:20:22,173 - # Elite configs: {3: 8, 4: 8, 2: 8, 1: 8}
+2026-12-05 20:20:22,174 - # Model 8 is updated.
+2026-12-05 20:20:22,176 - # Termination check. Total experiments: 32 Total time: 2776.999434709549
+2026-12-05 20:22:04,906 - # Termination check. Total experiments: 33 Total time: 2878.9908742904663
+2026-12-05 20:22:44,396 - # After correction best: 3 alive: [1, 2, 3, 4] discarded []
+2026-12-05 20:22:44,396 - # Termination check. Total experiments: 34 Total time: 2917.652184009552
+2026-12-05 20:23:33,589 - # After correction best: 3 alive: [1, 2, 3, 4] discarded []
+2026-12-05 20:23:33,589 - # Termination check. Total experiments: 35 Total time: 2966.2225058078766
+2026-12-05 20:26:07,845 - # After correction best: 2 alive: [1, 2, 3, 4] discarded []
+2026-12-05 20:26:07,851 - # Adding experiments config: [1, 2, 3, 4] instances: [10] exp ids: [37, 38, 39, 40] 
+2026-12-05 20:26:07,851 - # Model update 8/8 (total/current), used budget 36
+2026-12-05 20:26:07,851 - # Elite configs: {2: 9, 3: 9, 4: 9, 1: 9}
+2026-12-05 20:26:07,852 - # Model 9 is updated.
+2026-12-05 20:26:07,853 - # Termination check. Total experiments: 36 Total time: 3119.506922721863
+2026-12-05 20:27:52,797 - # Termination check. Total experiments: 37 Total time: 3223.510671854019
+2026-12-05 20:28:33,113 - # After correction best: 4 alive: [1, 2, 3, 4] discarded []
+2026-12-05 20:28:33,115 - # Termination check. Total experiments: 38 Total time: 3262.9386324882507
+2026-12-05 20:29:23,337 - # After correction best: 4 alive: [1, 2, 3, 4] discarded []
+2026-12-05 20:29:23,338 - # Termination check. Total experiments: 39 Total time: 3312.335734128952
+2026-12-05 20:31:59,301 - # After correction best: 4 alive: [1, 2, 3, 4] discarded []
+2026-12-05 20:31:59,304 - # Adding experiments config: [1, 2, 3, 4] instances: [11] exp ids: [41, 42, 43, 44] 
+2026-12-05 20:31:59,305 - # Termination check. Total experiments: 40 Total time: 3467.32634305954

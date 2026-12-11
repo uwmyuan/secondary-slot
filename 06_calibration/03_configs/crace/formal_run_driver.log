@@ -1,0 +1,26 @@
+START 2026-12-05T11:09:14Z
+=== ppo START 2026-12-05T11:09:14Z ===
+ppo EXIT=1 2026-12-05T11:13:06Z
+ --max-pass 57
+
+Before closing
+Pool closed
+Master stop requested
+Shutdown complete
+=== dqn START 2026-12-05T11:13:06Z ===
+dqn EXIT=1 2026-12-05T11:33:45Z
+ --episodes 268 --gamma 0.9119 --epsilon-decay 0.9932
+
+Before closing
+Pool closed
+Master stop requested
+Shutdown complete
+=== ga START 2026-12-05T11:33:45Z ===
+ga EXIT=1 2026-12-05T12:32:00Z
+ --iterations 340 --pop 29 --pc 0.6925 --pm 0.1967 --penalty 4243545.7208
+
+Before closing
+Pool closed
+Master stop requested
+Shutdown complete
+ALL_DONE 2026-12-05T12:32:00Z

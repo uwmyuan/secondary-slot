@@ -1,0 +1,32 @@
+{
+  "run_id": "EQFINAL__dqn__TEST-L02__s007__20261209T071457Z__v1",
+  "phase": "EQFINAL",
+  "algo": "dqn",
+  "instance": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\02_instances\\test\\TEST-L02.dat",
+  "instance_sha256": "1a46c75682f4b311be00d92b2535221b03de5351b9d1e2745ef0c86748cc4231",
+  "seed": 7,
+  "params": {
+    "iterations": null,
+    "episodes": 600,
+    "pop": null,
+    "no_gurobi": null,
+    "src_result": null,
+    "ls_f_weight": null,
+    "ls_hard_penalty": null,
+    "exact_model": null,
+    "solver_time_fraction": null,
+    "cplex_threads": null,
+    "time_limit_sec": 60.0,
+    "budget_sec": 90.0
+  },
+  "python": "C:\\ProgramData\\anaconda3\\python.exe",
+  "code_version": "dqn_v1_patched",
+  "started_at": "2026-12-09T07:14:57Z",
+  "ended_at": "2026-12-09T07:16:02Z",
+  "exit_code": 0,
+  "status": "DONE",
+  "command": "C:\\ProgramData\\anaconda3\\python.exe C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\01_code\\dqn_v1_patched\\main.py --data C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\02_instances\\test\\TEST-L02.dat --episodes 600 --seed 7 --time-limit 60.0",
+  "cwd": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\04_runs\\EQFINAL__dqn__TEST-L02__s007__20261209T071457Z__v1",
+  "elapsed_sec": 64.994,
+  "report": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\04_runs\\EQFINAL__dqn__TEST-L02__s007__20261209T071457Z__v1\\results\\20261209_151601\\dqn_result.txt"
+}

@@ -1,0 +1,15 @@
+{
+  "run_id": "EQFINAL__ppo_ms__TEST-L01__s014__20261209T070552Z__v1",
+  "completed_units": [
+    "EQFINAL__ppo_ms__TEST-L01__s014"
+  ],
+  "pending_units": [],
+  "elapsed_sec": 63.546,
+  "last_checkpoint_at": "2026-12-09T07:06:56Z",
+  "rng_state": {
+    "python": null,
+    "numpy": null,
+    "torch": null
+  },
+  "note": "最小恢复单元为 (算法, 实例, seed)；种子固定，中断后以相同种子重启该单元。"
+}

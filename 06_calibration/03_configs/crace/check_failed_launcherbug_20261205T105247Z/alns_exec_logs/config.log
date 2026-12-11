@@ -1,0 +1,4 @@
+configuration_id,parent_id,model_id,iterations,destroy_size,cmd,is_alive
+1,0,0,459,0.2808, --iterations 459 --destroy-size 0.2808,True
+2,0,0,616,0.484, --iterations 616 --destroy-size 0.484,True
+3,0,0,276,0.1937, --iterations 276 --destroy-size 0.1937,True

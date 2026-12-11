@@ -1,0 +1,543 @@
+2026-12-05 19:09:17,120 - Starting execution master.
+2026-12-05 19:09:17,131 - Waiting for available experiment on master.
+2026-12-05 19:09:17,140 - Submitting experiments with ids [1, 3, 5] to queue 1
+2026-12-05 19:09:17,140 - Submitting experiments with ids [2, 4, 6] to queue 1
+2026-12-05 19:09:18,131 - Master sending experiment 1 to worker
+2026-12-05 19:09:18,131 - Worker to execute experiment 1
+2026-12-05 19:09:18,131 - # Starting execution of experiment 1
+2026-12-05 19:09:18,131 - # Executing exp 1: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 1 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --max-pass 57
+2026-12-05 19:09:18,143 - Waiting for available worker on master.
+2026-12-05 19:09:19,150 - Waiting for available worker on master.
+2026-12-05 19:09:20,157 - Waiting for available worker on master.
+2026-12-05 19:09:21,159 - Waiting for available worker on master.
+2026-12-05 19:09:22,163 - Waiting for available worker on master.
+2026-12-05 19:09:23,178 - Waiting for available worker on master.
+2026-12-05 19:09:24,186 - Waiting for available worker on master.
+2026-12-05 19:09:25,193 - Waiting for available worker on master.
+2026-12-05 19:09:25,660 - Finished execution of experiment 1
+2026-12-05 19:09:25,660 - Return code of the experiment was 0
+2026-12-05 19:09:25,660 - Worker finished execution of experiment 1 with return code 0
+2026-12-05 19:09:25,660 - Master received finished experiment 1
+2026-12-05 19:09:25,660 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:09:25,660 - Experiment 1 finished with return code 0 and it was not cancelled.
+2026-12-05 19:09:26,197 - Master sending experiment 3 to worker
+2026-12-05 19:09:26,197 - Worker to execute experiment 3
+2026-12-05 19:09:26,197 - # Starting execution of experiment 3
+2026-12-05 19:09:26,197 - # Executing exp 3: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 1 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --max-pass 57
+2026-12-05 19:09:26,204 - Waiting for available worker on master.
+2026-12-05 19:09:27,214 - Waiting for available worker on master.
+2026-12-05 19:09:28,222 - Waiting for available worker on master.
+2026-12-05 19:09:29,231 - Waiting for available worker on master.
+2026-12-05 19:09:30,245 - Waiting for available worker on master.
+2026-12-05 19:09:31,247 - Waiting for available worker on master.
+2026-12-05 19:09:32,256 - Waiting for available worker on master.
+2026-12-05 19:09:32,934 - Finished execution of experiment 3
+2026-12-05 19:09:32,934 - Return code of the experiment was 0
+2026-12-05 19:09:32,934 - Worker finished execution of experiment 3 with return code 0
+2026-12-05 19:09:32,934 - Master received finished experiment 3
+2026-12-05 19:09:32,934 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:09:32,934 - Experiment 3 finished with return code 0 and it was not cancelled.
+2026-12-05 19:09:33,260 - Master sending experiment 5 to worker
+2026-12-05 19:09:33,260 - Worker to execute experiment 5
+2026-12-05 19:09:33,260 - # Starting execution of experiment 5
+2026-12-05 19:09:33,260 - # Executing exp 5: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 1 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --max-pass 57
+2026-12-05 19:09:33,270 - Waiting for available worker on master.
+2026-12-05 19:09:34,281 - Waiting for available worker on master.
+2026-12-05 19:09:35,293 - Waiting for available worker on master.
+2026-12-05 19:09:36,293 - Waiting for available worker on master.
+2026-12-05 19:09:37,296 - Waiting for available worker on master.
+2026-12-05 19:09:38,300 - Waiting for available worker on master.
+2026-12-05 19:09:39,306 - Waiting for available worker on master.
+2026-12-05 19:09:40,313 - Waiting for available worker on master.
+2026-12-05 19:09:40,403 - Finished execution of experiment 5
+2026-12-05 19:09:40,403 - Return code of the experiment was 0
+2026-12-05 19:09:40,403 - Worker finished execution of experiment 5 with return code 0
+2026-12-05 19:09:40,403 - Master received finished experiment 5
+2026-12-05 19:09:40,403 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:09:40,403 - Experiment 5 finished with return code 0 and it was not cancelled.
+2026-12-05 19:09:41,323 - Master sending experiment 2 to worker
+2026-12-05 19:09:41,323 - Worker to execute experiment 2
+2026-12-05 19:09:41,323 - # Starting execution of experiment 2
+2026-12-05 19:09:41,323 - # Executing exp 2: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 2 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --max-pass 59
+2026-12-05 19:09:41,331 - Waiting for available worker on master.
+2026-12-05 19:09:42,335 - Waiting for available worker on master.
+2026-12-05 19:09:43,341 - Waiting for available worker on master.
+2026-12-05 19:09:44,347 - Waiting for available worker on master.
+2026-12-05 19:09:45,348 - Waiting for available worker on master.
+2026-12-05 19:09:46,350 - Waiting for available worker on master.
+2026-12-05 19:09:47,354 - Waiting for available worker on master.
+2026-12-05 19:09:48,361 - Waiting for available worker on master.
+2026-12-05 19:09:48,699 - Finished execution of experiment 2
+2026-12-05 19:09:48,699 - Return code of the experiment was 0
+2026-12-05 19:09:48,699 - Worker finished execution of experiment 2 with return code 0
+2026-12-05 19:09:48,699 - Master received finished experiment 2
+2026-12-05 19:09:48,699 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:09:48,699 - Experiment 2 finished with return code 0 and it was not cancelled.
+2026-12-05 19:09:49,365 - Master sending experiment 4 to worker
+2026-12-05 19:09:49,365 - Worker to execute experiment 4
+2026-12-05 19:09:49,365 - # Starting execution of experiment 4
+2026-12-05 19:09:49,365 - # Executing exp 4: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 2 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --max-pass 59
+2026-12-05 19:09:49,377 - Waiting for available worker on master.
+2026-12-05 19:09:50,392 - Waiting for available worker on master.
+2026-12-05 19:09:51,392 - Waiting for available worker on master.
+2026-12-05 19:09:52,396 - Waiting for available worker on master.
+2026-12-05 19:09:53,402 - Waiting for available worker on master.
+2026-12-05 19:09:54,410 - Waiting for available worker on master.
+2026-12-05 19:09:55,410 - Waiting for available worker on master.
+2026-12-05 19:09:56,066 - Finished execution of experiment 4
+2026-12-05 19:09:56,066 - Return code of the experiment was 0
+2026-12-05 19:09:56,066 - Worker finished execution of experiment 4 with return code 0
+2026-12-05 19:09:56,066 - Master received finished experiment 4
+2026-12-05 19:09:56,066 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:09:56,066 - Experiment 4 finished with return code 0 and it was not cancelled.
+2026-12-05 19:09:56,415 - Master sending experiment 6 to worker
+2026-12-05 19:09:56,415 - Worker to execute experiment 6
+2026-12-05 19:09:56,415 - # Starting execution of experiment 6
+2026-12-05 19:09:56,415 - # Executing exp 6: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 2 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --max-pass 59
+2026-12-05 19:09:56,424 - Waiting for available worker on master.
+2026-12-05 19:09:57,437 - Waiting for available worker on master.
+2026-12-05 19:09:58,443 - Waiting for available worker on master.
+2026-12-05 19:09:59,446 - Waiting for available worker on master.
+2026-12-05 19:10:00,449 - Waiting for available worker on master.
+2026-12-05 19:10:01,453 - Waiting for available worker on master.
+2026-12-05 19:10:02,460 - Waiting for available worker on master.
+2026-12-05 19:10:03,394 - Finished execution of experiment 6
+2026-12-05 19:10:03,394 - Return code of the experiment was 0
+2026-12-05 19:10:03,394 - Worker finished execution of experiment 6 with return code 0
+2026-12-05 19:10:03,394 - Master received finished experiment 6
+2026-12-05 19:10:03,394 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:10:03,394 - Experiment 6 finished with return code 0 and it was not cancelled.
+2026-12-05 19:10:03,402 - Submitting experiments with ids [7, 8, 9] to queue 1
+2026-12-05 19:10:03,455 - Master sending experiment 7 to worker
+2026-12-05 19:10:03,455 - Worker to execute experiment 7
+2026-12-05 19:10:03,455 - # Starting execution of experiment 7
+2026-12-05 19:10:03,455 - # Executing exp 7: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 3 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --max-pass 42
+2026-12-05 19:10:03,463 - Waiting for available worker on master.
+2026-12-05 19:10:04,471 - Waiting for available worker on master.
+2026-12-05 19:10:05,480 - Waiting for available worker on master.
+2026-12-05 19:10:06,486 - Waiting for available worker on master.
+2026-12-05 19:10:07,502 - Waiting for available worker on master.
+2026-12-05 19:10:08,504 - Waiting for available worker on master.
+2026-12-05 19:10:09,511 - Waiting for available worker on master.
+2026-12-05 19:10:10,516 - Waiting for available worker on master.
+2026-12-05 19:10:10,876 - Finished execution of experiment 7
+2026-12-05 19:10:10,876 - Return code of the experiment was 0
+2026-12-05 19:10:10,876 - Worker finished execution of experiment 7 with return code 0
+2026-12-05 19:10:10,876 - Master received finished experiment 7
+2026-12-05 19:10:10,876 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:10:10,876 - Experiment 7 finished with return code 0 and it was not cancelled.
+2026-12-05 19:10:11,532 - Master sending experiment 8 to worker
+2026-12-05 19:10:11,532 - Worker to execute experiment 8
+2026-12-05 19:10:11,532 - # Starting execution of experiment 8
+2026-12-05 19:10:11,532 - # Executing exp 8: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 3 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --max-pass 42
+2026-12-05 19:10:11,540 - Waiting for available worker on master.
+2026-12-05 19:10:12,549 - Waiting for available worker on master.
+2026-12-05 19:10:13,562 - Waiting for available worker on master.
+2026-12-05 19:10:14,566 - Waiting for available worker on master.
+2026-12-05 19:10:15,568 - Waiting for available worker on master.
+2026-12-05 19:10:16,573 - Waiting for available worker on master.
+2026-12-05 19:10:17,575 - Waiting for available worker on master.
+2026-12-05 19:10:18,103 - Finished execution of experiment 8
+2026-12-05 19:10:18,103 - Return code of the experiment was 0
+2026-12-05 19:10:18,103 - Worker finished execution of experiment 8 with return code 0
+2026-12-05 19:10:18,103 - Master received finished experiment 8
+2026-12-05 19:10:18,103 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:10:18,103 - Experiment 8 finished with return code 0 and it was not cancelled.
+2026-12-05 19:10:18,591 - Master sending experiment 9 to worker
+2026-12-05 19:10:18,591 - Worker to execute experiment 9
+2026-12-05 19:10:18,591 - # Starting execution of experiment 9
+2026-12-05 19:10:18,591 - # Executing exp 9: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 3 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --max-pass 42
+2026-12-05 19:10:18,603 - Waiting for available worker on master.
+2026-12-05 19:10:19,609 - Waiting for available worker on master.
+2026-12-05 19:10:20,610 - Waiting for available worker on master.
+2026-12-05 19:10:21,620 - Waiting for available worker on master.
+2026-12-05 19:10:22,625 - Waiting for available worker on master.
+2026-12-05 19:10:23,640 - Waiting for available worker on master.
+2026-12-05 19:10:24,649 - Waiting for available worker on master.
+2026-12-05 19:10:25,652 - Waiting for available worker on master.
+2026-12-05 19:10:25,867 - Finished execution of experiment 9
+2026-12-05 19:10:25,867 - Return code of the experiment was 0
+2026-12-05 19:10:25,867 - Worker finished execution of experiment 9 with return code 0
+2026-12-05 19:10:25,867 - Master received finished experiment 9
+2026-12-05 19:10:25,867 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:10:25,867 - Experiment 9 finished with return code 0 and it was not cancelled.
+2026-12-05 19:10:25,878 - Submitting experiments with ids [10, 11, 12] to queue 1
+2026-12-05 19:10:26,648 - Master sending experiment 10 to worker
+2026-12-05 19:10:26,648 - Worker to execute experiment 10
+2026-12-05 19:10:26,648 - # Starting execution of experiment 10
+2026-12-05 19:10:26,648 - # Executing exp 10: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 4 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --max-pass 22
+2026-12-05 19:10:26,655 - Waiting for available worker on master.
+2026-12-05 19:10:27,668 - Waiting for available worker on master.
+2026-12-05 19:10:28,670 - Waiting for available worker on master.
+2026-12-05 19:10:29,678 - Waiting for available worker on master.
+2026-12-05 19:10:30,685 - Waiting for available worker on master.
+2026-12-05 19:10:31,700 - Waiting for available worker on master.
+2026-12-05 19:10:32,714 - Waiting for available worker on master.
+2026-12-05 19:10:33,718 - Waiting for available worker on master.
+2026-12-05 19:10:34,150 - Finished execution of experiment 10
+2026-12-05 19:10:34,150 - Return code of the experiment was 0
+2026-12-05 19:10:34,150 - Worker finished execution of experiment 10 with return code 0
+2026-12-05 19:10:34,150 - Master received finished experiment 10
+2026-12-05 19:10:34,150 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:10:34,150 - Experiment 10 finished with return code 0 and it was not cancelled.
+2026-12-05 19:10:34,730 - Master sending experiment 11 to worker
+2026-12-05 19:10:34,730 - Worker to execute experiment 11
+2026-12-05 19:10:34,730 - # Starting execution of experiment 11
+2026-12-05 19:10:34,730 - # Executing exp 11: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 4 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --max-pass 22
+2026-12-05 19:10:34,738 - Waiting for available worker on master.
+2026-12-05 19:10:35,745 - Waiting for available worker on master.
+2026-12-05 19:10:36,756 - Waiting for available worker on master.
+2026-12-05 19:10:37,765 - Waiting for available worker on master.
+2026-12-05 19:10:38,767 - Waiting for available worker on master.
+2026-12-05 19:10:39,771 - Waiting for available worker on master.
+2026-12-05 19:10:40,776 - Waiting for available worker on master.
+2026-12-05 19:10:41,461 - Finished execution of experiment 11
+2026-12-05 19:10:41,461 - Return code of the experiment was 0
+2026-12-05 19:10:41,461 - Worker finished execution of experiment 11 with return code 0
+2026-12-05 19:10:41,461 - Master received finished experiment 11
+2026-12-05 19:10:41,461 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:10:41,461 - Experiment 11 finished with return code 0 and it was not cancelled.
+2026-12-05 19:10:41,791 - Master sending experiment 12 to worker
+2026-12-05 19:10:41,791 - Worker to execute experiment 12
+2026-12-05 19:10:41,791 - # Starting execution of experiment 12
+2026-12-05 19:10:41,791 - # Executing exp 12: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 4 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --max-pass 22
+2026-12-05 19:10:41,800 - Waiting for available worker on master.
+2026-12-05 19:10:42,809 - Waiting for available worker on master.
+2026-12-05 19:10:43,824 - Waiting for available worker on master.
+2026-12-05 19:10:44,825 - Waiting for available worker on master.
+2026-12-05 19:10:45,830 - Waiting for available worker on master.
+2026-12-05 19:10:46,837 - Waiting for available worker on master.
+2026-12-05 19:10:47,840 - Waiting for available worker on master.
+2026-12-05 19:10:48,844 - Waiting for available worker on master.
+2026-12-05 19:10:49,008 - Finished execution of experiment 12
+2026-12-05 19:10:49,008 - Return code of the experiment was 0
+2026-12-05 19:10:49,009 - Worker finished execution of experiment 12 with return code 0
+2026-12-05 19:10:49,009 - Master received finished experiment 12
+2026-12-05 19:10:49,009 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:10:49,009 - Experiment 12 finished with return code 0 and it was not cancelled.
+2026-12-05 19:10:49,017 - Submitting experiments with ids [13, 14, 15] to queue 1
+2026-12-05 19:10:49,852 - Master sending experiment 13 to worker
+2026-12-05 19:10:49,852 - Worker to execute experiment 13
+2026-12-05 19:10:49,852 - # Starting execution of experiment 13
+2026-12-05 19:10:49,852 - # Executing exp 13: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 5 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --max-pass 89
+2026-12-05 19:10:49,860 - Waiting for available worker on master.
+2026-12-05 19:10:50,873 - Waiting for available worker on master.
+2026-12-05 19:10:51,886 - Waiting for available worker on master.
+2026-12-05 19:10:52,899 - Waiting for available worker on master.
+2026-12-05 19:10:53,912 - Waiting for available worker on master.
+2026-12-05 19:10:54,917 - Waiting for available worker on master.
+2026-12-05 19:10:55,933 - Waiting for available worker on master.
+2026-12-05 19:10:56,937 - Waiting for available worker on master.
+2026-12-05 19:10:57,026 - Finished execution of experiment 13
+2026-12-05 19:10:57,026 - Return code of the experiment was 0
+2026-12-05 19:10:57,026 - Worker finished execution of experiment 13 with return code 0
+2026-12-05 19:10:57,026 - Master received finished experiment 13
+2026-12-05 19:10:57,026 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:10:57,026 - Experiment 13 finished with return code 0 and it was not cancelled.
+2026-12-05 19:10:57,958 - Master sending experiment 14 to worker
+2026-12-05 19:10:57,958 - Worker to execute experiment 14
+2026-12-05 19:10:57,958 - # Starting execution of experiment 14
+2026-12-05 19:10:57,958 - # Executing exp 14: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 5 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --max-pass 89
+2026-12-05 19:10:57,969 - Waiting for available worker on master.
+2026-12-05 19:10:58,971 - Waiting for available worker on master.
+2026-12-05 19:10:59,979 - Waiting for available worker on master.
+2026-12-05 19:11:00,984 - Waiting for available worker on master.
+2026-12-05 19:11:01,986 - Waiting for available worker on master.
+2026-12-05 19:11:02,994 - Waiting for available worker on master.
+2026-12-05 19:11:04,006 - Waiting for available worker on master.
+2026-12-05 19:11:04,533 - Finished execution of experiment 14
+2026-12-05 19:11:04,533 - Return code of the experiment was 0
+2026-12-05 19:11:04,533 - Worker finished execution of experiment 14 with return code 0
+2026-12-05 19:11:04,533 - Master received finished experiment 14
+2026-12-05 19:11:04,533 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:11:04,533 - Experiment 14 finished with return code 0 and it was not cancelled.
+2026-12-05 19:11:05,014 - Master sending experiment 15 to worker
+2026-12-05 19:11:05,014 - Worker to execute experiment 15
+2026-12-05 19:11:05,014 - # Starting execution of experiment 15
+2026-12-05 19:11:05,014 - # Executing exp 15: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 5 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --max-pass 89
+2026-12-05 19:11:05,025 - Waiting for available worker on master.
+2026-12-05 19:11:06,039 - Waiting for available worker on master.
+2026-12-05 19:11:07,046 - Waiting for available worker on master.
+2026-12-05 19:11:08,055 - Waiting for available worker on master.
+2026-12-05 19:11:09,059 - Waiting for available worker on master.
+2026-12-05 19:11:10,063 - Waiting for available worker on master.
+2026-12-05 19:11:11,070 - Waiting for available worker on master.
+2026-12-05 19:11:12,079 - Waiting for available worker on master.
+2026-12-05 19:11:12,134 - Finished execution of experiment 15
+2026-12-05 19:11:12,134 - Return code of the experiment was 0
+2026-12-05 19:11:12,134 - Worker finished execution of experiment 15 with return code 0
+2026-12-05 19:11:12,135 - Master received finished experiment 15
+2026-12-05 19:11:12,135 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:11:12,135 - Experiment 15 finished with return code 0 and it was not cancelled.
+2026-12-05 19:11:12,144 - Submitting experiments with ids [16, 17, 18] to queue 1
+2026-12-05 19:11:13,090 - Master sending experiment 16 to worker
+2026-12-05 19:11:13,090 - Worker to execute experiment 16
+2026-12-05 19:11:13,090 - # Starting execution of experiment 16
+2026-12-05 19:11:13,090 - # Executing exp 16: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 6 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --max-pass 63
+2026-12-05 19:11:13,097 - Waiting for available worker on master.
+2026-12-05 19:11:14,100 - Waiting for available worker on master.
+2026-12-05 19:11:15,109 - Waiting for available worker on master.
+2026-12-05 19:11:16,115 - Waiting for available worker on master.
+2026-12-05 19:11:17,123 - Waiting for available worker on master.
+2026-12-05 19:11:18,132 - Waiting for available worker on master.
+2026-12-05 19:11:19,134 - Waiting for available worker on master.
+2026-12-05 19:11:20,142 - Waiting for available worker on master.
+2026-12-05 19:11:20,411 - Finished execution of experiment 16
+2026-12-05 19:11:20,412 - Return code of the experiment was 0
+2026-12-05 19:11:20,412 - Worker finished execution of experiment 16 with return code 0
+2026-12-05 19:11:20,412 - Master received finished experiment 16
+2026-12-05 19:11:20,412 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:11:20,412 - Experiment 16 finished with return code 0 and it was not cancelled.
+2026-12-05 19:11:21,158 - Master sending experiment 17 to worker
+2026-12-05 19:11:21,158 - Worker to execute experiment 17
+2026-12-05 19:11:21,158 - # Starting execution of experiment 17
+2026-12-05 19:11:21,158 - # Executing exp 17: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 6 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --max-pass 63
+2026-12-05 19:11:21,167 - Waiting for available worker on master.
+2026-12-05 19:11:22,180 - Waiting for available worker on master.
+2026-12-05 19:11:23,187 - Waiting for available worker on master.
+2026-12-05 19:11:24,194 - Waiting for available worker on master.
+2026-12-05 19:11:25,197 - Waiting for available worker on master.
+2026-12-05 19:11:26,207 - Waiting for available worker on master.
+2026-12-05 19:11:27,214 - Waiting for available worker on master.
+2026-12-05 19:11:27,842 - Finished execution of experiment 17
+2026-12-05 19:11:27,842 - Return code of the experiment was 0
+2026-12-05 19:11:27,842 - Worker finished execution of experiment 17 with return code 0
+2026-12-05 19:11:27,842 - Master received finished experiment 17
+2026-12-05 19:11:27,842 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:11:27,842 - Experiment 17 finished with return code 0 and it was not cancelled.
+2026-12-05 19:11:28,207 - Master sending experiment 18 to worker
+2026-12-05 19:11:28,207 - Worker to execute experiment 18
+2026-12-05 19:11:28,207 - # Starting execution of experiment 18
+2026-12-05 19:11:28,207 - # Executing exp 18: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 6 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --max-pass 63
+2026-12-05 19:11:28,219 - Waiting for available worker on master.
+2026-12-05 19:11:29,232 - Waiting for available worker on master.
+2026-12-05 19:11:30,242 - Waiting for available worker on master.
+2026-12-05 19:11:31,247 - Waiting for available worker on master.
+2026-12-05 19:11:32,252 - Waiting for available worker on master.
+2026-12-05 19:11:33,255 - Waiting for available worker on master.
+2026-12-05 19:11:34,262 - Waiting for available worker on master.
+2026-12-05 19:11:35,127 - Finished execution of experiment 18
+2026-12-05 19:11:35,127 - Return code of the experiment was 0
+2026-12-05 19:11:35,127 - Worker finished execution of experiment 18 with return code 0
+2026-12-05 19:11:35,127 - Master received finished experiment 18
+2026-12-05 19:11:35,127 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:11:35,127 - Experiment 18 finished with return code 0 and it was not cancelled.
+2026-12-05 19:11:35,137 - Submitting experiments with ids [19, 20, 21] to queue 1
+2026-12-05 19:11:35,249 - Master sending experiment 19 to worker
+2026-12-05 19:11:35,249 - Worker to execute experiment 19
+2026-12-05 19:11:35,249 - # Starting execution of experiment 19
+2026-12-05 19:11:35,249 - # Executing exp 19: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 7 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --max-pass 50
+2026-12-05 19:11:35,256 - Waiting for available worker on master.
+2026-12-05 19:11:36,269 - Waiting for available worker on master.
+2026-12-05 19:11:37,272 - Waiting for available worker on master.
+2026-12-05 19:11:38,281 - Waiting for available worker on master.
+2026-12-05 19:11:39,288 - Waiting for available worker on master.
+2026-12-05 19:11:40,297 - Waiting for available worker on master.
+2026-12-05 19:11:41,303 - Waiting for available worker on master.
+2026-12-05 19:11:42,312 - Waiting for available worker on master.
+2026-12-05 19:11:42,732 - Finished execution of experiment 19
+2026-12-05 19:11:42,732 - Return code of the experiment was 0
+2026-12-05 19:11:42,732 - Worker finished execution of experiment 19 with return code 0
+2026-12-05 19:11:42,732 - Master received finished experiment 19
+2026-12-05 19:11:42,732 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:11:42,732 - Experiment 19 finished with return code 0 and it was not cancelled.
+2026-12-05 19:11:43,323 - Master sending experiment 20 to worker
+2026-12-05 19:11:43,323 - Worker to execute experiment 20
+2026-12-05 19:11:43,323 - # Starting execution of experiment 20
+2026-12-05 19:11:43,323 - # Executing exp 20: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 7 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --max-pass 50
+2026-12-05 19:11:43,330 - Waiting for available worker on master.
+2026-12-05 19:11:44,344 - Waiting for available worker on master.
+2026-12-05 19:11:45,351 - Waiting for available worker on master.
+2026-12-05 19:11:46,357 - Waiting for available worker on master.
+2026-12-05 19:11:47,362 - Waiting for available worker on master.
+2026-12-05 19:11:48,367 - Waiting for available worker on master.
+2026-12-05 19:11:49,372 - Waiting for available worker on master.
+2026-12-05 19:11:49,967 - Finished execution of experiment 20
+2026-12-05 19:11:49,967 - Return code of the experiment was 0
+2026-12-05 19:11:49,967 - Worker finished execution of experiment 20 with return code 0
+2026-12-05 19:11:49,967 - Master received finished experiment 20
+2026-12-05 19:11:49,967 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:11:49,968 - Experiment 20 finished with return code 0 and it was not cancelled.
+2026-12-05 19:11:50,380 - Master sending experiment 21 to worker
+2026-12-05 19:11:50,380 - Worker to execute experiment 21
+2026-12-05 19:11:50,380 - # Starting execution of experiment 21
+2026-12-05 19:11:50,380 - # Executing exp 21: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 7 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --max-pass 50
+2026-12-05 19:11:50,386 - Waiting for available worker on master.
+2026-12-05 19:11:51,396 - Waiting for available worker on master.
+2026-12-05 19:11:52,398 - Waiting for available worker on master.
+2026-12-05 19:11:53,400 - Waiting for available worker on master.
+2026-12-05 19:11:54,407 - Waiting for available worker on master.
+2026-12-05 19:11:55,417 - Waiting for available worker on master.
+2026-12-05 19:11:56,422 - Waiting for available worker on master.
+2026-12-05 19:11:57,384 - Finished execution of experiment 21
+2026-12-05 19:11:57,384 - Return code of the experiment was 0
+2026-12-05 19:11:57,384 - Worker finished execution of experiment 21 with return code 0
+2026-12-05 19:11:57,384 - Master received finished experiment 21
+2026-12-05 19:11:57,384 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:11:57,384 - Experiment 21 finished with return code 0 and it was not cancelled.
+2026-12-05 19:11:57,394 - Submitting experiments with ids [22, 23, 24] to queue 1
+2026-12-05 19:11:57,431 - Master sending experiment 22 to worker
+2026-12-05 19:11:57,431 - Worker to execute experiment 22
+2026-12-05 19:11:57,431 - # Starting execution of experiment 22
+2026-12-05 19:11:57,431 - # Executing exp 22: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 8 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --max-pass 52
+2026-12-05 19:11:57,441 - Waiting for available worker on master.
+2026-12-05 19:11:58,455 - Waiting for available worker on master.
+2026-12-05 19:11:59,464 - Waiting for available worker on master.
+2026-12-05 19:12:00,472 - Waiting for available worker on master.
+2026-12-05 19:12:01,479 - Waiting for available worker on master.
+2026-12-05 19:12:02,483 - Waiting for available worker on master.
+2026-12-05 19:12:03,492 - Waiting for available worker on master.
+2026-12-05 19:12:04,503 - Waiting for available worker on master.
+2026-12-05 19:12:04,732 - Finished execution of experiment 22
+2026-12-05 19:12:04,732 - Return code of the experiment was 0
+2026-12-05 19:12:04,732 - Worker finished execution of experiment 22 with return code 0
+2026-12-05 19:12:04,732 - Master received finished experiment 22
+2026-12-05 19:12:04,732 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:12:04,732 - Experiment 22 finished with return code 0 and it was not cancelled.
+2026-12-05 19:12:05,515 - Master sending experiment 23 to worker
+2026-12-05 19:12:05,515 - Worker to execute experiment 23
+2026-12-05 19:12:05,515 - # Starting execution of experiment 23
+2026-12-05 19:12:05,515 - # Executing exp 23: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 8 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --max-pass 52
+2026-12-05 19:12:05,525 - Waiting for available worker on master.
+2026-12-05 19:12:06,527 - Waiting for available worker on master.
+2026-12-05 19:12:07,535 - Waiting for available worker on master.
+2026-12-05 19:12:08,544 - Waiting for available worker on master.
+2026-12-05 19:12:09,550 - Waiting for available worker on master.
+2026-12-05 19:12:10,560 - Waiting for available worker on master.
+2026-12-05 19:12:11,573 - Waiting for available worker on master.
+2026-12-05 19:12:12,094 - Finished execution of experiment 23
+2026-12-05 19:12:12,094 - Return code of the experiment was 0
+2026-12-05 19:12:12,094 - Worker finished execution of experiment 23 with return code 0
+2026-12-05 19:12:12,094 - Master received finished experiment 23
+2026-12-05 19:12:12,094 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:12:12,094 - Experiment 23 finished with return code 0 and it was not cancelled.
+2026-12-05 19:12:12,567 - Master sending experiment 24 to worker
+2026-12-05 19:12:12,567 - Worker to execute experiment 24
+2026-12-05 19:12:12,567 - # Starting execution of experiment 24
+2026-12-05 19:12:12,567 - # Executing exp 24: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 8 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --max-pass 52
+2026-12-05 19:12:12,576 - Waiting for available worker on master.
+2026-12-05 19:12:13,576 - Waiting for available worker on master.
+2026-12-05 19:12:14,579 - Waiting for available worker on master.
+2026-12-05 19:12:15,583 - Waiting for available worker on master.
+2026-12-05 19:12:16,586 - Waiting for available worker on master.
+2026-12-05 19:12:17,592 - Waiting for available worker on master.
+2026-12-05 19:12:18,597 - Waiting for available worker on master.
+2026-12-05 19:12:19,608 - Waiting for available worker on master.
+2026-12-05 19:12:19,655 - Finished execution of experiment 24
+2026-12-05 19:12:19,655 - Return code of the experiment was 0
+2026-12-05 19:12:19,655 - Worker finished execution of experiment 24 with return code 0
+2026-12-05 19:12:19,655 - Master received finished experiment 24
+2026-12-05 19:12:19,655 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:12:19,655 - Experiment 24 finished with return code 0 and it was not cancelled.
+2026-12-05 19:12:19,665 - Submitting experiments with ids [25, 26, 27] to queue 1
+2026-12-05 19:12:20,617 - Master sending experiment 25 to worker
+2026-12-05 19:12:20,617 - Worker to execute experiment 25
+2026-12-05 19:12:20,617 - # Starting execution of experiment 25
+2026-12-05 19:12:20,617 - # Executing exp 25: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 9 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --max-pass 48
+2026-12-05 19:12:20,629 - Waiting for available worker on master.
+2026-12-05 19:12:21,642 - Waiting for available worker on master.
+2026-12-05 19:12:22,652 - Waiting for available worker on master.
+2026-12-05 19:12:23,663 - Waiting for available worker on master.
+2026-12-05 19:12:24,670 - Waiting for available worker on master.
+2026-12-05 19:12:25,679 - Waiting for available worker on master.
+2026-12-05 19:12:26,683 - Waiting for available worker on master.
+2026-12-05 19:12:27,685 - Waiting for available worker on master.
+2026-12-05 19:12:27,949 - Finished execution of experiment 25
+2026-12-05 19:12:27,949 - Return code of the experiment was 0
+2026-12-05 19:12:27,950 - Worker finished execution of experiment 25 with return code 0
+2026-12-05 19:12:27,950 - Master received finished experiment 25
+2026-12-05 19:12:27,950 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:12:27,950 - Experiment 25 finished with return code 0 and it was not cancelled.
+2026-12-05 19:12:28,695 - Master sending experiment 26 to worker
+2026-12-05 19:12:28,695 - Worker to execute experiment 26
+2026-12-05 19:12:28,695 - # Starting execution of experiment 26
+2026-12-05 19:12:28,695 - # Executing exp 26: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 9 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --max-pass 48
+2026-12-05 19:12:28,703 - Waiting for available worker on master.
+2026-12-05 19:12:29,718 - Waiting for available worker on master.
+2026-12-05 19:12:30,730 - Waiting for available worker on master.
+2026-12-05 19:12:31,744 - Waiting for available worker on master.
+2026-12-05 19:12:32,749 - Waiting for available worker on master.
+2026-12-05 19:12:33,752 - Waiting for available worker on master.
+2026-12-05 19:12:34,760 - Waiting for available worker on master.
+2026-12-05 19:12:35,218 - Finished execution of experiment 26
+2026-12-05 19:12:35,218 - Return code of the experiment was 0
+2026-12-05 19:12:35,218 - Worker finished execution of experiment 26 with return code 0
+2026-12-05 19:12:35,218 - Master received finished experiment 26
+2026-12-05 19:12:35,218 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:12:35,218 - Experiment 26 finished with return code 0 and it was not cancelled.
+2026-12-05 19:12:35,753 - Master sending experiment 27 to worker
+2026-12-05 19:12:35,753 - Worker to execute experiment 27
+2026-12-05 19:12:35,753 - # Starting execution of experiment 27
+2026-12-05 19:12:35,753 - # Executing exp 27: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 9 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --max-pass 48
+2026-12-05 19:12:35,760 - Waiting for available worker on master.
+2026-12-05 19:12:36,772 - Waiting for available worker on master.
+2026-12-05 19:12:37,782 - Waiting for available worker on master.
+2026-12-05 19:12:38,792 - Waiting for available worker on master.
+2026-12-05 19:12:39,802 - Waiting for available worker on master.
+2026-12-05 19:12:40,810 - Waiting for available worker on master.
+2026-12-05 19:12:41,816 - Waiting for available worker on master.
+2026-12-05 19:12:42,784 - Finished execution of experiment 27
+2026-12-05 19:12:42,784 - Return code of the experiment was 0
+2026-12-05 19:12:42,784 - Worker finished execution of experiment 27 with return code 0
+2026-12-05 19:12:42,784 - Master received finished experiment 27
+2026-12-05 19:12:42,784 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:12:42,784 - Experiment 27 finished with return code 0 and it was not cancelled.
+2026-12-05 19:12:42,794 - Submitting experiments with ids [28, 29, 30] to queue 1
+2026-12-05 19:12:42,825 - Master sending experiment 28 to worker
+2026-12-05 19:12:42,825 - Worker to execute experiment 28
+2026-12-05 19:12:42,825 - # Starting execution of experiment 28
+2026-12-05 19:12:42,825 - # Executing exp 28: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 10 1 242621 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat  --max-pass 58
+2026-12-05 19:12:42,835 - Waiting for available worker on master.
+2026-12-05 19:12:43,851 - Waiting for available worker on master.
+2026-12-05 19:12:44,862 - Waiting for available worker on master.
+2026-12-05 19:12:45,870 - Waiting for available worker on master.
+2026-12-05 19:12:46,878 - Waiting for available worker on master.
+2026-12-05 19:12:47,888 - Waiting for available worker on master.
+2026-12-05 19:12:48,892 - Waiting for available worker on master.
+2026-12-05 19:12:49,896 - Waiting for available worker on master.
+2026-12-05 19:12:50,199 - Finished execution of experiment 28
+2026-12-05 19:12:50,199 - Return code of the experiment was 0
+2026-12-05 19:12:50,199 - Worker finished execution of experiment 28 with return code 0
+2026-12-05 19:12:50,199 - Master received finished experiment 28
+2026-12-05 19:12:50,199 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:12:50,199 - Experiment 28 finished with return code 0 and it was not cancelled.
+2026-12-05 19:12:50,902 - Master sending experiment 29 to worker
+2026-12-05 19:12:50,902 - Worker to execute experiment 29
+2026-12-05 19:12:50,902 - # Starting execution of experiment 29
+2026-12-05 19:12:50,902 - # Executing exp 29: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 10 2 6842516 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat  --max-pass 58
+2026-12-05 19:12:50,909 - Waiting for available worker on master.
+2026-12-05 19:12:51,911 - Waiting for available worker on master.
+2026-12-05 19:12:52,918 - Waiting for available worker on master.
+2026-12-05 19:12:53,928 - Waiting for available worker on master.
+2026-12-05 19:12:54,930 - Waiting for available worker on master.
+2026-12-05 19:12:55,942 - Waiting for available worker on master.
+2026-12-05 19:12:56,953 - Waiting for available worker on master.
+2026-12-05 19:12:57,533 - Finished execution of experiment 29
+2026-12-05 19:12:57,533 - Return code of the experiment was 0
+2026-12-05 19:12:57,533 - Worker finished execution of experiment 29 with return code 0
+2026-12-05 19:12:57,533 - Master received finished experiment 29
+2026-12-05 19:12:57,533 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:12:57,533 - Experiment 29 finished with return code 0 and it was not cancelled.
+2026-12-05 19:12:57,967 - Master sending experiment 30 to worker
+2026-12-05 19:12:57,967 - Worker to execute experiment 30
+2026-12-05 19:12:57,967 - # Starting execution of experiment 30
+2026-12-05 19:12:57,967 - # Executing exp 30: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat 10 3 380812 C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat  --max-pass 58
+2026-12-05 19:12:57,977 - Waiting for available worker on master.
+2026-12-05 19:12:58,992 - Waiting for available worker on master.
+2026-12-05 19:12:59,995 - Waiting for available worker on master.
+2026-12-05 19:13:01,000 - Waiting for available worker on master.
+2026-12-05 19:13:02,010 - Waiting for available worker on master.
+2026-12-05 19:13:03,015 - Waiting for available worker on master.
+2026-12-05 19:13:04,018 - Waiting for available worker on master.
+2026-12-05 19:13:04,906 - Finished execution of experiment 30
+2026-12-05 19:13:04,906 - Return code of the experiment was 0
+2026-12-05 19:13:04,906 - Worker finished execution of experiment 30 with return code 0
+2026-12-05 19:13:04,906 - Master received finished experiment 30
+2026-12-05 19:13:04,906 - The experiment was not cancelled. The target runner had to retry 0 times. The last return code was 0
+2026-12-05 19:13:04,906 - Experiment 30 finished with return code 0 and it was not cancelled.
+2026-12-05 19:13:04,919 - Submitting experiments with ids [31, 32, 33] to queue 1
+2026-12-05 19:13:04,919 - Cancelling scheduled experiment 31 (configuration 11).
+2026-12-05 19:13:04,920 - Cancelling scheduled experiment 32 (configuration 11).
+2026-12-05 19:13:04,920 - Cancelling scheduled experiment 33 (configuration 11).
+2026-12-05 19:13:04,920 - [<crace.containers.configurations.ConfigurationEntry object at 0x000001857FEFEB40>]
+2026-12-05 19:13:04,920 - The ExperimentPool is closed.

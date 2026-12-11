@@ -1,0 +1,55 @@
+{
+  "schema": "cal_tuned_params_v1",
+  "tool": "crace 1.4.1",
+  "objective": "D + 20*F",
+  "source": "final best configuration per algorithm from formal crace stdout",
+  "algorithms": {
+    "alns": {
+      "status": "DONE",
+      "params": {
+        "iterations": "459",
+        "destroy_size": "0.2808"
+      },
+      "elite_mean_objective": 1682.66667,
+      "experiments_used": 80,
+      "boundary_hits": [],
+      "note": ""
+    },
+    "ga": {
+      "status": "DONE",
+      "params": {
+        "iterations": "340",
+        "pop": "29",
+        "pc": "0.6925",
+        "pm": "0.1967",
+        "penalty": "4243545.7208"
+      },
+      "elite_mean_objective": 1727.6,
+      "experiments_used": 40,
+      "boundary_hits": [],
+      "note": ""
+    },
+    "dqn": {
+      "status": "DONE",
+      "params": {
+        "episodes": "268",
+        "gamma": "0.9119",
+        "epsilon_decay": "0.9932"
+      },
+      "elite_mean_objective": 1625.75,
+      "experiments_used": 40,
+      "boundary_hits": [],
+      "note": ""
+    },
+    "ppo": {
+      "status": "DONE",
+      "params": {
+        "max_pass": "57"
+      },
+      "elite_mean_objective": 333334364.66667,
+      "experiments_used": 30,
+      "boundary_hits": [],
+      "note": "WEAK EVIDENCE: elite mean ~3.33e8 is dominated by the 1e9 hard-metric penalty (C21 residual on the instances where the elite was evaluated). Across all 30 trials, 20 returned real objectives (1538-1556) and 10 were capped, so the search had partial signal. max_pass=57 is the nominal crace elite but its reported mean is not a clean objective; do not quote the 3.33e8 mean as a tuned quality value."
+    }
+  }
+}

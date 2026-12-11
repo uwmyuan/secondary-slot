@@ -1,0 +1,4 @@
+{"type": "update", "n_all_updating": 1, "idx_updating": 1, "last_config_id": 3, "used_budget": 6, "best_so_far": 1, "best_mean_so_far": 333334364.6666667, "elites": [1], "alive_model_ids": [0, 1], "end_time": 1796469003.394445}
+{"type": "update", "n_all_updating": 2, "idx_updating": 2, "last_config_id": 5, "used_budget": 12, "best_so_far": 1, "best_mean_so_far": 333334364.6666667, "elites": [1], "alive_model_ids": [1, 2], "end_time": 1796469049.0088654}
+{"type": "update", "n_all_updating": 3, "idx_updating": 3, "last_config_id": 7, "used_budget": 18, "best_so_far": 1, "best_mean_so_far": 333334364.6666667, "elites": [1], "alive_model_ids": [2, 3], "end_time": 1796469095.127295}
+{"type": "update", "n_all_updating": 4, "idx_updating": 4, "last_config_id": 9, "used_budget": 24, "best_so_far": 1, "best_mean_so_far": 333334364.6666667, "elites": [1], "alive_model_ids": [3, 4], "end_time": 1796469139.6551502}

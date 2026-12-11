@@ -1,0 +1,31 @@
+{
+  "run_id": "CALPROBE__ppo__CAL-S01__s000__20261205T104801Z__v1",
+  "phase": "CALPROBE",
+  "algo": "ppo",
+  "instance": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\02_instances\\calibration\\CAL-S01.dat",
+  "instance_sha256": "ab7263b0abdc7649eeecba8495d873503b982555aee40b8264250725b1a05d61",
+  "seed": 0,
+  "params": {
+    "iterations": null,
+    "episodes": null,
+    "pop": null,
+    "no_gurobi": null,
+    "src_result": null,
+    "ls_f_weight": null,
+    "ls_hard_penalty": null,
+    "exact_model": null,
+    "solver_time_fraction": null,
+    "cplex_threads": null,
+    "budget_sec": 0.0
+  },
+  "python": "C:\\ProgramData\\anaconda3\\python.exe",
+  "code_version": "ppo_v1_patched",
+  "started_at": "2026-12-05T10:48:01Z",
+  "ended_at": "2026-12-05T10:48:04Z",
+  "exit_code": 0,
+  "status": "DONE",
+  "command": "C:\\ProgramData\\anaconda3\\python.exe C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\01_code\\ppo_v1_patched\\run_ppo_seed.py --data C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\02_instances\\calibration\\CAL-S01.dat --seed 0 --out-root C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\04_runs\\CALPROBE__ppo__CAL-S01__s000__20261205T104801Z__v1",
+  "cwd": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\04_runs\\CALPROBE__ppo__CAL-S01__s000__20261205T104801Z__v1",
+  "elapsed_sec": 2.162,
+  "report": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\04_runs\\CALPROBE__ppo__CAL-S01__s000__20261205T104801Z__v1\\result\\ppo_result.txt"
+}

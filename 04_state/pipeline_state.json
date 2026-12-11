@@ -1,0 +1,24 @@
+{
+  "runs": {
+    "CALPROBE__alns__CAL-S01__s000": {
+      "run_id": "CALPROBE__alns__CAL-S01__s000__20261205T104745Z__v1",
+      "status": "DONE",
+      "updated_at": "2026-12-05T10:47:47Z"
+    },
+    "CALPROBE__ga__CAL-S01__s000": {
+      "run_id": "CALPROBE__ga__CAL-S01__s000__20261205T104747Z__v1",
+      "status": "DONE",
+      "updated_at": "2026-12-05T10:47:56Z"
+    },
+    "CALPROBE__dqn__CAL-S01__s000": {
+      "run_id": "CALPROBE__dqn__CAL-S01__s000__20261205T104756Z__v1",
+      "status": "DONE",
+      "updated_at": "2026-12-05T10:48:01Z"
+    },
+    "CALPROBE__ppo__CAL-S01__s000": {
+      "run_id": "CALPROBE__ppo__CAL-S01__s000__20261205T104801Z__v1",
+      "status": "DONE",
+      "updated_at": "2026-12-05T10:48:04Z"
+    }
+  }
+}

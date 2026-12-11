@@ -1,0 +1,4 @@
+
+=== RUN 2026-12-05T10:48:01Z ===
+CMD: C:\ProgramData\anaconda3\python.exe C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\01_code\ppo_v1_patched\run_ppo_seed.py --data C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat --seed 0 --out-root C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\04_runs\CALPROBE__ppo__CAL-S01__s000__20261205T104801Z__v1
+seed=0 D=1614.0 F=6 feasible=False -> C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\04_runs\CALPROBE__ppo__CAL-S01__s000__20261205T104801Z__v1\result

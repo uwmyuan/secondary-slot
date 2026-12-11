@@ -1,0 +1,32 @@
+{
+  "run_id": "EQFINAL__ga__TEST-M04__s022__20261209T065703Z__v1",
+  "phase": "EQFINAL",
+  "algo": "ga",
+  "instance": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\02_instances\\test\\TEST-M04.dat",
+  "instance_sha256": "c458157c834e4f4cb2994fffe0d2d08db3dbe209467894715ba9bf7b36ac6561",
+  "seed": 22,
+  "params": {
+    "iterations": 2000,
+    "episodes": null,
+    "pop": 80,
+    "no_gurobi": null,
+    "src_result": null,
+    "ls_f_weight": null,
+    "ls_hard_penalty": null,
+    "exact_model": null,
+    "solver_time_fraction": null,
+    "cplex_threads": null,
+    "time_limit_sec": 60.0,
+    "budget_sec": 90.0
+  },
+  "python": "C:\\ProgramData\\anaconda3\\python.exe",
+  "code_version": "ga_v1_patched",
+  "started_at": "2026-12-09T06:57:03Z",
+  "ended_at": "2026-12-09T06:58:19Z",
+  "exit_code": 0,
+  "status": "DONE",
+  "command": "C:\\ProgramData\\anaconda3\\python.exe C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\01_code\\ga_v1_patched\\main.py --data C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\02_instances\\test\\TEST-M04.dat --iterations 2000 --pop 80 --seed 22 --time-limit 60.0",
+  "cwd": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\04_runs\\EQFINAL__ga__TEST-M04__s022__20261209T065703Z__v1",
+  "elapsed_sec": 75.455,
+  "report": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\04_runs\\EQFINAL__ga__TEST-M04__s022__20261209T065703Z__v1\\results\\20261209_145818\\ga_result.txt"
+}

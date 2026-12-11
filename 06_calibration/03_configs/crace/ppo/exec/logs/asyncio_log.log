@@ -1,0 +1,5 @@
+2026-12-05 19:09:17,119 - Using proactor: IocpProactor
+2026-12-05 19:09:17,131 - Ensured asynchronous_race future
+2026-12-05 19:13:04,920 - asynchronous_race future is complete
+2026-12-05 19:13:04,920 - Requesting stop of execution
+2026-12-05 19:13:05,923 - Execution stopped

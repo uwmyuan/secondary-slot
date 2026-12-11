@@ -1,0 +1,2 @@
+{"0": {"iterations": {"name": "iterations", "type": "i", "sd": 0.5, "domain": [200, 800]}, "destroy_size": {"name": "destroy_size", "type": "r", "sd": 0.5, "domain": [0.1, 0.5], "digits": 4}}}
+{}

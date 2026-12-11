@@ -1,0 +1,14 @@
+{
+  "run_id": "EQFINAL__ga__TEST-L01__s004__20261209T070131Z__v1",
+  "key": "EQFINAL__ga__TEST-L01__s004",
+  "status": "TIMEOUT",
+  "elapsed_sec": 90.155,
+  "report": null,
+  "D": null,
+  "F": null,
+  "feasible": null,
+  "total_violations": null,
+  "six_metrics": {},
+  "verify_note": "未找到结果报告。",
+  "verified_at": "2026-12-09T07:03:01Z"
+}

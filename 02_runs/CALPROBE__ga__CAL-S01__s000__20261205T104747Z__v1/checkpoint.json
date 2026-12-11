@@ -1,0 +1,15 @@
+{
+  "run_id": "CALPROBE__ga__CAL-S01__s000__20261205T104747Z__v1",
+  "completed_units": [
+    "CALPROBE__ga__CAL-S01__s000"
+  ],
+  "pending_units": [],
+  "elapsed_sec": 9.167,
+  "last_checkpoint_at": "2026-12-05T10:47:56Z",
+  "rng_state": {
+    "python": null,
+    "numpy": null,
+    "torch": null
+  },
+  "note": "最小恢复单元为 (算法, 实例, seed)；种子固定，中断后以相同种子重启该单元。"
+}

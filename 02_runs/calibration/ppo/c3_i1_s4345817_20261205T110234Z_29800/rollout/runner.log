@@ -1,0 +1,3 @@
+seed=4345817 D=1638.0 F=4 feasible=False -> C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\04_runs\calibration\ppo\c3_i1_s4345817_20261205T110234Z_29800\rollout\result
+CMD: C:\ProgramData\anaconda3\python.exe C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\01_code\ppo_v1_patched\run_ppo_seed.py --data C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat --seed 4345817 --out-root C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\04_runs\calibration\ppo\c3_i1_s4345817_20261205T110234Z_29800\rollout
+

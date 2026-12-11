@@ -1,0 +1,4 @@
+baseline,both_feasible,ppo_only,baseline_only,neither,test,p_raw,p_holm,significant_at_0.05
+alns,240,60,0,0,mcnemar_exact,1.734723475976807e-18,1.734723475976807e-18,True
+ga,0,300,0,0,mcnemar_exact,9.818186930595453e-91,2.945456079178636e-90,True
+dqn,2,298,0,0,mcnemar_exact,3.9272747722381812e-90,7.854549544476363e-90,True

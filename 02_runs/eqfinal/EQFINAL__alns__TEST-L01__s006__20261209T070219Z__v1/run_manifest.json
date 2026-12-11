@@ -1,0 +1,32 @@
+{
+  "run_id": "EQFINAL__alns__TEST-L01__s006__20261209T070219Z__v1",
+  "phase": "EQFINAL",
+  "algo": "alns",
+  "instance": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\02_instances\\test\\TEST-L01.dat",
+  "instance_sha256": "098521e2c5afb3d43bf1d14dc6c676a84334aab0e711468acb0d47f50ee2456c",
+  "seed": 6,
+  "params": {
+    "iterations": 20000,
+    "episodes": null,
+    "pop": null,
+    "no_gurobi": true,
+    "src_result": null,
+    "ls_f_weight": null,
+    "ls_hard_penalty": null,
+    "exact_model": null,
+    "solver_time_fraction": null,
+    "cplex_threads": null,
+    "time_limit_sec": 60.0,
+    "budget_sec": 90.0
+  },
+  "python": "C:\\ProgramData\\anaconda3\\python.exe",
+  "code_version": "alns_v1_patched",
+  "started_at": "2026-12-09T07:02:19Z",
+  "ended_at": "2026-12-09T07:03:26Z",
+  "exit_code": 0,
+  "status": "DONE",
+  "command": "C:\\ProgramData\\anaconda3\\python.exe C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\01_code\\alns_v1_patched\\main.py --data C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\02_instances\\test\\TEST-L01.dat --iterations 20000 --time-limit 60.0 --no_gurobi",
+  "cwd": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\04_runs\\EQFINAL__alns__TEST-L01__s006__20261209T070219Z__v1",
+  "elapsed_sec": 66.549,
+  "report": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\04_runs\\EQFINAL__alns__TEST-L01__s006__20261209T070219Z__v1\\results\\20261209_150326\\alns_result.txt"
+}

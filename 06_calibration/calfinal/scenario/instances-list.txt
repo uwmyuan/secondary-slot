@@ -1,0 +1,7 @@
+## CALFINAL calibration instances (absolute paths, trainInstancesDir empty).
+## Same three CAL instances as CAL/CALFIX; hashes in 02_instances/calibration/INSTANCE_MANIFEST.csv.
+## Format: <instance path> [instance-specific args]
+
+C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat
+C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S02.dat
+C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S03.dat

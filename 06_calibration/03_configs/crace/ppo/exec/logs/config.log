@@ -1,0 +1,12 @@
+configuration_id,parent_id,model_id,max_pass,cmd,is_alive
+1,0,0,57, --max-pass 57,True
+2,0,0,59, --max-pass 59,True
+3,1,0,42, --max-pass 42,True
+4,1,1,22, --max-pass 22,True
+5,1,1,89, --max-pass 89,True
+6,1,2,63, --max-pass 63,True
+7,1,2,50, --max-pass 50,True
+8,1,3,52, --max-pass 52,True
+9,1,3,48, --max-pass 48,True
+10,1,4,58, --max-pass 58,True
+11,1,4,56, --max-pass 56,True

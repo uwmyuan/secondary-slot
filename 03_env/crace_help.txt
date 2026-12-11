@@ -1,0 +1,664 @@
+#---------------------------------------------------------------------------------------------------
+# crace: Continuous Racing for Automatic Algorithm Configuration
+# Version: 1.4.1
+# Copyright (c) 2026 crace developers
+#
+# Authors: 
+#   Leslie Pérez Cáceres
+#   Jonas Kuckling
+#   Pablo Contreras
+#   Yunshuang Xiao
+#   Thomas Stützle
+#
+# Contributors: 
+#   Manuel López-Ibáñez
+#
+# Contact:
+#   crace developers (race.autoconfig@gmail.com)
+#
+# Check more details at https://race-autoconfig.github.io/crace/ 
+# 
+# This is free software: you can redistribute it and/or modify it under the terms of the GNU General
+# Public License as published by the Free Software Foundation, either version 3 of the License, or (at
+# your option) any later version.
+# 
+# This is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the
+# implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public
+# License for more details.
+# 
+# crace builds upon previous code from the irace package:
+#   irace: An implementation in R of (Elitist) Iterated Racing
+#   Copyright (c) 2010-2025 Manuel Lopez-Ibanez
+#
+# installed at: C:\ProgramData\anaconda3\Lib\site-packages
+#---------------------------------------------------------------------------------------------------
+
+  ======================================= UTILITY OPTIONS ========================================
+
+[1m# Name:[0m help
+  [1mLong:[0m --help
+  [1mShort:[0m -h
+  [1mDefault:[0m False
+  [1mDescription:[0m Show the information of crace options.
+  [1mVignettes:[0m Show the list of command-line options of crace.
+    1. brief information when call with [1m-h[0m and
+    2. detail information when call with [1m--help[0m.
+    3. more details when call [1m--man [option][0m.
+
+[1m# Name:[0m man
+  [1mLong:[0m --man
+  [1mShort:[0m -m
+  [1mDomain:[0m None
+  [1mDefault:[0m None
+  [1mDescription:[0m Show details of the selected option.
+  [1mVignettes:[0m Show details of the selected option. call with [1mpython crace --man [option][0m.
+
+[1m# Name:[0m version
+  [1mLong:[0m --version
+  [1mShort:[0m -v
+  [1mDefault:[0m False
+  [1mDescription:[0m Show crace package version.
+  [1mVignettes:[0m Show the version of crace.
+    1. brief information when call with [1m-v[0m and
+    2. detail information when call with [1m--version[0m.
+
+[1m# Name:[0m doc
+  [1mLong:[0m doc
+  [1mShort:[0m None
+  [1mDefault:[0m False
+  [1mDescription:[0m Open the user guide. This command must be the first argument.
+  [1mVignettes:[0m Open the user guide of crace. This command must be the first argument.
+
+[1m# Name:[0m guide
+  [1mLong:[0m guide
+  [1mShort:[0m None
+  [1mDefault:[0m False
+  [1mDescription:[0m Open the user guide. This command must be the first argument.
+  [1mVignettes:[0m Open the user guide of crace. This command must be the first argument.
+
+[1m# Name:[0m examples
+  [1mLong:[0m examples
+  [1mShort:[0m None
+  [1mDefault:[0m False
+  [1mDescription:[0m Open examples folder. This command must be the first argument.
+  [1mVignettes:[0m Open examples folder. This command must be the first argument.
+
+[1m# Name:[0m templates
+  [1mLong:[0m templates
+  [1mShort:[0m None
+  [1mDefault:[0m False
+  [1mDescription:[0m Open templates folder. This command must be the first argument.
+  [1mVignettes:[0m Open templates folder. This command must be the first argument.
+
+[1m# Name:[0m info
+  [1mLong:[0m info
+  [1mShort:[0m None
+  [1mDefault:[0m False
+  [1mDescription:[0m Print crace information. This command must be the first argument.
+  [1mVignettes:[0m Print crace information. This command must be the first argument.
+
+[1m# Name:[0m about
+  [1mLong:[0m about
+  [1mShort:[0m None
+  [1mDefault:[0m False
+  [1mDescription:[0m Print crace information. This command must be the first argument.
+  [1mVignettes:[0m Print crace information. This command must be the first argument.
+
+[1m# Name:[0m which
+  [1mLong:[0m which
+  [1mShort:[0m None
+  [1mDefault:[0m False
+  [1mDescription:[0m Open crace root folder. This command must be the first argument.
+  [1mVignettes:[0m Open crace root folder. This command must be the first argument.
+
+[1m# Name:[0m where
+  [1mLong:[0m where
+  [1mShort:[0m None
+  [1mDefault:[0m False
+  [1mDescription:[0m Open crace root folder. This command must be the first argument.
+  [1mVignettes:[0m Open crace root folder. This command must be the first argument.
+
+[1m# Name:[0m whereami
+  [1mLong:[0m whereami
+  [1mShort:[0m None
+  [1mDefault:[0m False
+  [1mDescription:[0m Open crace root folder. This command must be the first argument.
+  [1mVignettes:[0m Open crace root folder. This command must be the first argument.
+
+[1m# Name:[0m path
+  [1mLong:[0m path
+  [1mShort:[0m None
+  [1mDefault:[0m False
+  [1mDescription:[0m Open crace root folder. This command must be the first argument.
+  [1mVignettes:[0m Open crace root folder. This command must be the first argument.
+
+[1m# Name:[0m craceParallel
+  [1mLong:[0m parallel
+  [1mShort:[0m None
+  [1mDefault:[0m False
+  [1mDescription:[0m Execute parallel crace runs. This command must be the first argument.
+  [1mVignettes:[0m Execute parallel crace runs. This command must be the first argument.
+
+  [1mNOTE:[0m Arguments are separated by '--': arguments before '--' configure parallel crace runs, while
+  arguments after '--' are forwarded to crace.
+
+  [1mSupport arguments:[0m
+    -h, --help: show this help message and exit.
+    -n, --repetitions: The number of parallel crace runs.
+    -p, --exec-dir: The directory path for saving the parallel crace results.
+    -t, --expname: The prefix of the folder name to save the parallel crace results.
+    -s, --seeds: A list of seeds used for parallel crace.
+
+
+  ======================================= GENERAL OPTIONS ========================================
+
+[1m# Name:[0m check
+  [1mLong:[0m --check
+  [1mShort:[0m -c
+  [1mDefault:[0m False
+  [1mDescription:[0m Check the provided scenario files.
+  [1mVignettes:[0m Check if the scenario and parameter definitions are correct and test the execution of
+  the target algorithm [1m3[0m times on one training instance and one test instance (if provided),
+  respectively. See ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=11\<User Guide: sec:step>]8;;\ for more details.
+
+[1m# Name:[0m onlytest
+  [1mLong:[0m --only-test
+  [1mShort:[0m -o
+  [1mDefault:[0m False
+  [1mDescription:[0m Only test the configurations given in the file passed as argument.
+  [1mVignettes:[0m Run the configurations contained in the file provided (with option [4mconfigurationsFile[0m)
+  as argument on the test instances. See ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=32\<User Guide: sec:testing>]8;;\ for more details.
+
+[1m# Name:[0m initialize
+  [1mLong:[0m --init
+  [1mShort:[0m None
+  [1mDefault:[0m False
+  [1mDescription:[0m Initialize the tuning directory with template scenario files.
+  [1mVignettes:[0m Initialize the tuning directory with template scenario files. With this option, two
+  scenarios and some script files are copied to current folder.
+
+[1m# Name:[0m readlogs
+  [1mLong:[0m --read
+  [1mShort:[0m None
+  [1mDefault:[0m None
+  [1mDescription:[0m Read data from log files of previous run.
+  [1mVignettes:[0m Read data from log files of previous run and return a craceReaults object, which
+  includes objects CraceOptions, Parameters, Configurations, Instances, Models and Experiments.
+
+[1m# Name:[0m debugLevel
+  [1mLong:[0m --debug-level
+  [1mShort:[0m -d
+  [1mDomain:[0m [0, 5]
+  [1mDefault:[0m 0
+  [1mDescription:[0m Debug level of the output of crace.
+  [1mVignettes:[0m Level of information to display in the text output of crace. A value of 0 silences all
+  debug messages. Higher values provide more verbose debug messages. See ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=36\<User Guide: sec:output
+  text>]8;;\ for more details.
+
+[1m# Name:[0m logLevel
+  [1mLong:[0m --log-level
+  [1mShort:[0m -l
+  [1mDomain:[0m [0, 5]
+  [1mDefault:[0m 0
+  [1mDescription:[0m Log level for generating log files.
+  [1mVignettes:[0m Log level for generating log files.
+    0: only necessary files for the recovering and plots are included.
+    1: plus execution_log and race_log files.
+    2: plus race file.
+    4: plus mpi log files.
+    5: all files.
+
+[1m# Name:[0m execDir
+  [1mLong:[0m --exec-dir
+  [1mShort:[0m -e
+  [1mDefault:[0m c:\Users\admin\WorkBuddy\container
+  [1mDescription:[0m Directory where the programs will be run.
+  [1mVignettes:[0m Directory where the target algorithm executions will be performed. The default
+  execution directory is the current directory. [1mNotice[0m: The execution directory must exist before
+  executing crace, it will not be created automatically.
+
+[1m# Name:[0m logDir
+  [1mLong:[0m --log-dir
+  [1mShort:[0m None
+  [1mDefault:[0m c:\Users\admin\WorkBuddy\container\race_log
+  [1mDescription:[0m Directory to save tuning results as plain text files.
+  [1mVignettes:[0m Directory to save tuning results as plain text files. The provided path must be either
+  an absolute path or relative to option [4mexecDir[0m. See ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=36\<User Guide: sec:logs>]8;;\ for details on the
+  format of the plain text files.
+
+[1m# Name:[0m seed
+  [1mLong:[0m --seed
+  [1mShort:[0m None
+  [1mDomain:[0m [1, 99999999999]
+  [1mDefault:[0m None
+  [1mDescription:[0m Seed of the random number for generator.
+  [1mVignettes:[0m Seed to initiallize the random number generator. The seed must be a positive integer.
+  If the seed is ""or NULL, a random seed will be generated.
+
+
+  ======================================= SCENARIO OPTIONS =======================================
+
+[1m# Name:[0m scenarioFile
+  [1mLong:[0m --scenario
+  [1mShort:[0m -s
+  [1mDefault:[0m c:\Users\admin\WorkBuddy\container\scenario.txt
+  [1mDescription:[0m File that describes crace options for the target algorithm.
+  [1mVignettes:[0m File that contains the scenario setup and other crace options. All options listed in
+  this section can be included in this file. Relative file-system paths specified in the scenario
+  file are relative to the scenario file itself. See $CRACEHOME/inst/templates/ for an example.
+
+[1m# Name:[0m parameterFile
+  [1mLong:[0m --parameter-file
+  [1mShort:[0m -p
+  [1mDefault:[0m c:\Users\admin\WorkBuddy\container\parameters.txt
+  [1mDescription:[0m File that describes parameters of the target algorithm.
+  [1mVignettes:[0m File that contains the description of the parameters of the target algorithm. See ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=16\<User
+  Guide: sec:parameters file>]8;;\ for more details.
+
+[1m# Name:[0m configurationsFile
+  [1mLong:[0m --configurations-file
+  [1mShort:[0m -i
+  [1mDefault:[0m None
+  [1mDescription:[0m File that describes configurations for initialization or testing.
+  [1mVignettes:[0m File containing a table of initial configurations. If empty or NULL, all initial
+  configurations will be sampled ramdonly. The provided configurations must not violate the
+  constraints described in option [4mparameterFile[0m and [4mforbiddenFile[0m. See ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=23\<User Guide: sec:initial>]8;;\ for
+  more details.
+
+[1m# Name:[0m forbiddenFile
+  [1mLong:[0m --forbidden-file
+  [1mShort:[0m -f
+  [1mDefault:[0m None
+  [1mDescription:[0m File that describes logical expressions to forbid configurations.
+  [1mVignettes:[0m File containing a list of logical expressions that cannot be true for any evaluated
+  configuration. If empty or NULL, no forbidden configurations are considered. See ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=15\<User Guide:
+  sec:forbidden>]8;;\ for more details.
+
+[1m# Name:[0m targetRunner
+  [1mLong:[0m --target-runner
+  [1mShort:[0m -t
+  [1mDefault:[0m c:\Users\admin\WorkBuddy\container\target-runner
+  [1mDescription:[0m Script file for executing the target algorithm.
+  [1mVignettes:[0m Script file that evaluates a configuration of the target algorithm on a particular
+  instance. See ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=19\<User Guide: sec:runner>]8;;\ for more details.
+
+[1m# Name:[0m targetRunnerLauncher
+  [1mLong:[0m --target-runner-launcher
+  [1mShort:[0m None
+  [1mDefault:[0m None
+  [1mDescription:[0m An executable command line for executing the target algorithm.
+  [1mVignettes:[0m An executable command line that call a script file using specific executable software
+  for each configuration that executes the target algorithm on a particular instance, when
+  [4mtargetRunner[0m cannot be executed directly. See ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=19\<User Guide: sec:runner>]8;;\ for more details.
+
+[1m# Name:[0m targetRunnerRetries
+  [1mLong:[0m --target-runner-retries
+  [1mShort:[0m None
+  [1mDomain:[0m [0, 10]
+  [1mDefault:[0m 0
+  [1mDescription:[0m Number of retries for calling the target algorithm if failed.
+  [1mVignettes:[0m Number of times to retry a call of the target algorithm (provided by option
+  [4mtargetRunner[0m) if failed.
+
+
+  ====================================== INSTANCES OPTIONS =======================================
+
+[1m# Name:[0m trainInstancesDir
+  [1mLong:[0m --train-instances-dir
+  [1mShort:[0m None
+  [1mDefault:[0m c:\Users\admin\WorkBuddy\container\Instances
+  [1mDescription:[0m Directory where training instances are located.
+  [1mVignettes:[0m Directory where training instances are located; either absolute path or relative to
+  current directory. If no trainInstancesFiles is provided, all the files in trainInstancesDir will
+  be listed as instances. See ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf\<User Guide: sec:training>]8;;\ for more details.
+
+[1m# Name:[0m trainInstancesFile
+  [1mLong:[0m --train-instances-file
+  [1mShort:[0m None
+  [1mDefault:[0m None
+  [1mDescription:[0m File that describes training instances and optionally additional parameters.
+  [1mVignettes:[0m File that contains a list of instances and optionally additional parameters for them.
+  If trainInstancesDir is provided, crace will search for the files in this folder. The list of
+  instances in option [4mtrainInstancesFile[0m is interpreted as file-system paths relative to option
+  [4mtrainInstancesDir[0m. When using an absolute path or instances that are not files, set option
+  [4mtrainInstancesDir=""[0m. See ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=20\<User Guide: sec:training>]8;;\ for more details.
+
+[1m# Name:[0m testInstancesDir
+  [1mLong:[0m --test-instances-dir
+  [1mShort:[0m None
+  [1mDefault:[0m None
+  [1mDescription:[0m Directory where testing instances are located.
+  [1mVignettes:[0m Directory where testing instances are located, either absolute or relative to the
+  current directory. Instances provided for testing should be different from the training instances.
+  See ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=31\<User Guide: sec:testing>]8;;\.
+
+[1m# Name:[0m testInstancesFile
+  [1mLong:[0m --test-instances-file
+  [1mShort:[0m None
+  [1mDefault:[0m None
+  [1mDescription:[0m File that describes testing instances and optionally additional parameters.
+  [1mVignettes:[0m File that contains a list of test instances and optionally additional parameters for
+  them. The list of instances in option [4mtestInstancesFile[0m is interpreted as file-system paths
+  relative to option [4mtestInstancesDir[0m. When using an absolute path or instances that are not files,
+  set option [4mtestInstancesDir=""[0m. Instances provided for testing should be different from the
+  training instances.See ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=31\<User Guide: sec:tesing>]8;;\ for more details.
+
+
+  ======================================= RECOVERY OPTIONS =======================================
+
+[1m# Name:[0m recoveryDir
+  [1mLong:[0m --recovery-dir
+  [1mShort:[0m -r
+  [1mDefault:[0m None
+  [1mDescription:[0m Recover crace from previous log files.
+  [1mVignettes:[0m Previously saved crace log files that should be used to recover the execution of crace;
+  either absolute path or relative to the current directory. If empty or NULL, recovery is not
+  performed. For more details about recovery. See ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=33\<User Guide: sec:recovery>]8;;\ for more details.
+
+
+  ======================================== BUDGET OPTIONS ========================================
+
+[1m# Name:[0m maxExperiments
+  [1mLong:[0m --max-experiments
+  [1mShort:[0m -E
+  [1mDomain:[0m [0, 999999999]
+  [1mDefault:[0m 0
+  [1mDescription:[0m Maximum number of runs (invocations of the targetRunner).
+  [1mVignettes:[0m The maximum number of runs (invocations of the target algorithm that is provided by
+  option [4mtargetRunner[0m) that will be performed. It determines the maximum budget of experiments for
+  the tuning. See ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=26\<User Guide: sec:budget>]8;;\ for more details.
+
+[1m# Name:[0m maxTime
+  [1mLong:[0m --max-time
+  [1mShort:[0m -T
+  [1mDomain:[0m [0, 999999999]
+  [1mDefault:[0m 0
+  [1mDescription:[0m Maximum total execution time budget in seconds.
+  [1mVignettes:[0m The maximum total time in seconds for the runs of targetRunner that will be performed.
+  When option [4mmaxTime[0m is positive, the [4mtargetRunner[0m [1mmust[0m return the execution time as its second
+  output. See ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=26\<User Guide: sec:budget>]8;;\ for more details.
+
+
+  ===================================== ELIMINATION OPTIONS ======================================
+
+[1m# Name:[0m testType
+  [1mLong:[0m --test-type
+  [1mShort:[0m None
+  [1mDomain:[0m ['f-test', 'ftest', 'friedman', 't-test', 'ttest', 't-test-bonferroni', 't-test-bon',
+  't-test-holm']
+  [1mDefault:[0m None
+  [1mDescription:[0m Statistical test used for elimination.
+  [1mVignettes:[0m Specifies the statistical test used for elimination:
+    F-test: Friedman test.
+    t-test: pairwise t-tests with no correction.
+    t-test-bonferroni: t-test with Bonferroni's correction for multiple comparisons.
+    t-test-holm: t-test with Holm's correction for multiple comparisons.
+
+  We recommend to not use corrections for multiple comparisons because the test typically becomes
+  too strict and the search stagnates. The default setting of parameter testType is F-test unless
+  the option [4mcapping[0m is enabled in which case, the default setting is defined as adaptive-dom. See
+  ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=27\<User Guide: sec:stat test>]8;;\ for more details about choosing the statistical test most appropriate
+  for your scenario.
+
+[1m# Name:[0m domType
+  [1mLong:[0m --dom-type
+  [1mShort:[0m None
+  [1mDomain:[0m ['dom', 'dominance', 'adaptive-dom', 'adaptive-dominance']
+  [1mDefault:[0m None
+  [1mDescription:[0m Dominance test used for elimination.
+  [1mVignettes:[0m Specifies the dominance test used for elimination:
+    Dominance test: derived from capping.
+    Adaptive dominance test: derived from adaptive capping.
+
+  When option capping is enabled, its default value is adaptive dominance test. See ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=29\<User Guide:
+  sec:aggres test>]8;;\ for more details.
+
+[1m# Name:[0m firstTest
+  [1mLong:[0m --first-test
+  [1mShort:[0m None
+  [1mDomain:[0m [1, 100]
+  [1mDefault:[0m 0
+  [1mDescription:[0m Number of instances evaluated before the first elimination test.
+  [1mVignettes:[0m Specifies how many instances are evaluated before the first elimination test. The value
+  of option [4mfirstTest[0m must be a multiple of the value of option [4meachTest[0m. When option [4mcapping[0m is
+  enabled, the default value is [1m1[0m; while option [4mcapping[0m is disabled, the default value is [1m5[0m.
+
+[1m# Name:[0m eachTest
+  [1mLong:[0m --each-test
+  [1mShort:[0m None
+  [1mDomain:[0m [1, 100]
+  [1mDefault:[0m 1
+  [1mDescription:[0m Number of instances evaluated for each configuration between elimination tests.
+  [1mVignettes:[0m Specifies how many instances are evaluated for each configuration between elimination
+  tests.
+
+[1m# Name:[0m testExperimentSize
+  [1mLong:[0m --test-experiment-size
+  [1mShort:[0m None
+  [1mDomain:[0m [0, 999999999]
+  [1mDefault:[0m 0
+  [1mDescription:[0m Number of finished target executions should be included in one elimination test.
+  [1mVignettes:[0m Specifies the number of finished target executions should be included in one
+  elimination test. This option can decrease the frequency to call elimination test.The values [1m0[0m or
+  [1m1[0m mean to call elimination test when one target execution is finished. The greater number, the
+  lower frequency to call test.
+
+[1m# Name:[0m confidence
+  [1mLong:[0m --confidence
+  [1mShort:[0m None
+  [1mDefault:[0m 0.95
+  [1mDescription:[0m Confidence level for the elimination test.
+  [1mVignettes:[0m Confidence level for the elimination test.
+
+[1m# Name:[0m digits
+  [1mLong:[0m --digits
+  [1mShort:[0m None
+  [1mDomain:[0m [0, 20]
+  [1mDefault:[0m 4
+  [1mDescription:[0m Maximum significant decimal places for real parameters.
+  [1mVignettes:[0m Maximum number of decimal places that are significant for numerical (real) parameters.
+
+
+  =================================== PARALLELIZATION OPTIONS ====================================
+
+[1m# Name:[0m mpi
+  [1mLong:[0m --mpi
+  [1mShort:[0m None
+  [1mDefault:[0m False
+  [1mDescription:[0m Enable/disable MPI. Use mpi to execute targetRunner in parallel (the number of
+  slaves).
+  [1mVignettes:[0m Enable/disable the use of package [1mmpi4py[0m to execute the targetRunner in parallel using
+  MPI protocol.When option [4mmpi[0m is enabled, the option [4mparallel[0m is the number of slave nodes. See
+  ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=31\<User Guide: sec:parallel>]8;;\ for more details.
+
+[1m# Name:[0m parallel
+  [1mLong:[0m --parallel
+  [1mShort:[0m None
+  [1mDomain:[0m [0, 999999999]
+  [1mDefault:[0m 0
+  [1mDescription:[0m Number of calls to execute targetRunner in parallel in training phase.
+  [1mVignettes:[0m Number of calls of the [4mtargetRunner[0m to be executed in parallel in training phase.
+  Values 0 or 1 mean no parallelization. See ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=31\<User Guide: sec:parallel>]8;;\ for more details.
+
+[1m# Name:[0m testParallel
+  [1mLong:[0m --test-parallel
+  [1mShort:[0m None
+  [1mDomain:[0m [0, 999999999]
+  [1mDefault:[0m 0
+  [1mDescription:[0m Number of calls to execute targetRunner in parallel in testing phase.
+  [1mVignettes:[0m Number of calls of the [4mtargetRunner[0m to be executed in parallel in testing phase. Values
+  0 and 1 mean no parallelization and it must not be greater than parallel. See ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=31\<User Guide:
+  sec:parallel>]8;;\ for more details.
+
+[1m# Name:[0m bindCores
+  [1mLong:[0m --bind-cores
+  [1mShort:[0m -b
+  [1mDefault:[0m False
+  [1mDescription:[0m Enable/disable binding cores to physical node. Use bindcores to bind each worker to
+  specific node.
+  [1mVignettes:[0m Enable/disable the bindings of workers to correspoding cores when using paralel
+  settings, especially on system allowed mpi tools. ONLY supported on linux.
+
+
+  ==================================== INTERNAL CRACE OPTIONS ====================================
+
+[1m# Name:[0m nbConfigurations
+  [1mLong:[0m --num-configurations
+  [1mShort:[0m -n
+  [1mDomain:[0m [0, 999999999]
+  [1mDefault:[0m 0
+  [1mDescription:[0m Minimum number of alive configurations in the racing procedure.
+  [1mVignettes:[0m The minimum number of alive configurations that will be tuned in the racing procedure.
+  By default (when equal to 0), this value will be determined by the number of parameters of the
+  provided scenario.
+
+[1m# Name:[0m maxNbElites
+  [1mLong:[0m --max-num-elites
+  [1mShort:[0m None
+  [1mDomain:[0m [0, 999999999]
+  [1mDefault:[0m 0
+  [1mDescription:[0m Maximum number of elite configurations selected in the racing procedure.
+  [1mVignettes:[0m Maximum number of elite configurations selected in the racing procedure. By default
+  (when equal to 0), this value will be set as 6.
+
+[1m# Name:[0m testNbElites
+  [1mLong:[0m --test-num-elites
+  [1mShort:[0m None
+  [1mDomain:[0m [1, 999999999]
+  [1mDefault:[0m 1
+  [1mDescription:[0m Number of configurations used for testing.
+  [1mVignettes:[0m Number of elite configurations returned by crace that will be tested if test instances
+  are provided. See ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=32\<User Guide: sec:tesing>]8;;\ for more details.
+
+[1m# Name:[0m modelUpdateByStep
+  [1mLong:[0m --model-update-by-step
+  [1mShort:[0m -u
+  [1mDomain:[0m [0, 999999999]
+  [1mDefault:[0m 0
+  [1mDescription:[0m Number of times to update the model(s) in the race.
+  [1mVignettes:[0m Number of times to update the model(s) in the race. The default number is based on the
+  number of parameters of the provided scenario. See ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=35\<User Guide: sec:output text>]8;;\ for more details.
+
+[1m# Name:[0m sampleInstances
+  [1mLong:[0m --sample-instances
+  [1mShort:[0m None
+  [1mDefault:[0m True
+  [1mDescription:[0m Randomly shuffle training instances or keep the provided order.
+  [1mVignettes:[0m Enable/disable the shuffling of the training instances. If the option [4msampleInstances[0m
+  is disabled, the instances are used in the order provided in the [4mtrainInstancesFile[0m or in the
+  order they are read from the [4mtrainInstancesDir[0m when [4mtrainInstancesFile[0m is not provided. See ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=23\<User
+  Guide: sec:training>]8;;\ for more details.
+
+[1m# Name:[0m sampleInsStrict
+  [1mLong:[0m --sample-ins-strict
+  [1mShort:[0m None
+  [1mDefault:[0m False
+  [1mDescription:[0m Sample instance immediately or not when there is a challenge.
+  [1mVignettes:[0m Enable/disable the sampling of the training instances strictly. If the option
+  [4msampleInsStrict[0m is disabled, the challenge is discovered when there is no enough alive
+  configuration. Otherwise, the challenge is discovered immediately.
+
+[1m# Name:[0m sampleInsFrequency
+  [1mLong:[0m --sample-ins-frequency
+  [1mShort:[0m None
+  [1mDefault:[0m 1
+  [1mDescription:[0m The probability for sampling new instance when there is a challenge.
+  [1mVignettes:[0m The probability for sampling new instance when there is a challenge. The default value
+  is 1, which means it will always sample a new instance when there is a challenge, which means
+  there are statistical similar configurations when using statistical test and there is a new elite
+  configuration wins the old with the most instances when using aggresive test.
+
+[1m# Name:[0m instancePatience
+  [1mLong:[0m --instance-patience
+  [1mShort:[0m None
+  [1mDomain:[0m [0, 5000]
+  [1mDefault:[0m 0
+  [1mDescription:[0m The number of configurations that an instance can undergo without yielding any
+  improvement.
+  [1mVignettes:[0m The number of configurations that an instance can undergo without yielding any
+  improvement. The default value is 0, which means there is no such a limitation for configurations.
+
+[1m# Name:[0m softRestart
+  [1mLong:[0m --soft-restart
+  [1mShort:[0m None
+  [1mDomain:[0m [-1, 100]
+  [1mDefault:[0m -1
+  [1mDescription:[0m The number of times of the soft restart strategy applied to avoid premature
+  convergence of the probabilistic model.
+  [1mVignettes:[0m The number of times of the soft-restart strategy applied to avoid premature convergence
+  of the probabilistic model. When there is no new configuration after 100 tries, the probabilistic
+  model of alive configurations is soft restarted. The default value is [1m-1[0m, indicating an unlimited
+  number of restart attempts. and the racing procedure will be terminated when all budgets are
+  exhausted.
+
+
+  ======================================= ELITIST OPTIONS ========================================
+
+[1m# Name:[0m elitist
+  [1mLong:[0m --elitist
+  [1mShort:[0m None
+  [1mDefault:[0m False
+  [1mDescription:[0m Enable/disable elitist crace. Enable means always to select the configurations with
+  the most executions as elites.
+  [1mVignettes:[0m Enable/disable elitist crace.In the [1melitist[0m version of crace, only configurations
+  having the most executions can be selected as elites, which are used for sampling new
+  configurations or updating the models.In the elite version of crace, at most [4mmaxNbElites[0m
+  configurations in the top of rank from elimination test will be selected as elites.
+
+[1m# Name:[0m globalModel
+  [1mLong:[0m --global-model
+  [1mShort:[0m None
+  [1mDefault:[0m False
+  [1mDescription:[0m Enable/disable global model. Enable means always to select the global model to sample
+  new configurations and update models.
+  [1mVignettes:[0m Enable/disable global model.In the [1melitist[0m version of crace, only global model is alive
+  during the race procedure, which is used for sampling new configurations or updating the model.It
+  can only be activated when [4melitist[0m is enable.
+
+
+  ======================================= CAPPING OPTIONS ========================================
+
+[1m# Name:[0m capping
+  [1mLong:[0m --capping
+  [1mShort:[0m None
+  [1mDefault:[0m False
+  [1mDescription:[0m Enable/disable the use of capping, a technique designed for minimizing the
+  computation time of configurations. This is only available when elitist is active.
+  [1mVignettes:[0m Enable/disable the use of capping, a technique designed for minimizing the computation
+  time of configurations. This option is only available when option [4melitist[0m is activated. When
+  enabling this option, crace provides an execution time bound to each target algorithm execution
+  (see ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=28\<User Guide: sec:aggres test>]8;;\). The bound can be calculated using capping or adaptive
+  capping. See ]8;;https://race-autoconfig.github.io/crace/crace-package.pdf#page=29\<User Guide: sec:capping>]8;;\ for more details.
+
+[1m# Name:[0m boundMax
+  [1mLong:[0m --bound-max
+  [1mShort:[0m None
+  [1mDefault:[0m 0
+  [1mDescription:[0m Maximum execution time bound for targetRunner. It must be specified when capping is
+  enabled.
+  [1mVignettes:[0m Maximum execution time bound for each target algorithm execution when option [4mcapping[0m is
+  enabled.
+
+[1m# Name:[0m boundMaxDEV
+  [1mLong:[0m --bound-max-dev
+  [1mShort:[0m None
+  [1mDefault:[0m 0
+  [1mDescription:[0m Maximum execution bound for [4mtargetRunner[0m especially for training phase. It could be
+  specified when capping is enabled.
+  [1mVignettes:[0m Maximum execution bound for [4mtargetRunner[0m especially for training phase. It could be
+  specified when capping is enabled and you wish to use a different runtime bound from the test
+  phase.
+
+[1m# Name:[0m boundDigits
+  [1mLong:[0m --bound-digits
+  [1mShort:[0m None
+  [1mDomain:[0m [0, 100]
+  [1mDefault:[0m 0
+  [1mDescription:[0m Precision used for calculating the execution time. It must be specified when capping
+  is enabled.
+  [1mVignettes:[0m Precision used for calculating the execution time. It must be specified when capping is
+  enabled.
+
+
+# call with [1m--man [option_name][0m to check the details of specified option
+#---------------------------------------------------------------------------------------------------

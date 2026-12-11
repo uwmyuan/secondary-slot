@@ -1,0 +1,14 @@
+{
+  "run_id": "EQFINAL__alns__TEST-S01__s028__20261209T055351Z__v1",
+  "key": "EQFINAL__alns__TEST-S01__s028",
+  "status": "DONE",
+  "elapsed_sec": 60.868,
+  "report": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\04_runs\\EQFINAL__alns__TEST-S01__s028__20261209T055351Z__v1\\results\\20261209_135452\\alns_result.txt",
+  "D": 1656.0,
+  "F": 4,
+  "feasible": true,
+  "total_violations": 0,
+  "six_metrics": {},
+  "verify_note": "报告未逐项给出六项硬指标，仅记录报告口径的总违反数。",
+  "verified_at": "2026-12-09T05:54:52Z"
+}

@@ -1,0 +1,15 @@
+{
+  "run_id": "EQFINAL__ga__TEST-L02__s006__20261209T071427Z__v1",
+  "completed_units": [],
+  "pending_units": [
+    "EQFINAL__ga__TEST-L02__s006"
+  ],
+  "elapsed_sec": 90.111,
+  "last_checkpoint_at": "2026-12-09T07:15:57Z",
+  "rng_state": {
+    "python": null,
+    "numpy": null,
+    "torch": null
+  },
+  "note": "最小恢复单元为 (算法, 实例, seed)；种子固定，中断后以相同种子重启该单元。"
+}

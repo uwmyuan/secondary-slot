@@ -1,0 +1,8 @@
+configuration_id,parent_id,model_id,episodes,gamma,epsilon_decay,cmd,is_alive
+1,0,0,158,0.9407,0.9962, --episodes 158 --gamma 0.9407 --epsilon-decay 0.9962,True
+2,0,0,290,0.9115,0.9921, --episodes 290 --gamma 0.9115 --epsilon-decay 0.9921,True
+3,0,0,62,0.9727,0.992, --episodes 62 --gamma 0.9727 --epsilon-decay 0.992,True
+4,2,0,173,0.9039,0.9971, --episodes 173 --gamma 0.9039 --epsilon-decay 0.9971,True
+5,2,4,268,0.9119,0.9932, --episodes 268 --gamma 0.9119 --epsilon-decay 0.9932,True
+6,2,4,120,0.9001,0.9921, --episodes 120 --gamma 0.9001 --epsilon-decay 0.9921,True
+7,5,9,272,0.9381,0.9935, --episodes 272 --gamma 0.9381 --epsilon-decay 0.9935,True

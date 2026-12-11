@@ -1,0 +1,22 @@
+############################################################################
+## crace scenario for CAL calibration - alns
+## Generated from TUNING_SPACE.json; budget fixed before runs.
+############################################################################
+debugLevel = 0
+logLevel = 1
+execDir = "C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\alns\exec"
+logDir = "C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\alns\logs"
+parameterFile = "C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\alns\parameters.txt"
+trainInstancesDir = ""
+trainInstancesFile = "C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\alns\instances-list.txt"
+sampleInstances = 0
+targetRunner = "C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_alns.bat"
+## targetRunnerLauncher removed: crace 1.4.1 stores it as a list but
+## concatenates it as a string (TypeError). Use .bat targetRunner instead.
+maxExperiments = 80
+maxTime = 0
+seed = 20261205
+parallel = 0
+firstTest = 3
+eachTest = 1
+confidence = 0.95

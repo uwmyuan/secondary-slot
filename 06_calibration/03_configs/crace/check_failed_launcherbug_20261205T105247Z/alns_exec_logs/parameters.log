@@ -1,0 +1,1 @@
+[[{"name": "iterations", "switch": "--iterations ", "type": "i", "transform": null, "domain": [200, 800], "condition": "True", "priority": 1, "depends": [], "is_fixed": false}, {"name": "destroy_size", "switch": "--destroy-size ", "type": "r", "transform": null, "domain": [0.1, 0.5], "condition": "True", "priority": 1, "depends": [], "is_fixed": false, "digits": 4}], []]

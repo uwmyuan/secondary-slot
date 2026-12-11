@@ -1,0 +1,14 @@
+{
+  "run_id": "CALPROBE__ga__CAL-S01__s000__20261205T104747Z__v1",
+  "key": "CALPROBE__ga__CAL-S01__s000",
+  "status": "DONE",
+  "elapsed_sec": 9.167,
+  "report": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\04_runs\\CALPROBE__ga__CAL-S01__s000__20261205T104747Z__v1\\results\\20261205_184756\\ga_result.txt",
+  "D": 1644.0,
+  "F": 7,
+  "feasible": false,
+  "total_violations": 1,
+  "six_metrics": {},
+  "verify_note": "报告未逐项给出六项硬指标，仅记录报告口径的总违反数。",
+  "verified_at": "2026-12-05T10:47:56Z"
+}

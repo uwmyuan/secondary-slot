@@ -1,0 +1,5 @@
+## CALFIX calibration parameters for ppo
+## Identical to original CAL; generated from frozen TUNING_SPACE.json.
+## 1:name 2:switch 3:type 4:range
+
+max_pass         "--max-pass "  i      (10, 120)

@@ -1,0 +1,56 @@
+{
+  "schema": "cal_tuning_space_v1",
+  "created_utc": "2026-12-05T10:50:00Z",
+  "tool": {"name": "crace", "version": "1.4.1", "cli": "C:\\ProgramData\\anaconda3\\Scripts\\crace.exe", "interpreter": "C:\\ProgramData\\anaconda3\\python.exe"},
+  "objective": {
+    "target": "D + 20*F",
+    "definition": "D = total transport distance from algorithm report; F = Fmax-Fmin yard imbalance from algorithm report; 20 is the fixed weight from the paper objective Eq.(1), NOT a tunable parameter.",
+    "penalty_policy": "A large penalty (1e9) is returned ONLY on parse failure or a nonzero six-hard-metric count (C21/C23/C24/unassigned/formula_fail/init_mismatch). C29 imbalance is NOT penalized twice: it is already carried by F inside D+20F. This matches plan section 7 line 244 (objective identical to paper) and section 6.2 gate (six hard metrics only).",
+    "rationale": "Generated calibration instances yield solutions whose sole report-level violation is yard_balance (C29). Penalizing that would collapse every trial to one constant and destroy the calibration signal."
+  },
+  "global_rules": [
+    "Only genuine algorithm hyperparameters that exist in the frozen code are exposed; no invented parameters.",
+    "Business constraints, the objective weight 20, and model upper bounds (ALNS --D/--F/--second-pos) are excluded from tuning.",
+    "Any elite value landing on a range boundary triggers a range expansion and a preserved second calibration round."
+  ],
+  "algorithms": {
+    "alns": {
+      "code": "alns_v1_patched/main.py",
+      "params": [
+        {"name": "iterations", "switch": "--iterations ", "type": "i", "range": [200, 800], "source": "existing --iterations", "patch": false},
+        {"name": "destroy_size", "switch": "--destroy-size ", "type": "r", "range": [0.1, 0.5], "source": "hardcoded destroy base 0.10 in main.py line 8558", "patch": true}
+      ]
+    },
+    "ga": {
+      "code": "ga_v1_patched/main.py",
+      "params": [
+        {"name": "iterations", "switch": "--iterations ", "type": "i", "range": [100, 500], "source": "existing --iterations", "patch": false},
+        {"name": "pop", "switch": "--pop ", "type": "i", "range": [20, 100], "source": "existing --pop", "patch": false},
+        {"name": "pc", "switch": "--pc ", "type": "r", "range": [0.6, 0.95], "source": "existing --pc", "patch": false},
+        {"name": "pm", "switch": "--pm ", "type": "r", "range": [0.01, 0.2], "source": "existing --pm", "patch": false},
+        {"name": "penalty", "switch": "--penalty ", "type": "r,log", "range": [100000, 10000000], "source": "existing --penalty", "patch": false}
+      ]
+    },
+    "dqn": {
+      "code": "dqn_v1_patched/main.py",
+      "params": [
+        {"name": "episodes", "switch": "--episodes ", "type": "i", "range": [50, 300], "source": "existing --episodes", "patch": false},
+        {"name": "gamma", "switch": "--gamma ", "type": "r", "range": [0.9, 0.99], "source": "hardcoded 0.95 in dqn_solver.py DQNAgent.__init__", "patch": true},
+        {"name": "epsilon_decay", "switch": "--epsilon-decay ", "type": "r", "range": [0.99, 0.999], "source": "hardcoded 0.995 in dqn_solver.py DQNAgent.update", "patch": true}
+      ]
+    },
+    "ppo": {
+      "code": "ppo_v1_patched/run_ppo_seed.py (rollout path) and run_ppo_ls_seed.py (local-search path)",
+      "params": [
+        {"name": "max_pass", "switch": "--max-pass ", "type": "i", "range": [10, 120], "source": "hardcoded max_pass=60 in _local_search.py local_search()", "patch": true, "path": "ppo_ls"}
+      ],
+      "note": "The frozen reproducible PPO rollout path has no tunable hyperparameter (--episodes is reserved/no-op). The only genuine algorithm knob is local-search pass budget max_pass, exposed via the ppo_ls path. F_WEIGHT and hard penalty are objective/penalty terms and are excluded."
+    }
+  },
+  "instances": {
+    "calibration_dir": "02_instances/calibration",
+    "calibration_ids": ["CAL-S01", "CAL-S02", "CAL-S03"],
+    "gate": "six hard metrics only; C29 imbalance carried by F in objective; documented as limitation per INST probe",
+    "test_overlap": "none (test set not generated in CAL)"
+  }
+}

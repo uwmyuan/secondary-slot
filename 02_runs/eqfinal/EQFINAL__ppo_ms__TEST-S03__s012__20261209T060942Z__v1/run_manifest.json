@@ -1,0 +1,32 @@
+{
+  "run_id": "EQFINAL__ppo_ms__TEST-S03__s012__20261209T060942Z__v1",
+  "phase": "EQFINAL",
+  "algo": "ppo_ms",
+  "instance": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\02_instances\\test\\TEST-S03.dat",
+  "instance_sha256": "bcc2541b43f3fc9897a3fe1414809304be9ad44da1941564b5997c8c10c82a6f",
+  "seed": 12,
+  "params": {
+    "iterations": null,
+    "episodes": null,
+    "pop": null,
+    "no_gurobi": null,
+    "src_result": null,
+    "ls_f_weight": null,
+    "ls_hard_penalty": null,
+    "exact_model": null,
+    "solver_time_fraction": null,
+    "cplex_threads": null,
+    "time_limit_sec": 60.0,
+    "budget_sec": 90.0
+  },
+  "python": "C:\\ProgramData\\anaconda3\\python.exe",
+  "code_version": "ppo_ms_v1_patched",
+  "started_at": "2026-12-09T06:09:42Z",
+  "ended_at": "2026-12-09T06:10:42Z",
+  "exit_code": 0,
+  "status": "DONE",
+  "command": "C:\\ProgramData\\anaconda3\\python.exe C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\01_code\\ppo_v1_patched\\run_ppo_multistart_seed.py --data C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\02_instances\\test\\TEST-S03.dat --seed 12 --out-root C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\04_runs\\EQFINAL__ppo_ms__TEST-S03__s012__20261209T060942Z__v1 --time-limit 60.0",
+  "cwd": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\04_runs\\EQFINAL__ppo_ms__TEST-S03__s012__20261209T060942Z__v1",
+  "elapsed_sec": 59.733,
+  "report": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\04_runs\\EQFINAL__ppo_ms__TEST-S03__s012__20261209T060942Z__v1\\result\\ppo_result.txt"
+}

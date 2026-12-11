@@ -1,0 +1,9 @@
+## CAL calibration parameters for ga
+## Generated from TUNING_SPACE.json; type/range frozen before runs.
+## 1:name 2:switch 3:type 4:range
+
+iterations       "--iterations "  i      (100, 500)
+pop              "--pop "  i      (20, 100)
+pc               "--pc "  r      (0.6, 0.95)
+pm               "--pm "  r      (0.01, 0.2)
+penalty          "--penalty "  r,log  (100000, 10000000)

@@ -1,0 +1,14 @@
+{
+  "run_id": "EQFINAL__dqn__TEST-M04__s007__20261209T065131Z__v1",
+  "key": "EQFINAL__dqn__TEST-M04__s007",
+  "status": "DONE",
+  "elapsed_sec": 64.905,
+  "report": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\04_runs\\EQFINAL__dqn__TEST-M04__s007__20261209T065131Z__v1\\results\\20261209_145236\\dqn_result.txt",
+  "D": 2706.0,
+  "F": 11,
+  "feasible": false,
+  "total_violations": 1,
+  "six_metrics": {},
+  "verify_note": "报告未逐项给出六项硬指标，仅记录报告口径的总违反数。",
+  "verified_at": "2026-12-09T06:52:36Z"
+}

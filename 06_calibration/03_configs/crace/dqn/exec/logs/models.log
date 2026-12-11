@@ -1,0 +1,4 @@
+{"4": {"episodes": {"name": "episodes", "type": "i", "sd": 0.3972, "domain": [50, 300]}, "gamma": {"name": "gamma", "type": "r", "sd": 0.3972, "domain": [0.9, 0.99], "digits": 4}, "epsilon_decay": {"name": "epsilon_decay", "type": "r", "sd": 0.3972, "domain": [0.99, 0.999], "digits": 4}}}
+{"9": {"episodes": {"name": "episodes", "type": "i", "sd": 0.3974, "domain": [50, 300]}, "gamma": {"name": "gamma", "type": "r", "sd": 0.3974, "domain": [0.9, 0.99], "digits": 4}, "epsilon_decay": {"name": "epsilon_decay", "type": "r", "sd": 0.3974, "domain": [0.99, 0.999], "digits": 4}}}
+{"10": {"episodes": {"name": "episodes", "type": "i", "sd": 0.2757, "domain": [50, 300]}, "gamma": {"name": "gamma", "type": "r", "sd": 0.2757, "domain": [0.9, 0.99], "digits": 4}, "epsilon_decay": {"name": "epsilon_decay", "type": "r", "sd": 0.2757, "domain": [0.99, 0.999], "digits": 4}}}
+{"10": [2], "9": [5], "4": [6]}

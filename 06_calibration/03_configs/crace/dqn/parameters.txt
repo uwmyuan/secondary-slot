@@ -1,0 +1,7 @@
+## CAL calibration parameters for dqn
+## Generated from TUNING_SPACE.json; type/range frozen before runs.
+## 1:name 2:switch 3:type 4:range
+
+episodes         "--episodes "  i      (50, 300)
+gamma            "--gamma "  r      (0.9, 0.99)
+epsilon_decay    "--epsilon-decay "  r      (0.99, 0.999)

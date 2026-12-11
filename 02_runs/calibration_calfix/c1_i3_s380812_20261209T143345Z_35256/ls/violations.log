@@ -1,0 +1,6 @@
+VIOLATION: State invalid for ('R', 4, 1, 1) at [13, 37]. Conflict with [2.0, 25]
+VIOLATION: State invalid for ('R', 4, 1, 1) at [2.0, 25]. Conflict with [13, 37]
+VIOLATION: Conflict at ('R', 4, 1, 1): [2.0, 25] overlaps with [13, 37]
+VIOLATION: State invalid for ('R', 4, 1, 1) at [13, 37]. Conflict with [2.0, 25]
+VIOLATION: State invalid for ('R', 4, 1, 1) at [2.0, 25]. Conflict with [13, 37]
+VIOLATION: Conflict at ('R', 4, 1, 1): [2.0, 25] overlaps with [13, 37]

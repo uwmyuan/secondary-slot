@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\Lib\site-packages\crace\scripts\main.py", line 103, in start_cmdline
+    data = start_crace(scenario=scenario, console=console)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\crace\scripts\main.py", line 43, in start_crace
+    _ = configurator.run()
+        ^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\crace\configurator\crace.py", line 102, in run
+    loop.run_until_complete(future)
+  File "C:\ProgramData\anaconda3\Lib\asyncio\base_events.py", line 685, in run_until_complete
+    raise RuntimeError('Event loop stopped before Future completed.')
+RuntimeError: Event loop stopped before Future completed.

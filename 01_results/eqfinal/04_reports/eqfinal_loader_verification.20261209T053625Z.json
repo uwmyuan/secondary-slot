@@ -1,0 +1,921 @@
+{
+  "stamp": "20261209T053625Z",
+  "scope": "EQFINAL loader fix verification; read-only against frozen EQ evidence",
+  "archive": "archives\\eqfinal_code_originals_20261209T053605Z",
+  "results": [
+    {
+      "instance": "TEST-L01",
+      "m1_expected": {
+        "1": [
+          "P",
+          4,
+          2,
+          1
+        ],
+        "2": [
+          "P",
+          1,
+          3,
+          1
+        ],
+        "3": [
+          "P",
+          3,
+          3,
+          1
+        ],
+        "4": [
+          "P",
+          2,
+          3,
+          1
+        ],
+        "5": [
+          "P",
+          2,
+          2,
+          1
+        ],
+        "6": [
+          "P",
+          3,
+          4,
+          1
+        ],
+        "7": [
+          "P",
+          3,
+          2,
+          1
+        ],
+        "8": [
+          "P",
+          4,
+          1,
+          1
+        ],
+        "9": [
+          "P",
+          1,
+          1,
+          1
+        ],
+        "10": [
+          "P",
+          4,
+          3,
+          1
+        ],
+        "11": [
+          "P",
+          1,
+          2,
+          1
+        ],
+        "12": [
+          "P",
+          1,
+          4,
+          1
+        ]
+      },
+      "m1_mismatch_before": {
+        "1": {
+          "expected": [
+            "P",
+            4,
+            2,
+            1
+          ],
+          "got": [
+            "R",
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "m1_mismatch_after": {},
+      "m2_mismatch_before": {},
+      "m2_mismatch_after": {},
+      "six_metrics_after_fix": {
+        "C21": 1,
+        "C23": 0,
+        "C24": 0,
+        "unassigned": 0,
+        "formula_fail": 0,
+        "init_mismatch": 0
+      },
+      "D_after_fix": 4422.0,
+      "F_after_fix": 4,
+      "elapsed_sec": 4.719
+    },
+    {
+      "instance": "TEST-L02",
+      "m1_expected": {
+        "1": [
+          "P",
+          1,
+          2,
+          1
+        ],
+        "2": [
+          "P",
+          4,
+          2,
+          1
+        ],
+        "3": [
+          "P",
+          3,
+          3,
+          1
+        ],
+        "4": [
+          "P",
+          2,
+          1,
+          1
+        ],
+        "5": [
+          "P",
+          1,
+          4,
+          1
+        ],
+        "6": [
+          "P",
+          2,
+          4,
+          1
+        ],
+        "7": [
+          "P",
+          3,
+          1,
+          1
+        ],
+        "8": [
+          "P",
+          4,
+          4,
+          1
+        ],
+        "9": [
+          "P",
+          1,
+          1,
+          1
+        ],
+        "10": [
+          "P",
+          4,
+          3,
+          1
+        ],
+        "11": [
+          "P",
+          3,
+          2,
+          1
+        ],
+        "12": [
+          "P",
+          2,
+          2,
+          1
+        ]
+      },
+      "m1_mismatch_before": {
+        "1": {
+          "expected": [
+            "P",
+            1,
+            2,
+            1
+          ],
+          "got": [
+            "R",
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "m1_mismatch_after": {},
+      "m2_mismatch_before": {},
+      "m2_mismatch_after": {},
+      "six_metrics_after_fix": {
+        "C21": 0,
+        "C23": 0,
+        "C24": 0,
+        "unassigned": 0,
+        "formula_fail": 0,
+        "init_mismatch": 0
+      },
+      "D_after_fix": 4386.0,
+      "F_after_fix": 2,
+      "elapsed_sec": 4.859
+    },
+    {
+      "instance": "TEST-L03",
+      "m1_expected": {
+        "1": [
+          "P",
+          4,
+          4,
+          1
+        ],
+        "2": [
+          "P",
+          1,
+          1,
+          1
+        ],
+        "3": [
+          "P",
+          2,
+          4,
+          1
+        ],
+        "4": [
+          "P",
+          1,
+          3,
+          1
+        ],
+        "5": [
+          "P",
+          2,
+          2,
+          1
+        ],
+        "6": [
+          "P",
+          4,
+          3,
+          1
+        ],
+        "7": [
+          "P",
+          4,
+          2,
+          1
+        ],
+        "8": [
+          "P",
+          4,
+          1,
+          1
+        ],
+        "9": [
+          "P",
+          1,
+          4,
+          1
+        ],
+        "10": [
+          "P",
+          2,
+          1,
+          1
+        ],
+        "11": [
+          "P",
+          3,
+          4,
+          1
+        ],
+        "12": [
+          "P",
+          3,
+          3,
+          1
+        ]
+      },
+      "m1_mismatch_before": {
+        "1": {
+          "expected": [
+            "P",
+            4,
+            4,
+            1
+          ],
+          "got": [
+            "R",
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "m1_mismatch_after": {},
+      "m2_mismatch_before": {},
+      "m2_mismatch_after": {},
+      "six_metrics_after_fix": {
+        "C21": 0,
+        "C23": 0,
+        "C24": 0,
+        "unassigned": 0,
+        "formula_fail": 0,
+        "init_mismatch": 0
+      },
+      "D_after_fix": 4374.0,
+      "F_after_fix": 2,
+      "elapsed_sec": 9.719
+    },
+    {
+      "instance": "TEST-M01",
+      "m1_expected": {
+        "1": [
+          "P",
+          2,
+          4,
+          1
+        ],
+        "2": [
+          "P",
+          2,
+          3,
+          1
+        ],
+        "3": [
+          "P",
+          4,
+          3,
+          1
+        ],
+        "4": [
+          "P",
+          3,
+          3,
+          1
+        ],
+        "5": [
+          "P",
+          1,
+          2,
+          1
+        ],
+        "6": [
+          "P",
+          4,
+          4,
+          1
+        ],
+        "7": [
+          "P",
+          3,
+          2,
+          1
+        ],
+        "8": [
+          "P",
+          1,
+          4,
+          1
+        ],
+        "9": [
+          "P",
+          3,
+          4,
+          1
+        ],
+        "10": [
+          "P",
+          2,
+          1,
+          1
+        ]
+      },
+      "m1_mismatch_before": {
+        "1": {
+          "expected": [
+            "P",
+            2,
+            4,
+            1
+          ],
+          "got": [
+            "R",
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "m1_mismatch_after": {},
+      "m2_mismatch_before": {},
+      "m2_mismatch_after": {},
+      "six_metrics_after_fix": {
+        "C21": 0,
+        "C23": 0,
+        "C24": 0,
+        "unassigned": 0,
+        "formula_fail": 0,
+        "init_mismatch": 0
+      },
+      "D_after_fix": 2592.0,
+      "F_after_fix": 1,
+      "elapsed_sec": 1.437
+    },
+    {
+      "instance": "TEST-M02",
+      "m1_expected": {
+        "1": [
+          "P",
+          2,
+          4,
+          1
+        ],
+        "2": [
+          "P",
+          2,
+          3,
+          1
+        ],
+        "3": [
+          "P",
+          3,
+          1,
+          1
+        ],
+        "4": [
+          "P",
+          4,
+          4,
+          1
+        ],
+        "5": [
+          "P",
+          2,
+          1,
+          1
+        ],
+        "6": [
+          "P",
+          3,
+          3,
+          1
+        ],
+        "7": [
+          "P",
+          1,
+          4,
+          1
+        ],
+        "8": [
+          "P",
+          4,
+          1,
+          1
+        ],
+        "9": [
+          "P",
+          3,
+          4,
+          1
+        ],
+        "10": [
+          "P",
+          4,
+          2,
+          1
+        ]
+      },
+      "m1_mismatch_before": {
+        "1": {
+          "expected": [
+            "P",
+            2,
+            4,
+            1
+          ],
+          "got": [
+            "R",
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "m1_mismatch_after": {},
+      "m2_mismatch_before": {},
+      "m2_mismatch_after": {},
+      "six_metrics_after_fix": {
+        "C21": 0,
+        "C23": 0,
+        "C24": 0,
+        "unassigned": 0,
+        "formula_fail": 0,
+        "init_mismatch": 0
+      },
+      "D_after_fix": 2520.0,
+      "F_after_fix": 0,
+      "elapsed_sec": 2.0
+    },
+    {
+      "instance": "TEST-M03",
+      "m1_expected": {
+        "1": [
+          "P",
+          3,
+          4,
+          1
+        ],
+        "2": [
+          "P",
+          1,
+          4,
+          1
+        ],
+        "3": [
+          "P",
+          4,
+          4,
+          1
+        ],
+        "4": [
+          "P",
+          2,
+          1,
+          1
+        ],
+        "5": [
+          "P",
+          1,
+          3,
+          1
+        ],
+        "6": [
+          "P",
+          3,
+          3,
+          1
+        ],
+        "7": [
+          "P",
+          2,
+          3,
+          1
+        ],
+        "8": [
+          "P",
+          4,
+          1,
+          1
+        ],
+        "9": [
+          "P",
+          2,
+          4,
+          1
+        ],
+        "10": [
+          "P",
+          3,
+          2,
+          1
+        ]
+      },
+      "m1_mismatch_before": {
+        "1": {
+          "expected": [
+            "P",
+            3,
+            4,
+            1
+          ],
+          "got": [
+            "R",
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "m1_mismatch_after": {},
+      "m2_mismatch_before": {},
+      "m2_mismatch_after": {},
+      "six_metrics_after_fix": {
+        "C21": 0,
+        "C23": 0,
+        "C24": 0,
+        "unassigned": 0,
+        "formula_fail": 0,
+        "init_mismatch": 0
+      },
+      "D_after_fix": 2568.0,
+      "F_after_fix": 0,
+      "elapsed_sec": 1.562
+    },
+    {
+      "instance": "TEST-M04",
+      "m1_expected": {
+        "1": [
+          "P",
+          3,
+          3,
+          1
+        ],
+        "2": [
+          "P",
+          4,
+          2,
+          1
+        ],
+        "3": [
+          "P",
+          1,
+          1,
+          1
+        ],
+        "4": [
+          "P",
+          4,
+          4,
+          1
+        ],
+        "5": [
+          "P",
+          4,
+          1,
+          1
+        ],
+        "6": [
+          "P",
+          3,
+          2,
+          1
+        ],
+        "7": [
+          "P",
+          1,
+          3,
+          1
+        ],
+        "8": [
+          "P",
+          3,
+          1,
+          1
+        ],
+        "9": [
+          "P",
+          2,
+          1,
+          1
+        ],
+        "10": [
+          "P",
+          1,
+          2,
+          1
+        ]
+      },
+      "m1_mismatch_before": {
+        "1": {
+          "expected": [
+            "P",
+            3,
+            3,
+            1
+          ],
+          "got": [
+            "R",
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "m1_mismatch_after": {},
+      "m2_mismatch_before": {},
+      "m2_mismatch_after": {},
+      "six_metrics_after_fix": {
+        "C21": 0,
+        "C23": 0,
+        "C24": 0,
+        "unassigned": 0,
+        "formula_fail": 0,
+        "init_mismatch": 0
+      },
+      "D_after_fix": 2748.0,
+      "F_after_fix": 0,
+      "elapsed_sec": 1.063
+    },
+    {
+      "instance": "TEST-S01",
+      "m1_expected": {
+        "1": [
+          "P",
+          1,
+          2,
+          1
+        ],
+        "2": [
+          "P",
+          4,
+          4,
+          1
+        ],
+        "3": [
+          "P",
+          1,
+          1,
+          1
+        ],
+        "4": [
+          "P",
+          4,
+          2,
+          1
+        ],
+        "5": [
+          "P",
+          2,
+          3,
+          1
+        ],
+        "6": [
+          "P",
+          4,
+          1,
+          1
+        ]
+      },
+      "m1_mismatch_before": {
+        "1": {
+          "expected": [
+            "P",
+            1,
+            2,
+            1
+          ],
+          "got": [
+            "R",
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "m1_mismatch_after": {},
+      "m2_mismatch_before": {},
+      "m2_mismatch_after": {},
+      "six_metrics_after_fix": {
+        "C21": 0,
+        "C23": 0,
+        "C24": 0,
+        "unassigned": 0,
+        "formula_fail": 0,
+        "init_mismatch": 0
+      },
+      "D_after_fix": 1524.0,
+      "F_after_fix": 2,
+      "elapsed_sec": 0.469
+    },
+    {
+      "instance": "TEST-S02",
+      "m1_expected": {
+        "1": [
+          "P",
+          1,
+          4,
+          1
+        ],
+        "2": [
+          "P",
+          2,
+          1,
+          1
+        ],
+        "3": [
+          "P",
+          2,
+          2,
+          1
+        ],
+        "4": [
+          "P",
+          1,
+          3,
+          1
+        ],
+        "5": [
+          "P",
+          1,
+          2,
+          1
+        ],
+        "6": [
+          "P",
+          3,
+          1,
+          1
+        ]
+      },
+      "m1_mismatch_before": {
+        "1": {
+          "expected": [
+            "P",
+            1,
+            4,
+            1
+          ],
+          "got": [
+            "R",
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "m1_mismatch_after": {},
+      "m2_mismatch_before": {},
+      "m2_mismatch_after": {},
+      "six_metrics_after_fix": {
+        "C21": 0,
+        "C23": 0,
+        "C24": 0,
+        "unassigned": 0,
+        "formula_fail": 0,
+        "init_mismatch": 0
+      },
+      "D_after_fix": 1476.0,
+      "F_after_fix": 2,
+      "elapsed_sec": 0.453
+    },
+    {
+      "instance": "TEST-S03",
+      "m1_expected": {
+        "1": [
+          "P",
+          4,
+          2,
+          1
+        ],
+        "2": [
+          "P",
+          4,
+          4,
+          1
+        ],
+        "3": [
+          "P",
+          2,
+          3,
+          1
+        ],
+        "4": [
+          "P",
+          1,
+          2,
+          1
+        ],
+        "5": [
+          "P",
+          2,
+          4,
+          1
+        ],
+        "6": [
+          "P",
+          3,
+          1,
+          1
+        ]
+      },
+      "m1_mismatch_before": {
+        "1": {
+          "expected": [
+            "P",
+            4,
+            2,
+            1
+          ],
+          "got": [
+            "R",
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "m1_mismatch_after": {},
+      "m2_mismatch_before": {},
+      "m2_mismatch_after": {},
+      "six_metrics_after_fix": {
+        "C21": 0,
+        "C23": 0,
+        "C24": 0,
+        "unassigned": 0,
+        "formula_fail": 0,
+        "init_mismatch": 0
+      },
+      "D_after_fix": 1458.0,
+      "F_after_fix": 1,
+      "elapsed_sec": 0.625
+    }
+  ]
+}

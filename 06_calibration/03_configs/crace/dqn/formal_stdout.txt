@@ -1,0 +1,297 @@
+#---------------------------------------------------------------------------------------------------
+# Arguments: ['--scenario', 'scenario.txt']
+# Reading crace options..
+# Reading scenario file C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\dqn\scenario.txt
+#---------------------------------------------------------------------------------------------------
+# crace: Continuous Racing for Automatic Algorithm Configuration
+# Version: 1.4.1
+# Copyright (c) 2026 crace developers
+#
+# Authors: 
+#   Leslie Pérez Cáceres
+#   Jonas Kuckling
+#   Pablo Contreras
+#   Yunshuang Xiao
+#   Thomas Stützle
+#
+# Contributors: 
+#   Manuel López-Ibáñez
+#
+# Contact:
+#   crace developers (race.autoconfig@gmail.com)
+#
+# Check more details at https://race-autoconfig.github.io/crace/ 
+# 
+# This is free software: you can redistribute it and/or modify it under the terms of the GNU General
+# Public License as published by the Free Software Foundation, either version 3 of the License, or (at
+# your option) any later version.
+# 
+# This is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the
+# implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public
+# License for more details.
+# 
+# crace builds upon previous code from the irace package:
+#   irace: An implementation in R of (Elitist) Iterated Racing
+#   Copyright (c) 2010-2025 Manuel Lopez-Ibanez
+#
+# installed at: C:\ProgramData\anaconda3\Lib\site-packages
+#---------------------------------------------------------------------------------------------------
+# Scenario options:
+#   debugLevel: 0
+#   logLevel: 1
+#   execDir: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\dqn\exec
+#   logDir: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\dqn\exec\logs
+#   seed: 20261205
+#   scenarioFile: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\dqn\scenario.txt
+#   parameterFile: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\dqn\parameters.txt
+#   trainInstancesFile: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\dqn\instances-list.txt
+#   maxExperiments: 40
+#   maxTime: 0
+#   testType: f-test
+#   firstTest: 3
+#   eachTest: 1
+#   testExperimentSize: 0
+#   confidence: 0.95
+#   targetRunner: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_dqn.bat
+#   targetRunnerRetries: 0
+#   digits: 4
+#   mpi: False
+#   parallel: 0
+#   testParallel: 0
+#   bindCores: False
+#   nbConfigurations: 3
+#   maxNbElites: 5
+#   testNbElites: 1
+#   modelUpdateByStep: 6
+#   sampleInstances: False
+#   sampleInsStrict: False
+#   sampleInsFrequency: 1
+#   instancePatience: 0
+#   softRestart: -1
+#   elitist: False
+#   globalModel: False
+#   capping: False
+#   boundMax: 0
+#   boundMaxDEV: 0
+#   boundDigits: 0
+#---------------------------------------------------------------------------------------------------
+# Creating log with log_level 1, debug_level 0 50
+# Running crace configuration procedure
+
+
+# 2026-12-05 19:13:08 CST: Slice 1 of 7
+# expectSliceBugdet: 6
+# nbInitialConfigurations:  3
+# Markers:
+    x No test is performed.
+    - The test is performed and some configurations are discarded
+    . All alive configurations are elite and nothing is discarded
+    c Configurations added to the race by sampling
+    i Instances added to the race based on challenge from elimination test
+    e Instances added to the race based on option expecetInstance
+    p Instances stream updated based on option instancePatience
+# Each task:
+    Instances: the number of selected instances for current task (sampled instances)
+    Alive: alive configurations in test (in crace)
+    Best: best configuration in test (in crace)
++-+------------+-----------+---------------+---------------+------------+---------+---------+---------+---------
+| |  Instances |      Alive|           Best|      Mean best| Exp so far |  W time | E queue | C queue | Elites
++-+------------+-----------+---------------+---------------+------------+---------+---------+---------+---------
+|-|        3(3)|       2(2)|           2(2)|           1657|           6|      255|        3|        1| 2
++-+------------+-----------+---------------+---------------+------------+---------+---------+---------+---------
+2026-12-05 19:17:23 CST:  Update models 1 of 6
+experimentsTestedSoFar:     6
+budgetUsedSoFar:            6
+remainingBudget:            34
+nbNewConfigurations:        1 
+nbNewInstances:             0 
+nbEliminatedConfigurations: 1 
+Elite-so-far configuration: 2                mean value: 1657.33333
+
+Description of the elite-so-far configuration 2:
+ --episodes 290 --gamma 0.9115 --epsilon-decay 0.9921
+
+
+# 2026-12-05 19:17:23 CST: Slice 2 of 7
+# expectSliceBugdet: 6
+# Markers:
+    x No test is performed.
+    - The test is performed and some configurations are discarded
+    . All alive configurations are elite and nothing is discarded
+    c Configurations added to the race by sampling
+    i Instances added to the race based on challenge from elimination test
+    e Instances added to the race based on option expecetInstance
+    p Instances stream updated based on option instancePatience
++-+------------+-----------+---------------+---------------+------------+---------+---------+---------+---------
+| |  Instances |      Alive|           Best|      Mean best| Exp so far |  W time | E queue | C queue | Elites
++-+------------+-----------+---------------+---------------+------------+---------+---------+---------+---------
+|i|         (4)|           |               |               |            |      382|        3|        3| 2,3,4
++-+------------+-----------+---------------+---------------+------------+---------+---------+---------+---------
+2026-12-05 19:19:30 CST:  Update models 2 of 6
+experimentsTestedSoFar:     12
+budgetUsedSoFar:            12
+remainingBudget:            28
+nbNewConfigurations:        0 
+nbNewInstances:             1 
+nbEliminatedConfigurations: 0 
+Elite-so-far configuration: 2                mean value: 1657.33333
+
+Description of the elite-so-far configuration 2:
+ --episodes 290 --gamma 0.9115 --epsilon-decay 0.9921
+
+
+# 2026-12-05 19:19:30 CST: Slice 3 of 7
+# expectSliceBugdet: 6
+# Markers:
+    x No test is performed.
+    - The test is performed and some configurations are discarded
+    . All alive configurations are elite and nothing is discarded
+    c Configurations added to the race by sampling
+    i Instances added to the race based on challenge from elimination test
+    e Instances added to the race based on option expecetInstance
+    p Instances stream updated based on option instancePatience
++-+------------+-----------+---------------+---------------+------------+---------+---------+---------+---------
+| |  Instances |      Alive|           Best|      Mean best| Exp so far |  W time | E queue | C queue | Elites
++-+------------+-----------+---------------+---------------+------------+---------+---------+---------+---------
+|i|         (5)|           |               |               |            |      473|        3|        3| 2,3,4
++-+------------+-----------+---------------+---------------+------------+---------+---------+---------+---------
+2026-12-05 19:22:33 CST:  Update models 3 of 6
+experimentsTestedSoFar:     18
+budgetUsedSoFar:            18
+remainingBudget:            22
+nbNewConfigurations:        0 
+nbNewInstances:             2 
+nbEliminatedConfigurations: 0 
+Elite-so-far configuration: 2                mean value: 1630.40000
+
+Description of the elite-so-far configuration 2:
+ --episodes 290 --gamma 0.9115 --epsilon-decay 0.9921
+
+
+# 2026-12-05 19:22:33 CST: Slice 4 of 7
+# expectSliceBugdet: 6
+# Markers:
+    x No test is performed.
+    - The test is performed and some configurations are discarded
+    . All alive configurations are elite and nothing is discarded
+    c Configurations added to the race by sampling
+    i Instances added to the race based on challenge from elimination test
+    e Instances added to the race based on option expecetInstance
+    p Instances stream updated based on option instancePatience
++-+------------+-----------+---------------+---------------+------------+---------+---------+---------+---------
+| |  Instances |      Alive|           Best|      Mean best| Exp so far |  W time | E queue | C queue | Elites
++-+------------+-----------+---------------+---------------+------------+---------+---------+---------+---------
+|i|         (7)|           |               |               |            |      656|        3|        3| 2,3,4
+|-|        7(7)|       1(1)|           2(2)|           1632|          24|      741|        0|        0| 2
++-+------------+-----------+---------------+---------------+------------+---------+---------+---------+---------
+2026-12-05 19:25:30 CST:  Update models 4 of 6
+experimentsTestedSoFar:     24
+budgetUsedSoFar:            24
+remainingBudget:            16
+nbNewConfigurations:        2 
+nbNewInstances:             1 
+nbEliminatedConfigurations: 2 
+Elite-so-far configuration: 2                mean value: 1632.28571
+
+Description of the elite-so-far configuration 2:
+ --episodes 290 --gamma 0.9115 --epsilon-decay 0.9921
+
+
+# 2026-12-05 19:25:30 CST: Slice 5 of 7
+# expectSliceBugdet: 6
+# Markers:
+    x No test is performed.
+    - The test is performed and some configurations are discarded
+    . All alive configurations are elite and nothing is discarded
+    c Configurations added to the race by sampling
+    i Instances added to the race based on challenge from elimination test
+    e Instances added to the race based on option expecetInstance
+    p Instances stream updated based on option instancePatience
++-+------------+-----------+---------------+---------------+------------+---------+---------+---------+---------
+| |  Instances |      Alive|           Best|      Mean best| Exp so far |  W time | E queue | C queue | Elites
++-+------------+-----------+---------------+---------------+------------+---------+---------+---------+---------
++-+------------+-----------+---------------+---------------+------------+---------+---------+---------+---------
+2026-12-05 19:29:46 CST:  Update models 5 of 6
+experimentsTestedSoFar:     30
+budgetUsedSoFar:            30
+remainingBudget:            10
+nbNewConfigurations:        0 
+nbNewInstances:             0 
+nbEliminatedConfigurations: 0 
+Elite-so-far configuration: 2                mean value: 1632.28571
+
+Description of the elite-so-far configuration 2:
+ --episodes 290 --gamma 0.9115 --epsilon-decay 0.9921
+
+
+# 2026-12-05 19:29:46 CST: Slice 6 of 7
+# expectSliceBugdet: 5
+# Markers:
+    x No test is performed.
+    - The test is performed and some configurations are discarded
+    . All alive configurations are elite and nothing is discarded
+    c Configurations added to the race by sampling
+    i Instances added to the race based on challenge from elimination test
+    e Instances added to the race based on option expecetInstance
+    p Instances stream updated based on option instancePatience
++-+------------+-----------+---------------+---------------+------------+---------+---------+---------+---------
+| |  Instances |      Alive|           Best|      Mean best| Exp so far |  W time | E queue | C queue | Elites
++-+------------+-----------+---------------+---------------+------------+---------+---------+---------+---------
++-+------------+-----------+---------------+---------------+------------+---------+---------+---------+---------
+2026-12-05 19:31:45 CST:  Update models 6 of 6
+experimentsTestedSoFar:     35
+budgetUsedSoFar:            35
+remainingBudget:            5
+nbNewConfigurations:        0 
+nbNewInstances:             0 
+nbEliminatedConfigurations: 0 
+Elite-so-far configuration: 5                mean value: 1620.00000
+
+Description of the elite-so-far configuration 5:
+ --episodes 268 --gamma 0.9119 --epsilon-decay 0.9932
+
+
+# 2026-12-05 19:31:45 CST: Slice 7 of 7
+# expectSliceBugdet: 5
+# Markers:
+    x No test is performed.
+    - The test is performed and some configurations are discarded
+    . All alive configurations are elite and nothing is discarded
+    c Configurations added to the race by sampling
+    i Instances added to the race based on challenge from elimination test
+    e Instances added to the race based on option expecetInstance
+    p Instances stream updated based on option instancePatience
++-+------------+-----------+---------------+---------------+------------+---------+---------+---------+---------
+| |  Instances |      Alive|           Best|      Mean best| Exp so far |  W time | E queue | C queue | Elites
++-+------------+-----------+---------------+---------------+------------+---------+---------+---------+---------
+|i|         (8)|           |               |               |            |     1174|        3|        3| 5,2,6
+|-|        8(8)|       2(2)|           5(5)|           1625|          40|     1236|        1|        1| 5,2
++-+------------+-----------+---------------+---------------+------------+---------+---------+---------+---------
+2026-12-05 19:33:44 CST:  Update models 6 of 6
+experimentsTestedSoFar:     40
+budgetUsedSoFar:            40
+remainingBudget:            0
+nbNewConfigurations:        1 
+nbNewInstances:             1 
+nbEliminatedConfigurations: 1 
+Elite-so-far configuration: 5                mean value: 1625.75000
+
+Description of the elite-so-far configuration 5:
+ --episodes 268 --gamma 0.9119 --epsilon-decay 0.9932
+
+
+# 2026-12-05 19:33:44 CST BUDGET IS EXHAUSTED!
+# experimentsUsedSoFar:            40 
+# nbUsedInstances:            8 
+# nbUsedConfigurations:       7 
+# nbEliminatedConfigurations (elimination test): 4 
+# final returned elite configurations: 5,2 
+# mean value of the final best configuration 5 on 8 instances: 1625.75000
+
+# Description of the final best configuration 5:
+ --episodes 268 --gamma 0.9119 --epsilon-decay 0.9932
+
+Before closing
+Pool closed
+Master stop requested
+Shutdown complete

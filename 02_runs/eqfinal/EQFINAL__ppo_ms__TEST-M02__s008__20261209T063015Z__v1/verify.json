@@ -1,0 +1,21 @@
+{
+  "run_id": "EQFINAL__ppo_ms__TEST-M02__s008__20261209T063015Z__v1",
+  "key": "EQFINAL__ppo_ms__TEST-M02__s008",
+  "status": "DONE",
+  "elapsed_sec": 62.402,
+  "report": "C:\\Users\\admin\\WorkBuddy\\container\\supplemental_evidence_20261201\\04_runs\\EQFINAL__ppo_ms__TEST-M02__s008__20261209T063015Z__v1\\result\\ppo_result.txt",
+  "D": 2508.0,
+  "F": 0,
+  "feasible": true,
+  "total_violations": 0,
+  "six_metrics": {
+    "C21": 0,
+    "C23": 0,
+    "C24": 0,
+    "unassigned": 0,
+    "formula_fail": 0,
+    "init_mismatch": 0
+  },
+  "verify_note": "多起点 PPO（inference-time multi-start，非 per-instance 训练）。 starts=2282 max_pass=57",
+  "verified_at": "2026-12-09T06:31:17Z"
+}

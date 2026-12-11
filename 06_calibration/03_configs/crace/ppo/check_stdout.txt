@@ -1,0 +1,64 @@
+#---------------------------------------------------------------------------------------------------
+# Arguments: ['--check', '--scenario', 'scenario.txt']
+# Reading crace options..
+# Reading scenario file C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\ppo\scenario.txt
+#---------------------------------------------------------------------------------------------------
+# crace: Continuous Racing for Automatic Algorithm Configuration
+# Version: 1.4.1
+# Copyright (c) 2026 crace developers
+#
+# Authors: 
+#   Leslie Pérez Cáceres
+#   Jonas Kuckling
+#   Pablo Contreras
+#   Yunshuang Xiao
+#   Thomas Stützle
+#
+# Contributors: 
+#   Manuel López-Ibáñez
+#
+# Contact:
+#   crace developers (race.autoconfig@gmail.com)
+#
+# Check more details at https://race-autoconfig.github.io/crace/ 
+# 
+# This is free software: you can redistribute it and/or modify it under the terms of the GNU General
+# Public License as published by the Free Software Foundation, either version 3 of the License, or (at
+# your option) any later version.
+# 
+# This is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the
+# implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public
+# License for more details.
+# 
+# crace builds upon previous code from the irace package:
+#   irace: An implementation in R of (Elitist) Iterated Racing
+#   Copyright (c) 2010-2025 Manuel Lopez-Ibanez
+#
+# installed at: C:\ProgramData\anaconda3\Lib\site-packages
+#---------------------------------------------------------------------------------------------------
+# Scenario options:
+#   execDir: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\ppo\exec
+#   scenarioFile: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\ppo\scenario.txt
+#   parameterFile: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\ppo\parameters.txt
+#   trainInstancesFile: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\ppo\instances-list.txt
+#   maxExperiments: 30
+#   maxTime: 0
+#   targetRunner: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo.bat
+#   targetRunnerRetries: 0
+#---------------------------------------------------------------------------------------------------
+# Checking the provided scenario files..
+#
+# Testing provided/sampled 3 configurations..
+#   Configuration 1:  --max-pass 57
+#   Configuration 2:  --max-pass 59
+#   Configuration 3:  --max-pass 86
+#
+# Testing target executioner 3 times on a random selected training instance..
+#
+# Adding experiments for instance 1: C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\02_instances\calibration\CAL-S01.dat..
+#
+# Experiment: 1       config: 1       instance: 1       result: 1000000000.000000   time: 6.28407
+# Experiment: 2       config: 2       instance: 1       result: 1000000000.000000   time: 6.25043
+# Experiment: 3       config: 3       instance: 1       result: 1000000000.000000   time: 6.72572
+#
+# Checking complete

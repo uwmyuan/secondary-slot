@@ -1,0 +1,23 @@
+############################################################################
+## crace scenario for CALFIX calibration - ppo
+## Same budget, seed, parameter file and instances as original CAL.
+## Only the target runner and output directories are isolated.
+############################################################################
+debugLevel = 0
+logLevel = 1
+execDir = "C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\ppo_calfix\exec"
+logDir = "C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\ppo_calfix\logs"
+parameterFile = "C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\ppo_calfix\parameters.txt"
+trainInstancesDir = ""
+trainInstancesFile = "C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\ppo_calfix\instances-list.txt"
+sampleInstances = 0
+targetRunner = "C:\Users\admin\WorkBuddy\container\supplemental_evidence_20261201\03_configs\crace\target_ppo_calfix.bat"
+## targetRunnerLauncher removed: crace 1.4.1 stores it as a list but
+## concatenates it as a string (TypeError). Use .bat targetRunner instead.
+maxExperiments = 30
+maxTime = 0
+seed = 20261205
+parallel = 0
+firstTest = 3
+eachTest = 1
+confidence = 0.95
